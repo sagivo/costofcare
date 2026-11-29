@@ -3,9 +3,9 @@
   "schema_version": "1.0.0",
   "records": 6124,
   "source_url": "https://www.carilionclinic.org/540549603_Carilion-Giles-Community-Hospital_StandardCharges.csv",
-  "source_sha256": "427378d6fc0d60c2ed04d83d7ee91b6a91b08abb8ecbbc2872146a2011f7a233",
-  "download_bytes": 38441023,
-  "extracted_at": "2026-11-09T21:02:17Z",
+  "source_sha256": "b11e4e7ba31504291c2a33f50ef89a8697b756042e7ad9829711ae9cc363b15a",
+  "download_bytes": 38441018,
+  "extracted_at": "2026-11-29T18:52:06Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "chunked-framing",
+    "expected": null,
+    "received": 38441018
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -185,10 +190,10 @@
   "row_width_mismatch_records": 0,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-d1",
-    "asset_name": "oria-carilion_giles_community_hospital-9c31d__d1a0bc267e320183.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-d1/oria-carilion_giles_community_hospital-9c31d__d1a0bc267e320183.jsonl.gz",
-    "asset_sha256": "d1a0bc267e320183df809b0620ee04373cbe521a417952cdb4139fd7f92c3289",
-    "published_at": "2026-11-09T21:09:01Z"
+    "release": "data-norm-12",
+    "asset_name": "oria-carilion_giles_community_hospital-9c31d__1224657a27a1d2da.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-12/oria-carilion_giles_community_hospital-9c31d__1224657a27a1d2da.jsonl.gz",
+    "asset_sha256": "1224657a27a1d2da9deebf9913dd8a82c9c5b90db4cdacbc8cda29bd962486fc",
+    "published_at": "2026-11-29T18:53:28Z"
   }
 }

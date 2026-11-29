@@ -5,7 +5,7 @@
   "source_url": "https://www.chihealth.com/content/dam/chihealthcom/documents/patients-and-visitors/financial-assistance/price-transparency-standard-charges/392031968-1699718437_nebraska-heart-hospital_standardcharges.json",
   "source_sha256": "2aa405dfe1e70707fcb41b9a8580e5c48413230fd6e3f6c21058ceb309a83936",
   "download_bytes": 109291130,
-  "extracted_at": "2026-11-09T21:05:26Z",
+  "extracted_at": "2026-11-29T18:52:48Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "chunked-framing",
+    "expected": null,
+    "received": 109291130
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-chi_health_nebraska_heart-7d783__f68a81f8e8031cc5.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-f6/oria-chi_health_nebraska_heart-7d783__f68a81f8e8031cc5.jsonl.gz",
     "asset_sha256": "f68a81f8e8031cc51c786bd86e684296a0970eff1698985697e4bc69992b97df",
-    "published_at": "2026-11-09T21:09:51Z"
+    "published_at": "2026-11-29T18:53:43Z"
   }
 }

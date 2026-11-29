@@ -5,7 +5,7 @@
   "source_url": "https://centinelamed.com/wp-content/uploads/2026/04/261150758_CentinelaHospitalMedicalCenter_standardcharges.JSON",
   "source_sha256": "b5d8e6cdac87ae330c168d3b64517b96072e50040c173fe13575a59f3ac3eb9a",
   "download_bytes": 78910567,
-  "extracted_at": "2026-11-09T21:05:24Z",
+  "extracted_at": "2026-11-29T18:52:48Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 78910567,
+    "received": 78910567
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-centinela_hospital_medical_center-9bf09__fab4c0dab33f4454.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-fa/oria-centinela_hospital_medical_center-9bf09__fab4c0dab33f4454.jsonl.gz",
     "asset_sha256": "fab4c0dab33f445427b6998129aaa5ba840e623b779e4b3c952edcb8c04e49cc",
-    "published_at": "2026-11-09T21:09:21Z"
+    "published_at": "2026-11-29T18:53:35Z"
   }
 }

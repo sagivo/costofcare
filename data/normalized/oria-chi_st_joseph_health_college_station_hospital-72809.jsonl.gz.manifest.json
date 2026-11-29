@@ -5,7 +5,7 @@
   "source_url": "https://www.commonspirit.org/content/dam/commonspiritorg/en/stjoh/sobv/finance/price-transparency/741282696-1942294939_st-joseph-regional-health-center-chi-st-joseph-health-college-station-hospital_standardcharges.json",
   "source_sha256": "822718f07058cad4fb2c47fad8e5650ef3961981a41efcf60090f30df7deb177",
   "download_bytes": 59927569,
-  "extracted_at": "2026-11-09T21:02:31Z",
+  "extracted_at": "2026-11-29T18:52:07Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 59927569,
+    "received": 59927569
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-chi_st_joseph_health_college_station_hospital-72809__d0287129a5529275.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-d0/oria-chi_st_joseph_health_college_station_hospital-72809__d0287129a5529275.jsonl.gz",
     "asset_sha256": "d0287129a5529275ee4cc72a023473912cc3f1e09f898c9f3a6d1d8d6bdcb1bb",
-    "published_at": "2026-11-09T21:10:18Z"
+    "published_at": "2026-11-29T18:53:52Z"
   }
 }

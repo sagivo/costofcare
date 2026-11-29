@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T03:16:58.611682+00:00",
+  "generated_at": "2026-11-29T18:54:42.916590+00:00",
   "normalized_files": 2768,
   "quarantined": 9,
   "parser_versions": {
@@ -8,12 +8,12 @@
     "row-preserving-1.1": 1
   },
   "extraction_age_buckets": {
-    "over_7_days": 2130,
-    "1_to_7_days": 502,
-    "within_24h": 136
+    "over_7_days": 2133,
+    "1_to_7_days": 545,
+    "within_24h": 90
   },
   "failed_attempt_classes": {
-    "other": 76,
+    "other": 79,
     "strict_encoding": 6,
     "http_429": 1
   },
@@ -179,13 +179,6 @@
       "summary_sha256": "7b306a7e8cd9714dbdfa67e69499e5601fa9fa0342ab4a25449021cb9df886a8",
       "normalized_extracted_at": "2026-11-12T03:12:49Z",
       "summary_extracted_at": "2026-11-28T17:41:58Z"
-    },
-    {
-      "source_url": "https://apps.nmhs.net/files/pt_mrf/640668465_clay-county-medical-corporation_standardcharges.json",
-      "normalized_sha256": "b218dec1e395ddeefc3f4db99b0fcd77ec2b8c5e406012a6cfb5fb3ed0edc0c1",
-      "summary_sha256": "d68b515255f5265ed46c2d2bfd3215f71124d2fa756fb9a2f5a9b62f10262f19",
-      "normalized_extracted_at": "2026-11-09T21:01:47Z",
-      "summary_extracted_at": "2026-11-28T18:33:43Z"
     },
     {
       "source_url": "https://apps.nmhs.net/files/pt_mrf/334053320_marion-regional-health-winfield,-inc_standardcharges.json",
@@ -559,25 +552,11 @@
       "summary_extracted_at": "2026-11-28T18:53:59Z"
     },
     {
-      "source_url": "https://www.carilionclinic.org/540549603_Carilion-Giles-Community-Hospital_StandardCharges.csv",
-      "normalized_sha256": "427378d6fc0d60c2ed04d83d7ee91b6a91b08abb8ecbbc2872146a2011f7a233",
-      "summary_sha256": "b11e4e7ba31504291c2a33f50ef89a8697b756042e7ad9829711ae9cc363b15a",
-      "normalized_extracted_at": "2026-11-09T21:02:17Z",
-      "summary_extracted_at": "2026-11-28T18:18:12Z"
-    },
-    {
       "source_url": "https://www.commonspirit.org/content/dam/commonspiritorg/en/chisj/soky/finance/price-transparency/611334601-1437150984_saint-joseph-health-system-inc-saint-joseph-hospital_standardcharges.csv",
       "normalized_sha256": "01206b50dc40028d3227d9a1836cf458cec54826835bd932a10fbd5c09294b4f",
       "summary_sha256": "41a55c566d150d3feb6aff452ce23c3fc8d71e841181126d620f5afd04206d56",
       "normalized_extracted_at": "2026-11-10T18:11:25Z",
       "summary_extracted_at": "2026-11-04T18:49:43Z"
-    },
-    {
-      "source_url": "https://secure.claraprice.net/price-transparency/KNAL-1701801986440/machine-readable/560789196_catawba-valley-health-system_standardcharges.json",
-      "normalized_sha256": "8b338e10c2492252bb3da226144edc5cad4dee333474947459a49245ba7e1bc7",
-      "summary_sha256": "598e38d618c8c1fc456028f2c317570f41409fe18655a1de8baefd3a3932c0a6",
-      "normalized_extracted_at": "2026-11-09T21:02:30Z",
-      "summary_extracted_at": "2026-11-28T18:19:14Z"
     },
     {
       "source_url": "https://www.tennovaturkeycreek.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/452535623_tennova-turkey-creek-medical-center_standardcharges.csv",

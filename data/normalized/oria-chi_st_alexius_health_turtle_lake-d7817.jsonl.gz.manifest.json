@@ -5,7 +5,7 @@
   "source_url": "https://www.chistalexiushealth.org/content/dam/stalexiushealthorg/documents/financial/price-transparency-standard-charges/450226711-1013961820_st-alexius-medical-center_standardcharges.json",
   "source_sha256": "f4847e3aed9453dfed1158000864d9b81a40e9726fa1b765081924b5b775d0f5",
   "download_bytes": 77969675,
-  "extracted_at": "2026-11-09T21:01:54Z",
+  "extracted_at": "2026-11-29T18:51:41Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "chunked-framing",
+    "expected": null,
+    "received": 77969675
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-chi_st_alexius_health_turtle_lake-d7817__d31a17102081fd75.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-d3/oria-chi_st_alexius_health_turtle_lake-d7817__d31a17102081fd75.jsonl.gz",
     "asset_sha256": "d31a17102081fd751295479226aed0848b5dd71c6e1517f60c18edf7f85ec592",
-    "published_at": "2026-11-09T21:10:13Z"
+    "published_at": "2026-11-29T18:53:50Z"
   }
 }

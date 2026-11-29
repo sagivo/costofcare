@@ -5,7 +5,7 @@
   "source_url": "https://www.commonspirit.org/content/dam/commonspiritorg/en/chisv/soar/finance/price-transparency/710236917-1780684431_st-vincent-infirmary-medical-center_standardcharges.json",
   "source_sha256": "7ea3c68c21f1853f1dd5a1537273bbccd8ae67ce4ef6f0267b184d3cb48b41a9",
   "download_bytes": 63376241,
-  "extracted_at": "2026-11-09T21:02:28Z",
+  "extracted_at": "2026-11-29T18:52:06Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 63376241,
+    "received": 63376241
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-chi_st_vincent-2747d__7daaf5eb7057c901.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-7d/oria-chi_st_vincent-2747d__7daaf5eb7057c901.jsonl.gz",
     "asset_sha256": "7daaf5eb7057c901b299549984bb14d86022219865d26353b9fe11a106169bf7",
-    "published_at": "2026-11-09T21:10:31Z"
+    "published_at": "2026-11-29T18:53:55Z"
   }
 }

@@ -5,7 +5,7 @@
   "source_url": "https://price.chimercyhealth.org/930386868-1477590198_commonspirit-oregon_standardcharges.json",
   "source_sha256": "c6746370021a299a1a7a99d556d7d873c624c47eca0931c3203eb1278f22cf84",
   "download_bytes": 50383219,
-  "extracted_at": "2026-11-09T21:02:10Z",
+  "extracted_at": "2026-11-29T18:51:52Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 50383219,
+    "received": 50383219
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-chi_mercy_health_medical_center-2f22a__51f515da1248809d.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-51/oria-chi_mercy_health_medical_center-2f22a__51f515da1248809d.jsonl.gz",
     "asset_sha256": "51f515da1248809d198cc8f98164b5a5da464c891612060eb084e67fd6145d81",
-    "published_at": "2026-11-09T21:10:06Z"
+    "published_at": "2026-11-29T18:53:46Z"
   }
 }

@@ -5,7 +5,7 @@
   "source_url": "https://www.commonspirit.org/content/dam/commonspiritorg/en/chisv/soar/finance/price-transparency/710245507-1891778049_st-anthonys-hospital-association_standardcharges.json",
   "source_sha256": "0d7f49f39c46f2078c0b16fdc312ba121a0ab8743456fe24751064b52a87b925",
   "download_bytes": 54825171,
-  "extracted_at": "2026-11-09T21:02:09Z",
+  "extracted_at": "2026-11-29T18:51:51Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 54825171,
+    "received": 54825171
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-chi_st_vincent_morrilton-435a1__e071e16d0995e581.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-e0/oria-chi_st_vincent_morrilton-435a1__e071e16d0995e581.jsonl.gz",
     "asset_sha256": "e071e16d0995e581742aa3c46ca2665dfc4466cc805a038894012e0b49b72bb2",
-    "published_at": "2026-11-09T21:10:33Z"
+    "published_at": "2026-11-29T18:53:57Z"
   }
 }
