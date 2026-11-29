@@ -1,0 +1,25 @@
+{
+  "npi": "1295815009",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-11-29T19:35:08Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1295815009",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "KARYN",
+      "last_name": "AHO",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "492 E 13TH AVE",
+        "city": "EUGENE",
+        "state": "OR",
+        "postal_code": "974014268"
+      },
+      "last_updated": "2016-02-01"
+    }
+  ]
+}

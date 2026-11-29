@@ -1,0 +1,25 @@
+{
+  "npi": "1285177410",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-11-29T19:34:13Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1285177410",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "MICHAEL",
+      "last_name": "CRADDOCK",
+      "primary_taxonomy": "Counselor, Professional",
+      "location": {
+        "address_1": "5 N LESLIE ST",
+        "city": "ANACONDA",
+        "state": "MT",
+        "postal_code": "597119304"
+      },
+      "last_updated": "2016-11-29"
+    }
+  ]
+}

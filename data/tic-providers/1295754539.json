@@ -1,0 +1,25 @@
+{
+  "npi": "1295754539",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-11-29T19:35:02Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1295754539",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "ARI",
+      "last_name": "GOLDSMITH",
+      "primary_taxonomy": "Otolaryngology, Pediatric Otolaryngology",
+      "location": {
+        "address_1": "9020 5TH AVE FL 3",
+        "city": "BROOKLYN",
+        "state": "NY",
+        "postal_code": "112095908"
+      },
+      "last_updated": "2019-04-02"
+    }
+  ]
+}

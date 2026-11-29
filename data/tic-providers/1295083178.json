@@ -1,0 +1,25 @@
+{
+  "npi": "1295083178",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-11-29T19:34:54Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1295083178",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "ANNE",
+      "last_name": "KUBAL",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "333 N MICHIGAN AVE",
+        "city": "CHICAGO",
+        "state": "IL",
+        "postal_code": "606013901"
+      },
+      "last_updated": "2012-08-26"
+    }
+  ]
+}

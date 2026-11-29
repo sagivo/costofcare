@@ -1,0 +1,25 @@
+{
+  "npi": "1285791384",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-11-29T19:34:44Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1285791384",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "VIRGINIA",
+      "last_name": "EHRMAN",
+      "primary_taxonomy": "Marriage & Family Therapist",
+      "location": {
+        "address_1": "34 WATER ST",
+        "city": "EXCELSIOR",
+        "state": "MN",
+        "postal_code": "553311846"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

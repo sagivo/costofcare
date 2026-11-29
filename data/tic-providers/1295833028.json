@@ -1,0 +1,25 @@
+{
+  "npi": "1295833028",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-11-29T19:35:10Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1295833028",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "GRETCHEN",
+      "last_name": "BERKOWITCH",
+      "primary_taxonomy": "Clinical Nurse Specialist, Psych/Mental Health, Child & Adolescent",
+      "location": {
+        "address_1": "100 CUMMINGS CENTER",
+        "city": "BEVERLY",
+        "state": "MA",
+        "postal_code": "01915"
+      },
+      "last_updated": "2022-07-21"
+    }
+  ]
+}

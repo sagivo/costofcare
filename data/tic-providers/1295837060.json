@@ -1,0 +1,25 @@
+{
+  "npi": "1295837060",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-11-29T19:35:12Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1295837060",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "SALLY",
+      "last_name": "PEARNE",
+      "primary_taxonomy": "Psychologist",
+      "location": {
+        "address_1": "11 BALA AVE",
+        "city": "BALA CYNWYD",
+        "state": "PA",
+        "postal_code": "190043201"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}
