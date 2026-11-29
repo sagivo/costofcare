@@ -5,7 +5,7 @@
   "source_url": "https://brookingshealthsystem.pg.quadax.revenuemasters.com/cdm-files/466000069_brookings-health-system_standardcharges.csv",
   "source_sha256": "6614a40cc0ee8d9104ac2601da4a55089d77ac4cd1abde76094afb26049bf00a",
   "download_bytes": 39261861,
-  "extracted_at": "2026-11-09T21:01:37Z",
+  "extracted_at": "2026-11-29T03:13:55Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 39261861,
+    "received": 39261861
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-brookings_health_system-40410__218a361e47bce39c.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-21/oria-brookings_health_system-40410__218a361e47bce39c.jsonl.gz",
     "asset_sha256": "218a361e47bce39c4288bda916b2cd6d0f41abd4fd67c382a237ae5e0d826914",
-    "published_at": "2026-11-09T21:08:45Z"
+    "published_at": "2026-11-29T03:15:29Z"
   }
 }

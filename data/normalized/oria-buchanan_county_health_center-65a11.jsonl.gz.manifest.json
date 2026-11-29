@@ -5,7 +5,7 @@
   "source_url": "https://bchealth.org/wp-content/uploads/2026/04/420727498_Buchanan-County-Health-Center_StandardCharges.csv",
   "source_sha256": "da6968abe019c4cc97c5bb31a78a9c235913c9d29a27eec293253f215cbfc3c4",
   "download_bytes": 15685844,
-  "extracted_at": "2026-11-09T01:57:44Z",
+  "extracted_at": "2026-11-29T03:10:07Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 15685844,
+    "received": 15685844
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-buchanan_county_health_center-65a11__f359097577149378.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-f3/oria-buchanan_county_health_center-65a11__f359097577149378.jsonl.gz",
     "asset_sha256": "f359097577149378cc0cda127d3d9ad8d19c848f098bebd281648b1dcfa55256",
-    "published_at": "2026-11-09T02:01:44Z"
+    "published_at": "2026-11-29T03:15:31Z"
   }
 }
