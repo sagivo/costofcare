@@ -3,9 +3,9 @@
   "schema_version": "1.0.0",
   "records": 37,
   "source_url": "https://www.christushealth.org/-/media/christus-health/plan-care/files/bill-pay/machine-readable-files/741109836_spohnhospitalcorpuschristisouth_standardcharges.json",
-  "source_sha256": "991be3e080c95d6e128a2b35fb47a1b3fc3056382a3f40a30444ac4f9fb74c48",
+  "source_sha256": "31dd5fed1920833ad09c42b72fa987db3892881b3abaa8c044157a566c1e7f76",
   "download_bytes": 220996725,
-  "extracted_at": "2026-11-10T04:15:26Z",
+  "extracted_at": "2026-11-30T23:40:03Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 220996725,
+    "received": 220996725
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -185,10 +190,10 @@
   "row_width_mismatch_records": 0,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-e3",
-    "asset_name": "oria-christus_spohn_hospital_corpus_christi_south-8eed9__e3e8d0c7212fc5f6.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-e3/oria-christus_spohn_hospital_corpus_christi_south-8eed9__e3e8d0c7212fc5f6.jsonl.gz",
-    "asset_sha256": "e3e8d0c7212fc5f67a27056332cbe44eb4f8b700a174c814e8d744d1c008908c",
-    "published_at": "2026-11-10T04:22:21Z"
+    "release": "data-norm-32",
+    "asset_name": "oria-christus_spohn_hospital_corpus_christi_south-8eed9__32d16719ce05a503.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-32/oria-christus_spohn_hospital_corpus_christi_south-8eed9__32d16719ce05a503.jsonl.gz",
+    "asset_sha256": "32d16719ce05a503bdb497f47187bdb958899a38cff19a877e9b8fb1057b062b",
+    "published_at": "2026-11-30T23:42:25Z"
   }
 }

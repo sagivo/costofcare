@@ -5,7 +5,7 @@
   "source_url": "https://www.chihealth.com/content/dam/chihealthcom/documents/patients-and-visitors/financial-assistance/price-transparency-standard-charges/470757164-1861765034_alegent-creighton-health_standardcharges.json",
   "source_sha256": "0a919016545fdc71d2a4ae1db69083dbd9c5c38c5ea0f4db9893754efa7c06ac",
   "download_bytes": 195043022,
-  "extracted_at": "2026-11-10T04:15:21Z",
+  "extracted_at": "2026-11-30T23:40:01Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "chunked-framing",
+    "expected": null,
+    "received": 195043022
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-chi_health_plainview-9cfa2__2a440d3bb9a3fe54.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-2a/oria-chi_health_plainview-9cfa2__2a440d3bb9a3fe54.jsonl.gz",
     "asset_sha256": "2a440d3bb9a3fe544023ffcb103cec3acb8fdd831e2f7f92c2d44e13f9f81f9c",
-    "published_at": "2026-11-10T04:21:44Z"
+    "published_at": "2026-11-30T23:41:56Z"
   }
 }
