@@ -5,7 +5,7 @@
   "source_url": "https://www.chihealth.com/content/dam/chihealthcom/documents/patients-and-visitors/financial-assistance/price-transparency-standard-charges/470376601-1982675955_saint-francis-medical-center_standardcharges.json",
   "source_sha256": "0949a3a931ef2a67d6dc82e5a2433b765692d2c6f3ed7bf762de34aaeae31103",
   "download_bytes": 124712166,
-  "extracted_at": "2026-11-09T21:06:15Z",
+  "extracted_at": "2026-11-30T03:37:56Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "chunked-framing",
+    "expected": null,
+    "received": 124712166
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-chi_health_st_francis-23cfd__1128df15b4513e2a.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-11/oria-chi_health_st_francis-23cfd__1128df15b4513e2a.jsonl.gz",
     "asset_sha256": "1128df15b4513e2a087b6e20e51e4aced4fe201705063e00b21f15c8794d001d",
-    "published_at": "2026-11-09T21:09:55Z"
+    "published_at": "2026-11-30T03:40:08Z"
   }
 }
