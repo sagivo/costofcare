@@ -1,0 +1,25 @@
+{
+  "npi": "1306847439",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-01T00:23:00Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1306847439",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "SUNG",
+      "last_name": "SOHN",
+      "primary_taxonomy": "Internal Medicine, Nephrology",
+      "location": {
+        "address_1": "15 MATTHEWS ST",
+        "city": "GOSHEN",
+        "state": "NY",
+        "postal_code": "109241995"
+      },
+      "last_updated": "2025-11-07"
+    }
+  ]
+}

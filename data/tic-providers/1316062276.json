@@ -1,0 +1,25 @@
+{
+  "npi": "1316062276",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-01T00:23:40Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1316062276",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "MARTHA",
+      "last_name": "FRANKE",
+      "primary_taxonomy": "Social Worker, Clinical",
+      "location": {
+        "address_1": "4027 COUNTY ROAD 25",
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "postal_code": "554162629"
+      },
+      "last_updated": "2023-12-01"
+    }
+  ]
+}

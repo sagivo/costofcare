@@ -1,0 +1,25 @@
+{
+  "npi": "1316144462",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-01T00:23:47Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1316144462",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "MICHAEL",
+      "last_name": "STRONG",
+      "primary_taxonomy": "Marriage & Family Therapist",
+      "location": {
+        "address_1": "534 SOQUEL AVE",
+        "city": "SANTA CRUZ",
+        "state": "CA",
+        "postal_code": "950622301"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

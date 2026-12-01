@@ -1,0 +1,25 @@
+{
+  "npi": "1306824818",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-01T00:22:55Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1306824818",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "RAE",
+      "last_name": "SEDGWICK",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "311 ALLCUTT AVE",
+        "city": "BONNER SPRINGS",
+        "state": "KS",
+        "postal_code": "660121501"
+      },
+      "last_updated": "2026-07-13"
+    }
+  ]
+}
