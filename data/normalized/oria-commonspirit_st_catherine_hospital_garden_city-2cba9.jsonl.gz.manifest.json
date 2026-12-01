@@ -5,7 +5,7 @@
   "source_url": "https://csdam.widen.net/content/ms8t36akxk/original/480543721-1659360196_commonspirit-kansas-inc_standardcharges.csv",
   "source_sha256": "5bc2f1da61971e590a2f5b5b912ce041a785dcee7c6d52f02567427ef070496a",
   "download_bytes": 279056917,
-  "extracted_at": "2026-11-10T04:17:34Z",
+  "extracted_at": "2026-12-01T11:02:30Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 279056917,
+    "received": 279056917
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-commonspirit_st_catherine_hospital_garden_city-2cba9__9e8ac580b7beda14.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-9e/oria-commonspirit_st_catherine_hospital_garden_city-2cba9__9e8ac580b7beda14.jsonl.gz",
     "asset_sha256": "9e8ac580b7beda144ad123d1c1c3c5e17817d327fcea023c2c934fe179df4199",
-    "published_at": "2026-11-10T04:22:45Z"
+    "published_at": "2026-12-01T11:07:07Z"
   }
 }
