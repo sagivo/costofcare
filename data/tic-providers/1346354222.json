@@ -1,0 +1,25 @@
+{
+  "npi": "1346354222",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-02T09:28:16Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1346354222",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "MICHAEL",
+      "last_name": "HENRY",
+      "primary_taxonomy": "Psychiatry & Neurology, Psychiatry",
+      "location": {
+        "address_1": "736 CAMBRIDGE ST # QN-3P",
+        "city": "BRIGHTON",
+        "state": "MA",
+        "postal_code": "021352907"
+      },
+      "last_updated": "2012-02-15"
+    }
+  ]
+}

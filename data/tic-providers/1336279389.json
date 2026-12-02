@@ -1,0 +1,25 @@
+{
+  "npi": "1336279389",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-02T09:27:43Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1336279389",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "JESSICA",
+      "last_name": "ALVAREZ",
+      "primary_taxonomy": "Marriage & Family Therapist",
+      "location": {
+        "address_1": "901 SUNRISE AVE",
+        "city": "ROSEVILLE",
+        "state": "CA",
+        "postal_code": "956614519"
+      },
+      "last_updated": "2017-10-27"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "npi": "1336645910",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-02T09:27:53Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1336645910",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "KELLI",
+      "last_name": "SCANLON",
+      "primary_taxonomy": "Counselor, Mental Health",
+      "location": {
+        "address_1": "110 E BESSEMER AVE",
+        "city": "GREENSBORO",
+        "state": "NC",
+        "postal_code": "27401"
+      },
+      "last_updated": "2020-01-01"
+    }
+  ]
+}
