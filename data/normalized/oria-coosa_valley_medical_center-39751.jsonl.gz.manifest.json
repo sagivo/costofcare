@@ -5,7 +5,7 @@
   "source_url": "https://secure.claraprice.net/price-transparency/IXIY-1769634466888/machine-readable/201282261_coosa-valley-medical-center_standardcharges.json",
   "source_sha256": "3eded48248b33a0fa322627ed85c1b5d113275a1cc26041f0f0427aad13a009b",
   "download_bytes": 21641854,
-  "extracted_at": "2026-11-10T18:13:20Z",
+  "extracted_at": "2026-12-02T17:42:35Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 21641854,
+    "received": 21641854
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-coosa_valley_medical_center-39751__af06b59322059b3d.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-af/oria-coosa_valley_medical_center-39751__af06b59322059b3d.jsonl.gz",
     "asset_sha256": "af06b59322059b3d19ecd69990c19a293f1cf414100b344104fdbd4093b12030",
-    "published_at": "2026-11-10T18:16:26Z"
+    "published_at": "2026-12-02T17:43:54Z"
   }
 }

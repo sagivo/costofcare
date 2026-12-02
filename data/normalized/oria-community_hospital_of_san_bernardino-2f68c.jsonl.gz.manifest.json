@@ -5,7 +5,7 @@
   "source_url": "https://www.commonspirit.org/content/dam/commonspiritorg/en/dhsoc/casc/finance/price-transparency/951643373-1235290818_community-hospital-of-san-bernardino_standardcharges.json",
   "source_sha256": "2453c264ca9584d7edfcf6cf5376e861faec3ead05675dcae379956fa9bf19b8",
   "download_bytes": 154464606,
-  "extracted_at": "2026-11-10T18:14:12Z",
+  "extracted_at": "2026-12-02T17:43:07Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 154464606,
+    "received": 154464606
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-community_hospital_of_san_bernardino-2f68c__435bbb76ecb447ba.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-43/oria-community_hospital_of_san_bernardino-2f68c__435bbb76ecb447ba.jsonl.gz",
     "asset_sha256": "435bbb76ecb447ba2594af15ff180f306467ea68e011c99f25d3de2b50703947",
-    "published_at": "2026-11-10T18:16:02Z"
+    "published_at": "2026-12-02T17:43:47Z"
   }
 }
