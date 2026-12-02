@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-02T08:16:59.282931+00:00",
+  "generated_at": "2026-12-02T09:10:20.292701+00:00",
   "definition": "Measured pipeline coverage and structural QA, NOT independently verified price accuracy",
   "counts": {
     "attempted_registry_entries": 4049,
     "successful_entries": 2779,
     "distinct_successful_mrf_urls": 2779,
-    "extracted_within_24h": 0,
+    "extracted_within_24h": 2618,
     "sources_over_365_days_old": 182,
     "source_date_unparseable": 133,
-    "hospital_code_aggregates": 360225,
+    "hospital_code_aggregates": 360226,
     "row_preserving_records": 24111623
   },
   "quarantined": 9,
@@ -102,7 +102,7 @@
     "92014": 1046,
     "92134": 1134,
     "92557": 1289,
-    "93000": 1145,
+    "93000": 1146,
     "93015": 920,
     "95810": 1946,
     "97110": 2533,
