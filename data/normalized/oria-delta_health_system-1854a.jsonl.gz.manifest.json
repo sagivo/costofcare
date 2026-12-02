@@ -5,7 +5,7 @@
   "source_url": "https://www.deltahealthsystem.org/documents/640586958_delta-regional-medical-center_standardcharges.csv",
   "source_sha256": "de75a1bf9a626f9f27e71cf1eec1ca38ccafb85621ddd98225634a507cd7e2fd",
   "download_bytes": 12310604,
-  "extracted_at": "2026-11-10T18:12:23Z",
+  "extracted_at": "2026-12-02T08:14:52Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 12310604,
+    "received": 12310604
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-delta_health_system-1854a__5617e45ef5a172f5.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-56/oria-delta_health_system-1854a__5617e45ef5a172f5.jsonl.gz",
     "asset_sha256": "5617e45ef5a172f53a9d5f621705395bd7e99ff8a4d832b633f1ee658bc85b28",
-    "published_at": "2026-11-10T18:17:34Z"
+    "published_at": "2026-12-02T08:16:23Z"
   }
 }

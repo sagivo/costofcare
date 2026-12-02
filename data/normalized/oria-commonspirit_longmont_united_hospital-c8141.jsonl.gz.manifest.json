@@ -5,7 +5,7 @@
   "source_url": "https://csdam.widen.net/content/ltomberpry/original/840460697-1366465866_longmont-united-hospital_standardcharges.csv",
   "source_sha256": "e30acb02ed5e1fc4f016d5e467365c57be192539e4399b86ba928f7d1199e3c4",
   "download_bytes": 285181361,
-  "extracted_at": "2026-11-10T18:12:18Z",
+  "extracted_at": "2026-12-02T08:15:01Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 285181361,
+    "received": 285181361
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-commonspirit_longmont_united_hospital-c8141__5c1dc1608cbabfd2.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-5c/oria-commonspirit_longmont_united_hospital-c8141__5c1dc1608cbabfd2.jsonl.gz",
     "asset_sha256": "5c1dc1608cbabfd279469f735a8ba427eca3e476a94a575c4f923c59d9b0be1d",
-    "published_at": "2026-11-10T18:15:57Z"
+    "published_at": "2026-12-02T08:15:26Z"
   }
 }

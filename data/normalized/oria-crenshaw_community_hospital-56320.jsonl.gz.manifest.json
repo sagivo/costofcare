@@ -5,7 +5,7 @@
   "source_url": "https://crenshawcommunityhospital.com/wp-content/uploads/2025/10/000817582_crenshaw-community-hospital_standardcharges-2.csv",
   "source_sha256": "74191035a7db6f4ae65ede98d3fb09801c45da8fa7069dd63f1ac0dcf331651d",
   "download_bytes": 4176920,
-  "extracted_at": "2026-11-10T18:12:08Z",
+  "extracted_at": "2026-12-02T08:14:36Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 4176920,
+    "received": 4176920
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-crenshaw_community_hospital-56320__d80800cfa41028e0.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-d8/oria-crenshaw_community_hospital-56320__d80800cfa41028e0.jsonl.gz",
     "asset_sha256": "d80800cfa41028e0b6a064d242e94b96cd0326bb71ec6496abea8840e80525da",
-    "published_at": "2026-11-10T18:16:44Z"
+    "published_at": "2026-12-02T08:15:50Z"
   }
 }

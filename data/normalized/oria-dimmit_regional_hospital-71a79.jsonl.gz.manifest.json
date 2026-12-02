@@ -5,7 +5,7 @@
   "source_url": "https://secure.claraprice.net/price-transparency/RNM2687187587/machine-readable/263091251_dimmit-regional-hospital_standardcharges.json",
   "source_sha256": "2570955aa03591ba5b35a45de0ae5cd14ae77945f8f0b8a1e20012cedf8a71c5",
   "download_bytes": 8803842,
-  "extracted_at": "2026-11-10T18:12:21Z",
+  "extracted_at": "2026-12-02T08:14:49Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 8803842,
+    "received": 8803842
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-dimmit_regional_hospital-71a79__823a4889d6421133.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-82/oria-dimmit_regional_hospital-71a79__823a4889d6421133.jsonl.gz",
     "asset_sha256": "823a4889d64211339466b8d60df5ad56606e784c15addd3dcf84e2362404f973",
-    "published_at": "2026-11-10T18:17:46Z"
+    "published_at": "2026-12-02T08:16:30Z"
   }
 }

@@ -5,7 +5,7 @@
   "source_url": "https://www.cedars-sinai.org/content/dam/cedars-sinai/billing-insurance/documents/201645949_CEDARS-SINAI-MARINA-HOSPITAL_standardcharges.csv",
   "source_sha256": "07fa55de1d60cf43774f0b8603cc76de7fb389c378d0031c281ad2098ee02938",
   "download_bytes": 170043453,
-  "extracted_at": "2026-11-10T18:11:38Z",
+  "extracted_at": "2026-12-02T08:14:50Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 170043453,
+    "received": 170043453
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-cedars_sinai_marina_hospital-a64c6__05dad61969600d9d.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-05/oria-cedars_sinai_marina_hospital-a64c6__05dad61969600d9d.jsonl.gz",
     "asset_sha256": "05dad61969600d9d3fadab7332ed1c95ebfdd4101aba8e93253af0440fe9d0e3",
-    "published_at": "2026-11-10T18:15:32Z"
+    "published_at": "2026-12-02T08:15:13Z"
   }
 }
