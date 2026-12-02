@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T11:07:59.275586+00:00",
+  "generated_at": "2026-12-02T06:11:21.666977+00:00",
   "definition": "Measured pipeline coverage and structural QA, NOT independently verified price accuracy",
   "counts": {
     "attempted_registry_entries": 4049,
     "successful_entries": 2779,
     "distinct_successful_mrf_urls": 2779,
-    "extracted_within_24h": 2603,
-    "sources_over_365_days_old": 178,
+    "extracted_within_24h": 0,
+    "sources_over_365_days_old": 182,
     "source_date_unparseable": 133,
     "hospital_code_aggregates": 360225,
     "row_preserving_records": 24111623
@@ -787,7 +787,7 @@
     {
       "id": "oria-prisma_health_greer_memorial_hospital-16038",
       "flag": "source_over_365_days_old",
-      "age_days": 721
+      "age_days": 722
     },
     {
       "id": "oria-prisma_health_greer_memorial_hospital-16038",
@@ -4085,7 +4085,7 @@
     {
       "id": "oria-helen_hayes_hospital-384fa",
       "flag": "source_over_365_days_old",
-      "age_days": 883
+      "age_days": 884
     },
     {
       "id": "cambridge-medical-center",
@@ -4277,7 +4277,7 @@
     {
       "id": "oria-camden_campus-8d41d",
       "flag": "source_over_365_days_old",
-      "age_days": 672
+      "age_days": 673
     },
     {
       "id": "oria-mercy_medical_center_redding-5b623",
@@ -4352,7 +4352,7 @@
     {
       "id": "oria-st_joseph_medical_center-da348",
       "flag": "source_over_365_days_old",
-      "age_days": 708
+      "age_days": 709
     },
     {
       "id": "oria-st_joseph_medical_center-da348",
@@ -4483,12 +4483,12 @@
     {
       "id": "oria-broadlawns_cityville_clinic-3336e",
       "flag": "source_over_365_days_old",
-      "age_days": 446
+      "age_days": 447
     },
     {
       "id": "oria-willamette_valley_medical_center-eebb2",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "oria-baylor_scott_white_surgical_hospital_fort_worth-ec24e",
@@ -4941,7 +4941,7 @@
     {
       "id": "oria-madison_medical_center-c66cc",
       "flag": "source_over_365_days_old",
-      "age_days": 695
+      "age_days": 696
     },
     {
       "id": "marymount-hospital",
@@ -5506,7 +5506,7 @@
     {
       "id": "oria-saint_peters_university_hospital-8e2cd",
       "flag": "source_over_365_days_old",
-      "age_days": 377
+      "age_days": 378
     },
     {
       "id": "oria-st_joseph_hospital-f7e5f",
@@ -6507,7 +6507,7 @@
     {
       "id": "oria-boulder_city_hospital-b321d",
       "flag": "source_over_365_days_old",
-      "age_days": 427
+      "age_days": 428
     },
     {
       "id": "oria-saint_alphonsus_nampa_12th_avenue_emergency_department-6f13e",
@@ -8731,7 +8731,7 @@
     {
       "id": "oria-aspirus_lake_view_hospital-3d04a",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "oria-southwest_arkansas_regional_medical_center-40ab2",
@@ -9399,7 +9399,7 @@
     {
       "id": "oria-the_children_s_home_of_pittsburgh-c0681",
       "flag": "source_over_365_days_old",
-      "age_days": 375
+      "age_days": 376
     },
     {
       "id": "bellevue-medical-center",
@@ -10395,7 +10395,7 @@
     {
       "id": "maine-medical-center-biddeford",
       "flag": "source_over_365_days_old",
-      "age_days": 448
+      "age_days": 449
     },
     {
       "id": "oria-aspire_behavioral_health_hospital-8df3d",
@@ -10405,7 +10405,7 @@
     {
       "id": "oria-candler_hospital-15850",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "oria-reading_hospital-1d61a",
@@ -12222,7 +12222,7 @@
     {
       "id": "oria-massena_hospital-642dd",
       "flag": "source_over_365_days_old",
-      "age_days": 701
+      "age_days": 702
     },
     {
       "id": "oria-massena_hospital-642dd",
@@ -12753,7 +12753,7 @@
     {
       "id": "oria-aspirus_wisconsin_rapids_hospital-b7f22",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "oria-mercyone_newton_medical_center-d4c08",
@@ -15110,12 +15110,12 @@
     {
       "id": "oria-broadlawns_east_university_clinic-7259e",
       "flag": "source_over_365_days_old",
-      "age_days": 446
+      "age_days": 447
     },
     {
       "id": "oria-marlette_regional_hospital-05911",
       "flag": "source_over_365_days_old",
-      "age_days": 675
+      "age_days": 676
     },
     {
       "id": "oria-marlette_regional_hospital-05911",
@@ -15218,7 +15218,7 @@
     {
       "id": "oria-broadlawns_community_clinic_at_drake-0235e",
       "flag": "source_over_365_days_old",
-      "age_days": 446
+      "age_days": 447
     },
     {
       "id": "oria-chi_health_schuyler-2f71a",
@@ -17114,7 +17114,7 @@
     {
       "id": "oria-unity_health_newport-0f331",
       "flag": "source_over_365_days_old",
-      "age_days": 640
+      "age_days": 641
     },
     {
       "id": "baylor-scott-white-medical-center-temple",
@@ -17880,12 +17880,12 @@
     {
       "id": "oria-bennett_county_hospital-05482",
       "flag": "source_over_365_days_old",
-      "age_days": 697
+      "age_days": 698
     },
     {
       "id": "oria-jupiter_medical_center-f9e53",
       "flag": "source_over_365_days_old",
-      "age_days": 426
+      "age_days": 427
     },
     {
       "id": "oria-east_mountain_medical-d8bbc",
@@ -18577,7 +18577,7 @@
     {
       "id": "oria-bluffton_regional_medical_center-aff1b",
       "flag": "source_over_365_days_old",
-      "age_days": 714
+      "age_days": 715
     },
     {
       "id": "oria-east_hospital-c185e",
@@ -20143,17 +20143,17 @@
     {
       "id": "oria-aspirus_keweenaw_hospital-2fdf4",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "oria-aspirus_merrill_hospital-6671a",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "oria-aspirus_tomahawk_hospital-8300f",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "temple-health-chestnut-hill-hospital",
@@ -24864,7 +24864,7 @@
     {
       "id": "oria-rehabilitation_hospital_of_indana-d5127",
       "flag": "source_over_365_days_old",
-      "age_days": 728
+      "age_days": 729
     },
     {
       "id": "oria-rehabilitation_hospital_of_indana-d5127",
@@ -32426,12 +32426,12 @@
     {
       "id": "oria-troy_regional_medical_center-789a0",
       "flag": "source_over_365_days_old",
-      "age_days": 700
+      "age_days": 701
     },
     {
       "id": "oria-bogalusa_iop-16c67",
       "flag": "source_over_365_days_old",
-      "age_days": 426
+      "age_days": 427
     },
     {
       "id": "upmc-northwest",
@@ -32531,7 +32531,7 @@
     {
       "id": "oria-ottumwa_regional_health_center-52190",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "oria-chi_st_alexius_health_carrington-d9313",
@@ -35105,12 +35105,12 @@
     {
       "id": "oria-pershing_general_hospital-f305f",
       "flag": "source_over_365_days_old",
-      "age_days": 777
+      "age_days": 778
     },
     {
       "id": "oria-wood_county_hospital-2ed13",
       "flag": "source_over_365_days_old",
-      "age_days": 884
+      "age_days": 885
     },
     {
       "id": "oria-cimarron_memorial_hospital-3c194",
@@ -38361,7 +38361,7 @@
     {
       "id": "oria-dell_children_s_medical_center_ascension_seton-99408",
       "flag": "source_over_365_days_old",
-      "age_days": 897
+      "age_days": 898
     },
     {
       "id": "oria-cecil_r_bomar_rehabilitation_center-1e2d3",
@@ -38376,7 +38376,7 @@
     {
       "id": "oria-summit_surgical-43420",
       "flag": "source_over_365_days_old",
-      "age_days": 490
+      "age_days": 491
     },
     {
       "id": "oria-summit_surgical-43420",
@@ -38528,7 +38528,7 @@
     {
       "id": "oria-hocking_valley_community_hospital-9e119",
       "flag": "source_over_365_days_old",
-      "age_days": 753
+      "age_days": 754
     },
     {
       "id": "vcu-community-memorial-hospital",
@@ -38626,7 +38626,7 @@
     {
       "id": "oria-deckerville_community_hospital-a4c7f",
       "flag": "source_over_365_days_old",
-      "age_days": 685
+      "age_days": 686
     },
     {
       "id": "mercy-hospital-ozark",
@@ -43203,7 +43203,7 @@
     {
       "id": "oria-mosaic_life_care_at_st_joseph_medical_center-11702",
       "flag": "source_over_365_days_old",
-      "age_days": 431
+      "age_days": 432
     },
     {
       "id": "oria-mosaic_life_care_at_st_joseph_medical_center-11702",
@@ -43493,6 +43493,11 @@
     {
       "id": "oria-memorial_sloan_kettering_commack_nonna_s_garden_foundation_center-64e91",
       "flag": "unresolved_geography"
+    },
+    {
+      "id": "oria-memorial_sloan_kettering_commack_nonna_s_garden_foundation_center-64e91",
+      "flag": "source_over_365_days_old",
+      "age_days": 366
     },
     {
       "id": "oria-memorial_sloan_kettering_commack_nonna_s_garden_foundation_center-64e91",
@@ -43875,7 +43880,7 @@
     {
       "id": "oria-beacon_behavioral_hospital_new_orleans-80710",
       "flag": "source_over_365_days_old",
-      "age_days": 426
+      "age_days": 427
     },
     {
       "id": "south-pointe-hospital",
@@ -45223,7 +45228,7 @@
     {
       "id": "oria-west_covina-e275d",
       "flag": "source_over_365_days_old",
-      "age_days": 883
+      "age_days": 884
     },
     {
       "id": "oria-springfield_hospital-430b9",
@@ -45587,7 +45592,7 @@
     {
       "id": "oria-box_butte_general_hospital-d2aae",
       "flag": "source_over_365_days_old",
-      "age_days": 433
+      "age_days": 434
     },
     {
       "id": "oria-saint_marys_hospital-a2602",
@@ -46621,12 +46626,12 @@
     {
       "id": "oria-prowers_medical_center-33898",
       "flag": "source_over_365_days_old",
-      "age_days": 699
+      "age_days": 700
     },
     {
       "id": "oria-copper_springs-ba1e6",
       "flag": "source_over_365_days_old",
-      "age_days": 434
+      "age_days": 435
     },
     {
       "id": "oria-memorial_hospital_and_healthcare_center-52537",
@@ -47307,7 +47312,7 @@
     {
       "id": "oria-aspirus_wausau_hospital-377d5",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "prisma-health-patewood-hospital",
@@ -47427,7 +47432,7 @@
     {
       "id": "oria-lourdes_counseling_center-397df",
       "flag": "source_over_365_days_old",
-      "age_days": 433
+      "age_days": 434
     },
     {
       "id": "oria-lourdes_counseling_center-397df",
@@ -57215,7 +57220,7 @@
     {
       "id": "oria-cedars_sinai_marina_hospital-a64c6",
       "flag": "source_over_365_days_old",
-      "age_days": 370
+      "age_days": 371
     },
     {
       "id": "oria-cedars_sinai_marina_hospital-a64c6",
@@ -59593,7 +59598,7 @@
     {
       "id": "oria-mary_free_bed_rehabilitation_hospital-395d6",
       "flag": "source_over_365_days_old",
-      "age_days": 760
+      "age_days": 761
     },
     {
       "id": "oria-mary_free_bed_rehabilitation_hospital-395d6",
@@ -60580,7 +60585,7 @@
     {
       "id": "oria-lutheran_downtown_hospital-eb472",
       "flag": "source_over_365_days_old",
-      "age_days": 714
+      "age_days": 715
     },
     {
       "id": "oria-lutheran_downtown_hospital-eb472",
@@ -60734,12 +60739,12 @@
     {
       "id": "oria-frederick_health_hospital-4b204",
       "flag": "source_over_365_days_old",
-      "age_days": 624
+      "age_days": 625
     },
     {
       "id": "oria-coffey_county_hospital-4e8c0",
       "flag": "source_over_365_days_old",
-      "age_days": 755
+      "age_days": 756
     },
     {
       "id": "oria-ascension_columbia_st_mary_s_hospital_milwaukee_campus-1e913",
@@ -65548,7 +65553,7 @@
     {
       "id": "oria-bunkie_hospital-b9636",
       "flag": "source_over_365_days_old",
-      "age_days": 426
+      "age_days": 427
     },
     {
       "id": "upmc-hanover",
@@ -65615,7 +65620,7 @@
     {
       "id": "oria-aspirus_stanley_hospital-8cfae",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "nyu-langone-orthopedic-hospital",
@@ -67206,7 +67211,7 @@
     {
       "id": "oria-lutheran_hospital-46cf8",
       "flag": "source_over_365_days_old",
-      "age_days": 714
+      "age_days": 715
     },
     {
       "id": "oria-lutheran_hospital-46cf8",
@@ -67281,7 +67286,7 @@
     {
       "id": "oria-florida_medical_center-5f2cd",
       "flag": "source_over_365_days_old",
-      "age_days": 649
+      "age_days": 650
     },
     {
       "id": "oria-florida_medical_center-5f2cd",
@@ -68018,16 +68023,21 @@
     {
       "id": "wellstar-west-georgia-medical-center",
       "flag": "source_over_365_days_old",
-      "age_days": 487
+      "age_days": 488
     },
     {
       "id": "oria-powell_valley_healthcare_inc-4ac35",
       "flag": "source_over_365_days_old",
-      "age_days": 883
+      "age_days": 884
     },
     {
       "id": "oria-memorial_sloan_kettering_monmouth-2b6dd",
       "flag": "unresolved_geography"
+    },
+    {
+      "id": "oria-memorial_sloan_kettering_monmouth-2b6dd",
+      "flag": "source_over_365_days_old",
+      "age_days": 366
     },
     {
       "id": "oria-memorial_sloan_kettering_monmouth-2b6dd",
@@ -69106,12 +69116,12 @@
     {
       "id": "morrow-county-hospital",
       "flag": "source_over_365_days_old",
-      "age_days": 405
+      "age_days": 406
     },
     {
       "id": "oria-columbus_regional_healthcare_system-0c2e3",
       "flag": "source_over_365_days_old",
-      "age_days": 456
+      "age_days": 457
     },
     {
       "id": "doylestown-hospital",
@@ -69125,7 +69135,7 @@
     {
       "id": "oria-riverview_health_institute-1c4b0",
       "flag": "source_over_365_days_old",
-      "age_days": 456
+      "age_days": 457
     },
     {
       "id": "oria-mount_carmel_new_albany-5cb8e",
@@ -69879,7 +69889,7 @@
     {
       "id": "oria-oakwood_springs-9d7de",
       "flag": "source_over_365_days_old",
-      "age_days": 435
+      "age_days": 436
     },
     {
       "id": "oria-sunnyview_rehab_hospital-60b28",
@@ -69938,7 +69948,7 @@
     {
       "id": "oria-stafford_hospital-49827",
       "flag": "source_over_365_days_old",
-      "age_days": 701
+      "age_days": 702
     },
     {
       "id": "oria-samaritan_hospital-d992e",
@@ -69974,7 +69984,7 @@
     {
       "id": "oria-lutheran_kosciusko_hospital-36f42",
       "flag": "source_over_365_days_old",
-      "age_days": 714
+      "age_days": 715
     },
     {
       "id": "sharp-coronado-hospital",
@@ -72801,7 +72811,7 @@
     {
       "id": "oria-the_orthopedic_hospital-5d2ea",
       "flag": "source_over_365_days_old",
-      "age_days": 715
+      "age_days": 716
     },
     {
       "id": "oria-the_orthopedic_hospital-5d2ea",
@@ -72813,7 +72823,7 @@
     {
       "id": "oria-lourdes_counseling_center-9925f",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "oria-anaheim_regional_medical_center-4dbcd",
@@ -72858,7 +72868,7 @@
     {
       "id": "oria-regional_one_health_rehabilitation_hospital-4ab15",
       "flag": "source_over_365_days_old",
-      "age_days": 694
+      "age_days": 695
     },
     {
       "id": "oria-regional_one_health_rehabilitation_hospital-4ab15",
@@ -73941,12 +73951,12 @@
     {
       "id": "wellstar-kennestone-hospital",
       "flag": "source_over_365_days_old",
-      "age_days": 487
+      "age_days": 488
     },
     {
       "id": "oria-haven_behavioral_hospital_of_west_chester-eddba",
       "flag": "source_over_365_days_old",
-      "age_days": 699
+      "age_days": 700
     },
     {
       "id": "jefferson-torresdale-hospital",
@@ -74019,7 +74029,7 @@
     {
       "id": "oria-ehhs_fulton_square_clinic-3174f",
       "flag": "source_over_365_days_old",
-      "age_days": 636
+      "age_days": 637
     },
     {
       "id": "oria-grandview_medical_center-b53b0",
@@ -74220,12 +74230,12 @@
     {
       "id": "oria-metaire_iop-d9705",
       "flag": "source_over_365_days_old",
-      "age_days": 426
+      "age_days": 427
     },
     {
       "id": "oria-university_of_illinois_hospital_clinics-1dd2d",
       "flag": "source_over_365_days_old",
-      "age_days": 487
+      "age_days": 488
     },
     {
       "id": "oria-university_of_illinois_hospital_clinics-1dd2d",
@@ -74419,7 +74429,7 @@
     {
       "id": "oria-edgerton_hospital_and_health_services-50d6a",
       "flag": "source_over_365_days_old",
-      "age_days": 636
+      "age_days": 637
     },
     {
       "id": "community-hospital-of-stokes",
@@ -74652,7 +74662,7 @@
     {
       "id": "wellstar-cobb-hospital",
       "flag": "source_over_365_days_old",
-      "age_days": 487
+      "age_days": 488
     },
     {
       "id": "oria-honor_health_deer_valley_medical_center-73612",
@@ -75798,7 +75808,7 @@
     {
       "id": "wellstar-paulding-hospital",
       "flag": "source_over_365_days_old",
-      "age_days": 487
+      "age_days": 488
     },
     {
       "id": "mercy-hospital",
@@ -78699,7 +78709,7 @@
     {
       "id": "oria-philip_health-ed5ba",
       "flag": "source_over_365_days_old",
-      "age_days": 883
+      "age_days": 884
     },
     {
       "id": "oria-philip_health-ed5ba",
@@ -79103,12 +79113,12 @@
     {
       "id": "oria-columbus_springs_east-8414c",
       "flag": "source_over_365_days_old",
-      "age_days": 434
+      "age_days": 435
     },
     {
       "id": "oria-benton_city_clinic_rhc-ea7d1",
       "flag": "source_over_365_days_old",
-      "age_days": 699
+      "age_days": 700
     },
     {
       "id": "penn-medicine-chester-county-hospital",
@@ -82362,7 +82372,7 @@
     {
       "id": "oria-north_shore_health_hospital-e60fa",
       "flag": "source_over_365_days_old",
-      "age_days": 585
+      "age_days": 586
     },
     {
       "id": "oria-ummc_jackson_hospital-b32b1",
@@ -86068,7 +86078,7 @@
     {
       "id": "oria-aspirus_rhinelander_hospital-ab74c",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "novant-health-presbyterian-medical-center",
@@ -87298,7 +87308,7 @@
     {
       "id": "oria-warm_springs_medical_center-e03e2",
       "flag": "source_over_365_days_old",
-      "age_days": 873
+      "age_days": 874
     },
     {
       "id": "baylor-scott-white-medical-center-lakeway",
@@ -87380,7 +87390,7 @@
     {
       "id": "oria-usc_arcadia_hospital-04f61",
       "flag": "source_over_365_days_old",
-      "age_days": 896
+      "age_days": 897
     },
     {
       "id": "oria-ascension_st_vincent_randolph-32a37",
@@ -89690,7 +89700,7 @@
     {
       "id": "oria-good_shepherd_rehabilitation_hospital-0f7de",
       "flag": "source_over_365_days_old",
-      "age_days": 676
+      "age_days": 677
     },
     {
       "id": "oria-chi_health_st_mary_s-288ff",
@@ -89786,7 +89796,7 @@
     {
       "id": "oria-kedren_community_health_center_inc-90a62",
       "flag": "source_over_365_days_old",
-      "age_days": 412
+      "age_days": 413
     },
     {
       "id": "oria-inspira_medical_center_vineland-54403",
@@ -90961,7 +90971,7 @@
     {
       "id": "oria-aspirus_stevens_point_hospital-277b6",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "oria-baylor_surgical_hospital_at_las_colinas-9bb9f",
@@ -91204,7 +91214,7 @@
     {
       "id": "oria-beacon_behavioral_hospital_northshore_lacombe-dafae",
       "flag": "source_over_365_days_old",
-      "age_days": 426
+      "age_days": 427
     },
     {
       "id": "oria-highland_district_hospital-ac2a2",
@@ -91216,7 +91226,7 @@
     {
       "id": "oria-dukes_memorial_hospital-e07f1",
       "flag": "source_over_365_days_old",
-      "age_days": 713
+      "age_days": 714
     },
     {
       "id": "oria-dukes_memorial_hospital-e07f1",
@@ -92221,7 +92231,7 @@
     {
       "id": "oria-horizon_specialty_hospital_of_las_vegas-5b877",
       "flag": "source_over_365_days_old",
-      "age_days": 699
+      "age_days": 700
     },
     {
       "id": "mercy-women-s-health-carthage",
@@ -92283,7 +92293,7 @@
     {
       "id": "oria-lutheran_children_s_hospital-16069",
       "flag": "source_over_365_days_old",
-      "age_days": 714
+      "age_days": 715
     },
     {
       "id": "oria-lutheran_children_s_hospital-16069",
@@ -92736,7 +92746,7 @@
     {
       "id": "oria-changes_dublin_springs-65c1d",
       "flag": "source_over_365_days_old",
-      "age_days": 435
+      "age_days": 436
     },
     {
       "id": "oria-baylor_orthopedic_and_spine_hospital_at_arlington-2ca2f",
@@ -92974,7 +92984,7 @@
     {
       "id": "oria-holyoke_medical_center-9cf49",
       "flag": "source_over_365_days_old",
-      "age_days": 678
+      "age_days": 679
     },
     {
       "id": "oria-nemours_children_s_health_becks_woods-704e7",
@@ -94218,6 +94228,11 @@
       "payer": "Aetna",
       "flag": "wide_payer_range_review",
       "ratio": 2328.0
+    },
+    {
+      "id": "oria-franklin_hospital_district-25570",
+      "flag": "source_over_365_days_old",
+      "age_days": 366
     },
     {
       "id": "oria-franklin_hospital_district-25570",
@@ -96867,12 +96882,12 @@
     {
       "id": "oria-ben_taub_hospital-7719f",
       "flag": "source_over_365_days_old",
-      "age_days": 524
+      "age_days": 525
     },
     {
       "id": "oria-casey_county_hospital-684aa",
       "flag": "source_over_365_days_old",
-      "age_days": 395
+      "age_days": 396
     },
     {
       "id": "oria-ahn_wexford_hospital-2bdd9",
@@ -96884,7 +96899,7 @@
     {
       "id": "oria-crenshaw_community_hospital-56320",
       "flag": "source_over_365_days_old",
-      "age_days": 414
+      "age_days": 415
     },
     {
       "id": "mercy-hospital-waldron",
@@ -96914,7 +96929,7 @@
     {
       "id": "wellstar-sylvan-grove-hospital",
       "flag": "source_over_365_days_old",
-      "age_days": 487
+      "age_days": 488
     },
     {
       "id": "oria-corona_regional_medical_center-87e2c",
@@ -98109,7 +98124,7 @@
     {
       "id": "oria-miners_colfax_medical_center-2fd54",
       "flag": "source_over_365_days_old",
-      "age_days": 565
+      "age_days": 566
     },
     {
       "id": "mercy-hospital-healdton",
@@ -98118,7 +98133,7 @@
     {
       "id": "oria-harris_health_lyndon_b_johnson_hospital-c7862",
       "flag": "source_over_365_days_old",
-      "age_days": 524
+      "age_days": 525
     },
     {
       "id": "baylor-scott-white-medical-center-austin",
@@ -101731,7 +101746,7 @@
     {
       "id": "oria-trinity_medical-55ebf",
       "flag": "source_over_365_days_old",
-      "age_days": 768
+      "age_days": 769
     },
     {
       "id": "oria-trinity_medical-55ebf",
@@ -101743,12 +101758,12 @@
     {
       "id": "oria-changes_denver_springs-9196a",
       "flag": "source_over_365_days_old",
-      "age_days": 435
+      "age_days": 436
     },
     {
       "id": "oria-louis_a_weiss_memorial_hospital-17a87",
       "flag": "source_over_365_days_old",
-      "age_days": 624
+      "age_days": 625
     },
     {
       "id": "oria-the_women_s_hospital-bd244",
@@ -105246,7 +105261,7 @@
     {
       "id": "oria-glenwood_regional_medical_center-520fd",
       "flag": "source_over_365_days_old",
-      "age_days": 622
+      "age_days": 623
     },
     {
       "id": "oria-st_joseph_s_medical_center_of_stockton-dbb71",
@@ -105559,7 +105574,7 @@
     {
       "id": "oria-comanche_county_hospital-222ad",
       "flag": "source_over_365_days_old",
-      "age_days": 621
+      "age_days": 622
     },
     {
       "id": "oria-ohio_valley_medical_center-e37f1",
@@ -116925,7 +116940,7 @@
     {
       "id": "oria-aspirus_plover_hospital-85e65",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "oria-jefferson_hospital-565ea",
@@ -116986,7 +117001,7 @@
     {
       "id": "oria-beacon_behavioral_hospital_new_orleans-3c22c",
       "flag": "source_over_365_days_old",
-      "age_days": 533
+      "age_days": 534
     },
     {
       "id": "oria-ochiltree_general_hospital-7c8ac",
@@ -120623,7 +120638,7 @@
     {
       "id": "oria-howard_young_medical_center-ec7cc",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "mercy-rehabilitation-hospital-oklahoma-city",
@@ -121404,7 +121419,7 @@
     {
       "id": "oria-driscoll_children_s_hospital-14e6c",
       "flag": "source_over_365_days_old",
-      "age_days": 421
+      "age_days": 422
     },
     {
       "id": "oria-mercyone_west_des_moines_medical_center-50f0b",
@@ -122519,7 +122534,7 @@
     {
       "id": "oria-coral_gables_hospital-d3ef4",
       "flag": "source_over_365_days_old",
-      "age_days": 648
+      "age_days": 649
     },
     {
       "id": "oria-coral_gables_hospital-d3ef4",
@@ -124934,7 +124949,7 @@
     {
       "id": "oria-aspirus_medford_hospital-1e11c",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "oria-medical_center_enterprise-34dd6",
@@ -125320,7 +125335,7 @@
     {
       "id": "oria-carrollton_springs-3f47f",
       "flag": "source_over_365_days_old",
-      "age_days": 434
+      "age_days": 435
     },
     {
       "id": "boston-medical-center-south",
@@ -125418,7 +125433,7 @@
     {
       "id": "oria-hardtner_medical_center-3323a",
       "flag": "source_over_365_days_old",
-      "age_days": 698
+      "age_days": 699
     },
     {
       "id": "sharp-mary-birch-hospital-for-women-and-newborns",
@@ -133505,7 +133520,7 @@
     {
       "id": "oria-mosaic_medical_center_maryville-3c255",
       "flag": "source_over_365_days_old",
-      "age_days": 431
+      "age_days": 432
     },
     {
       "id": "oria-mosaic_medical_center_maryville-3c255",
@@ -133776,7 +133791,7 @@
     {
       "id": "oria-rainier_springs-1fdb5",
       "flag": "source_over_365_days_old",
-      "age_days": 435
+      "age_days": 436
     },
     {
       "id": "oria-inspira_health_center_woodbury-d8024",
@@ -133900,7 +133915,7 @@
     {
       "id": "uchealth-parkview-pueblo-west-hospital",
       "flag": "source_over_365_days_old",
-      "age_days": 395
+      "age_days": 396
     },
     {
       "id": "rush-oak-park-hospital-inc",
@@ -135181,7 +135196,7 @@
     {
       "id": "oria-stewart_memorial_community_hospital-c7e7d",
       "flag": "source_over_365_days_old",
-      "age_days": 784
+      "age_days": 785
     },
     {
       "id": "oria-saint_francis_hospital-7cd6a",
@@ -135909,7 +135924,7 @@
     {
       "id": "oria-copper_springs_east-9b997",
       "flag": "source_over_365_days_old",
-      "age_days": 434
+      "age_days": 435
     },
     {
       "id": "oria-washington_county_hospital-b4cc3",
@@ -136810,7 +136825,7 @@
     {
       "id": "mainehealth-memorial-hospital",
       "flag": "source_over_365_days_old",
-      "age_days": 448
+      "age_days": 449
     },
     {
       "id": "oria-st_john_s_regional_medical_center-06871",
@@ -136963,7 +136978,7 @@
     {
       "id": "oria-unity_health_jacksonville-168a6",
       "flag": "source_over_365_days_old",
-      "age_days": 640
+      "age_days": 641
     },
     {
       "id": "oria-cogdell_memorial_hospital-75ced",
@@ -137282,7 +137297,7 @@
     {
       "id": "oria-johnson_regional_medical_center-f43b6",
       "flag": "source_over_365_days_old",
-      "age_days": 371
+      "age_days": 372
     },
     {
       "id": "oria-carle_hoopeston_regional_health_center-57197",
@@ -141051,7 +141066,7 @@
     {
       "id": "oria-metro_nashville_general_hospital-d11c5",
       "flag": "source_over_365_days_old",
-      "age_days": 883
+      "age_days": 884
     },
     {
       "id": "oria-metro_nashville_general_hospital-d11c5",
@@ -141122,7 +141137,7 @@
     {
       "id": "oria-spencer_municipal_hospital-d925b",
       "flag": "source_over_365_days_old",
-      "age_days": 883
+      "age_days": 884
     },
     {
       "id": "oria-mishawaka_medical_center-9a01c",
@@ -143924,7 +143939,7 @@
     {
       "id": "oria-palmetto_general_hospital-b8e14",
       "flag": "source_over_365_days_old",
-      "age_days": 649
+      "age_days": 650
     },
     {
       "id": "oria-palmetto_general_hospital-b8e14",
@@ -145294,7 +145309,7 @@
     {
       "id": "oria-keefe_memorial_health_service_district-71673",
       "flag": "source_over_365_days_old",
-      "age_days": 519
+      "age_days": 520
     },
     {
       "id": "oria-piedmont_augusta-1bed1",
@@ -147438,7 +147453,7 @@
     {
       "id": "oria-adams_county_regional_medical_center-dfc89",
       "flag": "source_over_365_days_old",
-      "age_days": 706
+      "age_days": 707
     },
     {
       "id": "oria-adams_county_regional_medical_center-dfc89",
@@ -147653,7 +147668,7 @@
     {
       "id": "oria-mckenzie_health_system-2b66d",
       "flag": "source_over_365_days_old",
-      "age_days": 549
+      "age_days": 550
     },
     {
       "id": "oria-mckenzie_health_system-2b66d",
@@ -148346,7 +148361,7 @@
     {
       "id": "oria-aspirus_ironwood_hospital-68d5d",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "oria-rolling_plains_memorial_hospital-50a63",
@@ -150327,7 +150342,7 @@
     {
       "id": "oria-star_valley_health-0dc39",
       "flag": "source_over_365_days_old",
-      "age_days": 749
+      "age_days": 750
     },
     {
       "id": "oria-methodist_fremont_health-e3b84",
@@ -154371,7 +154386,7 @@
     {
       "id": "uchealth-poudre-valley-hospital",
       "flag": "source_over_365_days_old",
-      "age_days": 395
+      "age_days": 396
     },
     {
       "id": "uchealth-poudre-valley-hospital",
@@ -155435,7 +155450,7 @@
     {
       "id": "oria-dupont_hospital-7a1a5",
       "flag": "source_over_365_days_old",
-      "age_days": 714
+      "age_days": 715
     },
     {
       "id": "oria-dupont_hospital-7a1a5",
@@ -155508,7 +155523,7 @@
     {
       "id": "oria-jefferson_community_health_life-de7f1",
       "flag": "source_over_365_days_old",
-      "age_days": 426
+      "age_days": 427
     },
     {
       "id": "oria-orange_county_global_medical_center-1a8c0",
@@ -155761,7 +155776,7 @@
     {
       "id": "wellstar-windy-hill-hospital",
       "flag": "source_over_365_days_old",
-      "age_days": 487
+      "age_days": 488
     },
     {
       "id": "oria-castro_county_hospital_district_dba_plains_memorial_hospital-a174d",
@@ -157115,7 +157130,7 @@
     {
       "id": "oria-hugh_chatham_memorial_hospital-9e516",
       "flag": "source_over_365_days_old",
-      "age_days": 699
+      "age_days": 700
     },
     {
       "id": "oria-hugh_chatham_memorial_hospital-9e516",
@@ -158188,7 +158203,7 @@
     {
       "id": "wellstar-douglas-hospital",
       "flag": "source_over_365_days_old",
-      "age_days": 487
+      "age_days": 488
     },
     {
       "id": "oria-rural_wellness_anadarko-b082c",
@@ -158862,7 +158877,7 @@
     {
       "id": "oria-university_health_truman_medical_center-2fb10",
       "flag": "source_over_365_days_old",
-      "age_days": 729
+      "age_days": 730
     },
     {
       "id": "oria-christus_southeast_texas_st_elizabeth-df32e",
@@ -158881,12 +158896,12 @@
     {
       "id": "oria-bowen_health_inc-2ba01",
       "flag": "source_over_365_days_old",
-      "age_days": 399
+      "age_days": 400
     },
     {
       "id": "oria-mary_washington_hospital-14d00",
       "flag": "source_over_365_days_old",
-      "age_days": 701
+      "age_days": 702
     },
     {
       "id": "oria-mercyone_clinton_medical_center-25c6a",
@@ -160014,7 +160029,7 @@
     {
       "id": "oria-alexandria_iop-9ae1a",
       "flag": "source_over_365_days_old",
-      "age_days": 426
+      "age_days": 427
     },
     {
       "id": "oria-carmi_family_medicine-d42fa",
@@ -160291,7 +160306,7 @@
     {
       "id": "oria-changes_westpark_springs-f1e61",
       "flag": "source_over_365_days_old",
-      "age_days": 435
+      "age_days": 436
     },
     {
       "id": "oria-medstar_montgomery_medical_center-5d71e",
@@ -160576,6 +160591,11 @@
     {
       "id": "oria-memorial_sloan_kettering_basking_ridge-355c5",
       "flag": "unresolved_geography"
+    },
+    {
+      "id": "oria-memorial_sloan_kettering_basking_ridge-355c5",
+      "flag": "source_over_365_days_old",
+      "age_days": 366
     },
     {
       "id": "oria-memorial_sloan_kettering_basking_ridge-355c5",
@@ -161318,7 +161338,7 @@
     {
       "id": "wellstar-spalding-regional-hospital",
       "flag": "source_over_365_days_old",
-      "age_days": 487
+      "age_days": 488
     },
     {
       "id": "oria-morton_plant_north_bay_hospital-109de",
@@ -163142,7 +163162,7 @@
     {
       "id": "oria-schneck_medical_center-98538",
       "flag": "source_over_365_days_old",
-      "age_days": 1042
+      "age_days": 1043
     },
     {
       "id": "oria-oklahoma_heart_hospital-6b1d9",
@@ -164846,7 +164866,7 @@
     {
       "id": "oria-hills_and_dales_general_both-9a6d9",
       "flag": "source_over_365_days_old",
-      "age_days": 699
+      "age_days": 700
     },
     {
       "id": "oria-poplar_bluff_regional_medical_center-49d32",
@@ -167147,7 +167167,7 @@
     {
       "id": "oria-western_missouri_medical_center-4e0ac",
       "flag": "source_over_365_days_old",
-      "age_days": 730
+      "age_days": 731
     },
     {
       "id": "oria-northwest_texas_healthcare_system_surgery_center-fb2ad",
@@ -167166,12 +167186,12 @@
     {
       "id": "oria-aspirus_iron_river_hospital-c799a",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "oria-parkside_psychiatric_hospital-62230",
       "flag": "source_over_365_days_old",
-      "age_days": 371
+      "age_days": 372
     },
     {
       "id": "oria-lafollette_medical_center-e040b",
@@ -170540,7 +170560,7 @@
     {
       "id": "oria-dardanelle_regional_llc_dba_dardanelle_regional_medical_center-8344e",
       "flag": "source_over_365_days_old",
-      "age_days": 409
+      "age_days": 410
     },
     {
       "id": "oria-pam_rehabilitation_hospital_of_allen-bd1ed",
@@ -170601,7 +170621,7 @@
     {
       "id": "oria-aspirus_eagle_river_hospital-99d74",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "oria-mission_regional_medical_center-47f00",
@@ -170984,12 +171004,12 @@
     {
       "id": "oria-aspirus_langlade_hospital-45851",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "oria-changes_cottonwood_springs-d3a9a",
       "flag": "source_over_365_days_old",
-      "age_days": 432
+      "age_days": 433
     },
     {
       "id": "oria-capital_health_at_deborah_emergency-7ceb2",
@@ -171071,7 +171091,7 @@
     {
       "id": "oria-hebrew_rehabilitation_center-21e08",
       "flag": "source_over_365_days_old",
-      "age_days": 609
+      "age_days": 610
     },
     {
       "id": "oria-cuero_regional_hospital-91e4b",
@@ -171776,7 +171796,7 @@
     {
       "id": "oria-aspirus_divine_savior_hospital-3f77f",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "st-mary-s-medical-center",
@@ -172322,7 +172342,7 @@
     {
       "id": "oria-hialeah_hospital-4a51f",
       "flag": "source_over_365_days_old",
-      "age_days": 648
+      "age_days": 649
     },
     {
       "id": "oria-hialeah_hospital-4a51f",
@@ -172405,7 +172425,7 @@
     {
       "id": "oria-kansas_surgery_recovery_center_llc-6da79",
       "flag": "source_over_365_days_old",
-      "age_days": 616
+      "age_days": 617
     },
     {
       "id": "oria-big_sandy_medical_center-94ae7",
@@ -172415,7 +172435,7 @@
     {
       "id": "oria-nassau_university_medical_center-fe8f5",
       "flag": "source_over_365_days_old",
-      "age_days": 399
+      "age_days": 400
     },
     {
       "id": "oria-nassau_university_medical_center-fe8f5",
@@ -174013,7 +174033,7 @@
     {
       "id": "oria-ascension_seton_williamson-7985a",
       "flag": "source_over_365_days_old",
-      "age_days": 897
+      "age_days": 898
     },
     {
       "id": "oria-behavioral_health_center-33201",
@@ -175338,12 +175358,12 @@
     {
       "id": "wellstar-north-fulton-hospital",
       "flag": "source_over_365_days_old",
-      "age_days": 487
+      "age_days": 488
     },
     {
       "id": "uchealth-parkview-medical-center",
       "flag": "source_over_365_days_old",
-      "age_days": 395
+      "age_days": 396
     },
     {
       "id": "oria-physicians_regional_healthcare_system_north-17f2f",
@@ -175374,7 +175394,7 @@
     {
       "id": "oria-santa_rosa_medical_center-f26a0",
       "flag": "source_over_365_days_old",
-      "age_days": 711
+      "age_days": 712
     },
     {
       "id": "oria-santa_rosa_medical_center-f26a0",
@@ -175565,7 +175585,7 @@
     {
       "id": "oria-woodland_springs-acd09",
       "flag": "source_over_365_days_old",
-      "age_days": 435
+      "age_days": 436
     },
     {
       "id": "mercy-hospital-washington",
@@ -176568,7 +176588,7 @@
     {
       "id": "oria-meade_district_hospital-74010",
       "flag": "source_over_365_days_old",
-      "age_days": 700
+      "age_days": 701
     },
     {
       "id": "jefferson-frankford-hospital",
@@ -176602,7 +176622,7 @@
     {
       "id": "oria-north_alabama_shoals_hospital-74de3",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "oria-piedmont_macon-564a9",
@@ -176815,7 +176835,7 @@
     {
       "id": "oria-changes_highland_springs-b4ea0",
       "flag": "source_over_365_days_old",
-      "age_days": 413
+      "age_days": 414
     },
     {
       "id": "oria-st_james_hospital-7c57b",
@@ -177182,7 +177202,7 @@
     {
       "id": "oria-randolph_health-bcd21",
       "flag": "source_over_365_days_old",
-      "age_days": 701
+      "age_days": 702
     },
     {
       "id": "vcu-medical-center",
@@ -177398,7 +177418,7 @@
     {
       "id": "oria-west_suburban_medical_center-2a756",
       "flag": "source_over_365_days_old",
-      "age_days": 624
+      "age_days": 625
     },
     {
       "id": "oria-west_suburban_medical_center-2a756",
@@ -177494,7 +177514,7 @@
     {
       "id": "oria-carroll_county_memorial_hospital-f9906",
       "flag": "source_over_365_days_old",
-      "age_days": 877
+      "age_days": 878
     },
     {
       "id": "mercy-hospital-st-louis",
@@ -177636,7 +177656,7 @@
     {
       "id": "oria-mt_washington_pediatric_hospital-533d3",
       "flag": "source_over_365_days_old",
-      "age_days": 391
+      "age_days": 392
     },
     {
       "id": "oria-christus_st_michael_hospital_atlanta-7f4b7",
@@ -178335,7 +178355,7 @@
     {
       "id": "oria-driscoll_children_s_hospital-03143",
       "flag": "source_over_365_days_old",
-      "age_days": 421
+      "age_days": 422
     },
     {
       "id": "oria-anaheim_global_medical_center-2a27d",
@@ -178996,7 +179016,7 @@
     {
       "id": "oria-north_shore_medical_center-ac85b",
       "flag": "source_over_365_days_old",
-      "age_days": 648
+      "age_days": 649
     },
     {
       "id": "oria-north_shore_medical_center-ac85b",
@@ -179337,7 +179357,7 @@
     {
       "id": "oria-aspirus_st_luke_s_hospital-0e57e",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "oria-titusville_area_hospital-b378d",
@@ -180294,7 +180314,7 @@
     {
       "id": "oria-medical_center_of_southeast_texas-20313",
       "flag": "source_over_365_days_old",
-      "age_days": 705
+      "age_days": 706
     },
     {
       "id": "oria-throckmorton_county_memorial_hospital-af688",
@@ -180500,12 +180520,12 @@
     {
       "id": "oria-bear_valley_community_hospital-aaf3e",
       "flag": "source_over_365_days_old",
-      "age_days": 824
+      "age_days": 825
     },
     {
       "id": "oria-beckett_springs-4c5d7",
       "flag": "source_over_365_days_old",
-      "age_days": 432
+      "age_days": 433
     },
     {
       "id": "mercy-rehabilitation-hospital-st-louis",
@@ -180519,7 +180539,7 @@
     {
       "id": "oria-community_healthcare_system_hospital-da4ec",
       "flag": "source_over_365_days_old",
-      "age_days": 657
+      "age_days": 658
     },
     {
       "id": "oria-community_healthcare_system_hospital-da4ec",
@@ -181775,7 +181795,7 @@
     {
       "id": "oria-northern_itasca_hospital_district-24676",
       "flag": "source_over_365_days_old",
-      "age_days": 648
+      "age_days": 649
     },
     {
       "id": "upmc-community-osteopathic",
@@ -181969,7 +181989,7 @@
     {
       "id": "oria-mosaic_medical_center_albany-62ca1",
       "flag": "source_over_365_days_old",
-      "age_days": 431
+      "age_days": 432
     },
     {
       "id": "oria-methodist_hospitals_northlake_campus-d057d",
@@ -182228,7 +182248,7 @@
     {
       "id": "oria-north_alabama_medical_center-9c1e0",
       "flag": "source_over_365_days_old",
-      "age_days": 518
+      "age_days": 519
     },
     {
       "id": "mercy-primary-care-stoddard",
@@ -182251,7 +182271,7 @@
     {
       "id": "oria-opelousas_iop-5c6b5",
       "flag": "source_over_365_days_old",
-      "age_days": 426
+      "age_days": 427
     },
     {
       "id": "oria-jackson_county_hospital_district-528fb",
@@ -182784,7 +182804,7 @@
     {
       "id": "oria-unity_health_white_county_medical_center-ccddc",
       "flag": "source_over_365_days_old",
-      "age_days": 640
+      "age_days": 641
     },
     {
       "id": "mercy-hospital-perry-rhc-i",
@@ -182793,7 +182813,7 @@
     {
       "id": "oria-ehhs_milton_clinic-e0944",
       "flag": "source_over_365_days_old",
-      "age_days": 636
+      "age_days": 637
     },
     {
       "id": "oria-southwest_healthcare-d3797",
@@ -183351,7 +183371,7 @@
     {
       "id": "oria-changes_rock_springs-2319e",
       "flag": "source_over_365_days_old",
-      "age_days": 435
+      "age_days": 436
     },
     {
       "id": "oria-baylor_scott_white_texas_spine_and_joint_hospital-230e5",
@@ -183363,7 +183383,7 @@
     {
       "id": "oria-university_health_lakewood_medical_center-9b10d",
       "flag": "source_over_365_days_old",
-      "age_days": 729
+      "age_days": 730
     },
     {
       "id": "oria-ward_memorial_hospital-c21a0",
@@ -183937,7 +183957,7 @@
     {
       "id": "oria-carewell_health-8a503",
       "flag": "source_over_365_days_old",
-      "age_days": 532
+      "age_days": 533
     },
     {
       "id": "oria-carewell_health-8a503",
@@ -184346,7 +184366,7 @@
     {
       "id": "oria-northern_inyo_healthcare_district_hospital-1f816",
       "flag": "source_over_365_days_old",
-      "age_days": 791
+      "age_days": 792
     },
     {
       "id": "temple-women-families-hospital",
@@ -185947,7 +185967,7 @@
     {
       "id": "oria-broadlawns_clinics-206b4",
       "flag": "source_over_365_days_old",
-      "age_days": 587
+      "age_days": 588
     },
     {
       "id": "scripps-memorial-hospital-la-jolla",
