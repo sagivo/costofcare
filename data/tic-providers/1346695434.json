@@ -1,0 +1,25 @@
+{
+  "npi": "1346695434",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-03T13:51:56Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1346695434",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "SUMMER",
+      "last_name": "BOWMAN",
+      "primary_taxonomy": "Counselor, Professional",
+      "location": {
+        "address_1": "202 FOLKSTONE RD",
+        "city": "HOLLY RIDGE",
+        "state": "NC",
+        "postal_code": "284457546"
+      },
+      "last_updated": "2020-12-30"
+    }
+  ]
+}

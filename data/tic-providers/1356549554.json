@@ -1,0 +1,25 @@
+{
+  "npi": "1356549554",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-03T13:52:23Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1356549554",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "ERICKA",
+      "last_name": "BOHNEL",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "44 LONGWOOD AVE UNIT 889",
+        "city": "HYANNIS PORT",
+        "state": "MA",
+        "postal_code": "026477039"
+      },
+      "last_updated": "2024-03-01"
+    }
+  ]
+}

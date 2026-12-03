@@ -1,0 +1,25 @@
+{
+  "npi": "1356400725",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-03T13:52:10Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1356400725",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "IRA",
+      "last_name": "NEUSTADT",
+      "primary_taxonomy": "Psychiatry & Neurology, Neurology",
+      "location": {
+        "address_1": "30 MATTHEWS ST",
+        "city": "GOSHEN",
+        "state": "NY",
+        "postal_code": "109241985"
+      },
+      "last_updated": "2017-05-19"
+    }
+  ]
+}

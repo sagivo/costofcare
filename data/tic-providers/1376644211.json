@@ -1,0 +1,25 @@
+{
+  "npi": "1376644211",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-03T13:53:24Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1376644211",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "CHRISTINA",
+      "last_name": "TAYLOR",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "2335 BLACK ROCK TPKE",
+        "city": "FAIRFIELD",
+        "state": "CT",
+        "postal_code": "068253220"
+      },
+      "last_updated": "2023-09-18"
+    }
+  ]
+}
