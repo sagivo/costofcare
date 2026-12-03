@@ -5,7 +5,7 @@
   "source_url": "https://secure.claraprice.net/price-transparency/YTLS-1743523485849/machine-readable/470532605_gothenburg-health_standardcharges.json",
   "source_sha256": "d55fe324318aa9d5d5cb53e5c065d36694cc5af01a7ee920a36f5f5d338cebfe",
   "download_bytes": 7885330,
-  "extracted_at": "2026-11-11T02:06:11Z",
+  "extracted_at": "2026-12-03T21:42:44Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 7885330,
+    "received": 7885330
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-gothenburg_health-d9d36__85c9e37b86db5cc6.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-85/oria-gothenburg_health-d9d36__85c9e37b86db5cc6.jsonl.gz",
     "asset_sha256": "85c9e37b86db5cc624d73b35d14c5a0653795a0c9540654482c541536627c703",
-    "published_at": "2026-11-11T02:09:49Z"
+    "published_at": "2026-12-03T21:45:54Z"
   }
 }

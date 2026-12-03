@@ -1,23 +1,162 @@
 {
-  "generated_at": "2026-12-03T13:01:23.881357+00:00",
-  "records_scanned": 293760,
+  "generated_at": "2026-12-03T21:47:17.724556+00:00",
+  "records_scanned": 105950,
   "quarantined": 9,
-  "flag_counts": {},
-  "review_examples": [],
+  "flag_counts": {
+    "large_published_amount_review": 17
+  },
+  "review_examples": [
+    {
+      "flag": "large_published_amount_review",
+      "source_id": "oria-guadalupe_county_hospital-e99c1",
+      "source_record_ordinal": 322,
+      "source_sha256": "349168ffd744b0125d4a17d4ec90498387ba445fb072ac1152832a04d8f0e14f",
+      "field": "standard_charge_dollar",
+      "raw_value": 1132866
+    },
+    {
+      "flag": "large_published_amount_review",
+      "source_id": "oria-guadalupe_county_hospital-e99c1",
+      "source_record_ordinal": 326,
+      "source_sha256": "349168ffd744b0125d4a17d4ec90498387ba445fb072ac1152832a04d8f0e14f",
+      "field": "standard_charge_dollar",
+      "raw_value": 1116990
+    },
+    {
+      "flag": "large_published_amount_review",
+      "source_id": "oria-guadalupe_county_hospital-e99c1",
+      "source_record_ordinal": 327,
+      "source_sha256": "349168ffd744b0125d4a17d4ec90498387ba445fb072ac1152832a04d8f0e14f",
+      "field": "standard_charge_dollar",
+      "raw_value": 1263276
+    },
+    {
+      "flag": "large_published_amount_review",
+      "source_id": "oria-guadalupe_county_hospital-e99c1",
+      "source_record_ordinal": 328,
+      "source_sha256": "349168ffd744b0125d4a17d4ec90498387ba445fb072ac1152832a04d8f0e14f",
+      "field": "standard_charge_dollar",
+      "raw_value": 1797768
+    },
+    {
+      "flag": "large_published_amount_review",
+      "source_id": "oria-guadalupe_county_hospital-e99c1",
+      "source_record_ordinal": 392,
+      "source_sha256": "349168ffd744b0125d4a17d4ec90498387ba445fb072ac1152832a04d8f0e14f",
+      "field": "standard_charge_dollar",
+      "raw_value": 1176336
+    },
+    {
+      "flag": "large_published_amount_review",
+      "source_id": "oria-guadalupe_county_hospital-e99c1",
+      "source_record_ordinal": 394,
+      "source_sha256": "349168ffd744b0125d4a17d4ec90498387ba445fb072ac1152832a04d8f0e14f",
+      "field": "standard_charge_dollar",
+      "raw_value": 1214892
+    },
+    {
+      "flag": "large_published_amount_review",
+      "source_id": "oria-guadalupe_county_hospital-e99c1",
+      "source_record_ordinal": 395,
+      "source_sha256": "349168ffd744b0125d4a17d4ec90498387ba445fb072ac1152832a04d8f0e14f",
+      "field": "standard_charge_dollar",
+      "raw_value": 1177470
+    },
+    {
+      "flag": "large_published_amount_review",
+      "source_id": "oria-guadalupe_county_hospital-e99c1",
+      "source_record_ordinal": 396,
+      "source_sha256": "349168ffd744b0125d4a17d4ec90498387ba445fb072ac1152832a04d8f0e14f",
+      "field": "standard_charge_dollar",
+      "raw_value": 1323756
+    },
+    {
+      "flag": "large_published_amount_review",
+      "source_id": "oria-guadalupe_county_hospital-e99c1",
+      "source_record_ordinal": 397,
+      "source_sha256": "349168ffd744b0125d4a17d4ec90498387ba445fb072ac1152832a04d8f0e14f",
+      "field": "standard_charge_dollar",
+      "raw_value": 1904364
+    },
+    {
+      "flag": "large_published_amount_review",
+      "source_id": "oria-guadalupe_county_hospital-e99c1",
+      "source_record_ordinal": 480,
+      "source_sha256": "349168ffd744b0125d4a17d4ec90498387ba445fb072ac1152832a04d8f0e14f",
+      "field": "standard_charge_dollar",
+      "raw_value": 1155924
+    },
+    {
+      "flag": "large_published_amount_review",
+      "source_id": "oria-guadalupe_county_hospital-e99c1",
+      "source_record_ordinal": 481,
+      "source_sha256": "349168ffd744b0125d4a17d4ec90498387ba445fb072ac1152832a04d8f0e14f",
+      "field": "standard_charge_dollar",
+      "raw_value": 1176336
+    },
+    {
+      "flag": "large_published_amount_review",
+      "source_id": "oria-guadalupe_county_hospital-e99c1",
+      "source_record_ordinal": 482,
+      "source_sha256": "349168ffd744b0125d4a17d4ec90498387ba445fb072ac1152832a04d8f0e14f",
+      "field": "standard_charge_dollar",
+      "raw_value": 1472688
+    },
+    {
+      "flag": "large_published_amount_review",
+      "source_id": "oria-guadalupe_county_hospital-e99c1",
+      "source_record_ordinal": 549,
+      "source_sha256": "349168ffd744b0125d4a17d4ec90498387ba445fb072ac1152832a04d8f0e14f",
+      "field": "standard_charge_dollar",
+      "raw_value": 1154790
+    },
+    {
+      "flag": "large_published_amount_review",
+      "source_id": "oria-guadalupe_county_hospital-e99c1",
+      "source_record_ordinal": 551,
+      "source_sha256": "349168ffd744b0125d4a17d4ec90498387ba445fb072ac1152832a04d8f0e14f",
+      "field": "standard_charge_dollar",
+      "raw_value": 1123038
+    },
+    {
+      "flag": "large_published_amount_review",
+      "source_id": "oria-guadalupe_county_hospital-e99c1",
+      "source_record_ordinal": 552,
+      "source_sha256": "349168ffd744b0125d4a17d4ec90498387ba445fb072ac1152832a04d8f0e14f",
+      "field": "standard_charge_dollar",
+      "raw_value": 1418634
+    },
+    {
+      "flag": "large_published_amount_review",
+      "source_id": "oria-guadalupe_county_hospital-e99c1",
+      "source_record_ordinal": 553,
+      "source_sha256": "349168ffd744b0125d4a17d4ec90498387ba445fb072ac1152832a04d8f0e14f",
+      "field": "standard_charge_dollar",
+      "raw_value": 1712718
+    },
+    {
+      "flag": "large_published_amount_review",
+      "source_id": "oria-guadalupe_county_hospital-e99c1",
+      "source_record_ordinal": 572,
+      "source_sha256": "349168ffd744b0125d4a17d4ec90498387ba445fb072ac1152832a04d8f0e14f",
+      "field": "standard_charge_dollar",
+      "raw_value": 1107162
+    }
+  ],
   "populated_qualifier_counts": {
-    "setting": 293760,
-    "billing_class": 275333,
-    "modifiers": 28458,
-    "payer_name": 270667,
-    "plan_name": 270667,
-    "json_payer_name": 99574,
-    "json_plan_name": 99574,
-    "json_methodology": 99574,
-    "json_source_records": 11494
+    "setting": 106363,
+    "payer_name": 94146,
+    "plan_name": 94146,
+    "modifiers": 46621,
+    "json_payer_name": 21622,
+    "json_plan_name": 21622,
+    "json_methodology": 21622,
+    "json_source_records": 2852,
+    "billing_class": 21038
   },
   "coverage_note": {
-    "local_blob_files": 38,
-    "remote_only_files": 2731,
+    "local_blob_files": 40,
+    "remote_only_files": 2729,
     "note": "Only locally present .jsonl.gz blobs are scanned; remote_only_files are manifests whose blob is a published release asset and not present locally."
   },
   "interpretation": "Counts are field occurrences, not independent errors or comparable rates. Thresholds are review rules, not grounds to overwrite source facts. Original data is unchanged."

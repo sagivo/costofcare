@@ -5,7 +5,7 @@
   "source_url": "https://secure.claraprice.net/price-transparency/RJIU-1781649046933/machine-readable/856000220_guadalupe-county-hospital_standardcharges.json",
   "source_sha256": "349168ffd744b0125d4a17d4ec90498387ba445fb072ac1152832a04d8f0e14f",
   "download_bytes": 2491284,
-  "extracted_at": "2026-11-11T02:06:01Z",
+  "extracted_at": "2026-12-03T21:42:34Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 2491284,
+    "received": 2491284
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-guadalupe_county_hospital-e99c1__77b1a183599f1adb.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-77/oria-guadalupe_county_hospital-e99c1__77b1a183599f1adb.jsonl.gz",
     "asset_sha256": "77b1a183599f1adb037888614aacd8d0fa63c2530717e1bb0b8aaf3516880c5d",
-    "published_at": "2026-11-11T02:10:15Z"
+    "published_at": "2026-12-03T21:46:05Z"
   }
 }

@@ -5,7 +5,7 @@
   "source_url": "https://secure.claraprice.net/price-transparency/PJGJ-1779130304140/machine-readable/840574271_haxtun-hospital_standardcharges.json",
   "source_sha256": "921e01d978da254795affb3bbbb8e468de8852e0b3dac3f447f576475c56ab12",
   "download_bytes": 3124613,
-  "extracted_at": "2026-11-11T02:06:02Z",
+  "extracted_at": "2026-12-03T21:42:37Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 3124613,
+    "received": 3124613
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-haxtun_hospital-58bb9__6eb022703a14f3a5.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-6e/oria-haxtun_hospital-58bb9__6eb022703a14f3a5.jsonl.gz",
     "asset_sha256": "6eb022703a14f3a562ebe2ce1c48a566c80bc7784ddc7383576c193c249d4b7e",
-    "published_at": "2026-11-11T02:10:36Z"
+    "published_at": "2026-12-03T21:46:19Z"
   }
 }

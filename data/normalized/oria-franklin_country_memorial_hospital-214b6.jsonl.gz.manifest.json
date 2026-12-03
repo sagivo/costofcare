@@ -5,7 +5,7 @@
   "source_url": "https://secure.claraprice.net/price-transparency/PFNX-1743028154306/machine-readable/476007436_franklin-county-memorial-hospital_standardcharges.json",
   "source_sha256": "a751ab64a1bee65ac15ec2da09dab11914b3bbc8c44dd0cc318d215dc0a2882c",
   "download_bytes": 2968308,
-  "extracted_at": "2026-11-11T02:06:03Z",
+  "extracted_at": "2026-12-03T21:42:38Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 2968308,
+    "received": 2968308
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-franklin_country_memorial_hospital-214b6__f344e78aecb2f5ee.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-f3/oria-franklin_country_memorial_hospital-214b6__f344e78aecb2f5ee.jsonl.gz",
     "asset_sha256": "f344e78aecb2f5eec2e36f40768da0e31894ea5ac56350c0dc27885804c1790d",
-    "published_at": "2026-11-11T02:09:17Z"
+    "published_at": "2026-12-03T21:45:35Z"
   }
 }
