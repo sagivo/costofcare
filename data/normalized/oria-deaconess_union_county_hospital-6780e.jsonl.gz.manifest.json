@@ -5,7 +5,7 @@
   "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8111/862614124_deaconess-health-system-union-county-hospital_standardcharges.csv",
   "source_sha256": "5a50ae8e0bc0f1369b6b2e015cfbdbad9670f9349f21002995a2ab695b2f6b66",
   "download_bytes": 402470979,
-  "extracted_at": "2026-11-11T02:05:46Z",
+  "extracted_at": "2026-12-03T12:57:36Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 402470979,
+    "received": 402470979
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-deaconess_union_county_hospital-6780e__890f6cd5cc2688ac.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-89/oria-deaconess_union_county_hospital-6780e__890f6cd5cc2688ac.jsonl.gz",
     "asset_sha256": "890f6cd5cc2688aca32f609272f77a3b6ff0e8cdf27d635266472c7cad9e1c1d",
-    "published_at": "2026-11-11T02:08:31Z"
+    "published_at": "2026-12-03T12:59:42Z"
   }
 }

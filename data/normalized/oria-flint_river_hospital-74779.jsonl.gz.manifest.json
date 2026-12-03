@@ -5,7 +5,7 @@
   "source_url": "https://www.flintriverhospital.com/462537433_premier-healthcare-investments_standardcharges.csv",
   "source_sha256": "ca044a09adfe71f707078a75f8eb90ca5994f1181da97fdbca3394da2e594724",
   "download_bytes": 1745887,
-  "extracted_at": "2026-11-11T02:05:52Z",
+  "extracted_at": "2026-12-03T12:56:50Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 1745887,
+    "received": 1745887
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-flint_river_hospital-74779__01323c5b99bb7f31.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-01/oria-flint_river_hospital-74779__01323c5b99bb7f31.jsonl.gz",
     "asset_sha256": "01323c5b99bb7f3124a718824b9e1c8beb8aa2dd44c4ad8d1e8bc984e8ce6b3a",
-    "published_at": "2026-11-11T02:09:13Z"
+    "published_at": "2026-12-03T13:00:02Z"
   }
 }
