@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:47:17.749377+00:00",
+  "generated_at": "2026-12-04T11:16:00.338120+00:00",
   "normalized_files": 2769,
   "quarantined": 9,
   "parser_versions": {
@@ -8,12 +8,12 @@
     "row-preserving-1.1": 1
   },
   "extraction_age_buckets": {
-    "over_7_days": 2219,
-    "1_to_7_days": 471,
-    "within_24h": 79
+    "over_7_days": 2220,
+    "1_to_7_days": 429,
+    "within_24h": 120
   },
   "failed_attempt_classes": {
-    "other": 82,
+    "other": 80,
     "strict_encoding": 6,
     "http_429": 1
   },
@@ -118,13 +118,6 @@
       "summary_extracted_at": "2026-12-03T13:24:43Z"
     },
     {
-      "source_url": "https://www.christushealth.org/-/media/christus-health/plan-care/files/bill-pay/machine-readable-files/850138775_geraldchampionregionalmedicalcenter_standardcharges.ashx",
-      "normalized_sha256": "8cdf66a6625e7032e61e54429e5d36e2cd64368bfb60cf3b6095bb7b29bc17e2",
-      "summary_sha256": "7fec05bf4e0efaa8f530b9407d5e75e2341abd4660ab84c8fed9c813847f1346",
-      "normalized_extracted_at": "2026-11-11T18:02:22Z",
-      "summary_extracted_at": "2026-12-03T13:42:22Z"
-    },
-    {
       "source_url": "https://cdn.hs.uab.edu/static/63-6005396_University-of-Alabama-Hospital_standardcharges.zip",
       "normalized_sha256": "d81f34d756358b0d6851f332515aae16ec938e207aaa8a380453072266cbd67f",
       "summary_sha256": "4b4fb8953e8b66881a46c9af96d17bc3451364ca32e69fcd46302413328938e4",
@@ -151,13 +144,6 @@
       "summary_sha256": "e7860bf492d58d60a4d02989bcc39164ff67d6c78ffc10746bb1a625c475587f",
       "normalized_extracted_at": "2026-11-12T18:37:44Z",
       "summary_extracted_at": "2026-12-03T12:08:54Z"
-    },
-    {
-      "source_url": "https://www.gibsonhospital.org/file/2582/370647938_gibson-area-hospital_standardcharges.csv",
-      "normalized_sha256": "52cdf34e65fa9dddd756801590ab126014dc09a935cd6a20d36abcc94265984c",
-      "summary_sha256": "3526bd8fc8f8dfc810109a7647da763b1e63939946caa37da664e112c9d58574",
-      "normalized_extracted_at": "2026-11-11T02:06:50Z",
-      "summary_extracted_at": "2026-12-03T13:42:23Z"
     },
     {
       "source_url": "https://www.tennovanewport.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/452528314_tennova-newport-medical-center_standardcharges.csv",
@@ -783,7 +769,10 @@
       "summary_extracted_at": "2026-12-03T13:14:38Z"
     }
   ],
-  "normalized_without_successful_summary": [],
+  "normalized_without_successful_summary": [
+    "https://www.independence.health/documents/content/250965612_WestmorelandRegionalHospital_StandardCharges.csv",
+    "https://www.independence.health/documents/content/250965414_LatrobeAreaHospital_StandardCharges.csv"
+  ],
   "refresh_policy": {
     "normalized_scheduled_max_files_per_day": 240,
     "nominal_full_rotation_days_at_current_file_count": 12,

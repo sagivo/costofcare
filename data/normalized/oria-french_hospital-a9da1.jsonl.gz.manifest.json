@@ -5,7 +5,7 @@
   "source_url": "https://www.commonspirit.org/content/dam/commonspiritorg/en/dhcco/cacc/finance/price-transparency/815009488-1881760452_dignity-community-care_standardcharges.json?target=%22_blank%22",
   "source_sha256": "c6d4e4d21d11491c7342b82c76e1f6969d1946496c6a20f4f82876ae849443f5",
   "download_bytes": 90277171,
-  "extracted_at": "2026-11-11T18:01:52Z",
+  "extracted_at": "2026-12-04T11:11:54Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 90277171,
+    "received": 90277171
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-french_hospital-a9da1__498eaf42cb2d1adc.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-49/oria-french_hospital-a9da1__498eaf42cb2d1adc.jsonl.gz",
     "asset_sha256": "498eaf42cb2d1adcf8ee42fa2ad22e5a9373538d3ccb2624f4df1789a11897fa",
-    "published_at": "2026-11-11T18:12:30Z"
+    "published_at": "2026-12-04T11:13:55Z"
   }
 }

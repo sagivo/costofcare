@@ -5,7 +5,7 @@
   "source_url": "https://www.commonspirit.org/content/dam/commonspiritorg/en/dhsoc/casc/finance/price-transparency/815009488-1477610640_dignity-community-care_standardcharges.json",
   "source_sha256": "cb76ae2ac8bd48c1eeceb7d7982265fdabfe47336d3ddc1be150bacf4e6cadda",
   "download_bytes": 162034448,
-  "extracted_at": "2026-11-11T18:02:22Z",
+  "extracted_at": "2026-12-04T11:12:34Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 162034448,
+    "received": 162034448
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-glendale_memorial_hospital_and_health_center-135bb__f8d7290c95b884ed.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-f8/oria-glendale_memorial_hospital_and_health_center-135bb__f8d7290c95b884ed.jsonl.gz",
     "asset_sha256": "f8d7290c95b884ed0aa907ebc3ca7c8e2235c59a3856ca66c11c407e08c6c694",
-    "published_at": "2026-11-11T18:12:46Z"
+    "published_at": "2026-12-04T11:14:18Z"
   }
 }
