@@ -1,0 +1,25 @@
+{
+  "npi": "1396103214",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-04T19:55:30Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1396103214",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "JESSICA",
+      "last_name": "TOBIN",
+      "primary_taxonomy": "Counselor, Mental Health",
+      "location": {
+        "address_1": "2974 E MAIN RD",
+        "city": "PORTSMOUTH",
+        "state": "RI",
+        "postal_code": "028714232"
+      },
+      "last_updated": "2016-02-05"
+    }
+  ]
+}

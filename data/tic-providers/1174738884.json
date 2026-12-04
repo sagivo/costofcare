@@ -1,0 +1,25 @@
+{
+  "npi": "1174738884",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-04T19:54:18Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1174738884",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "DAVID",
+      "last_name": "LEE",
+      "primary_taxonomy": "Acupuncturist",
+      "location": {
+        "address_1": "17539 CHATSWORTH ST",
+        "city": "GRANADA HILLS",
+        "state": "CA",
+        "postal_code": "913445720"
+      },
+      "last_updated": "2014-07-11"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "npi": "1376714469",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-04T19:54:31Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1376714469",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "WASEEM",
+      "last_name": "MIR",
+      "primary_taxonomy": "Specialist",
+      "location": {
+        "address_1": "50 E 81ST ST",
+        "city": "NEW YORK",
+        "state": "NY",
+        "postal_code": "100280248"
+      },
+      "last_updated": "2011-08-10"
+    }
+  ]
+}

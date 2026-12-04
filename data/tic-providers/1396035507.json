@@ -1,0 +1,25 @@
+{
+  "npi": "1396035507",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-04T19:55:25Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1396035507",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "HUNTER",
+      "last_name": "MARTIN",
+      "primary_taxonomy": "Oral & Maxillofacial Surgery",
+      "location": {
+        "address_1": "366 5TH AVE RM 709",
+        "city": "NEW YORK",
+        "state": "NY",
+        "postal_code": "100012211"
+      },
+      "last_updated": "2025-02-20"
+    }
+  ]
+}

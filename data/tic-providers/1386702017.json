@@ -1,0 +1,25 @@
+{
+  "npi": "1386702017",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-04T19:54:50Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1386702017",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "JOANNA",
+      "last_name": "KNOBLER",
+      "primary_taxonomy": "Psychiatry & Neurology, Psychiatry",
+      "location": {
+        "address_1": "154A HICKS ST",
+        "city": "BROOKLYN",
+        "state": "NY",
+        "postal_code": "112012375"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

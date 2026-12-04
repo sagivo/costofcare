@@ -1,0 +1,25 @@
+{
+  "npi": "1386604247",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-04T19:54:45Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1386604247",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "ALICE",
+      "last_name": "BERKE",
+      "primary_taxonomy": "Social Worker, Clinical",
+      "location": {
+        "address_1": "38 MAIN ST.",
+        "city": "WEST STOCKBRIDGE",
+        "state": "MA",
+        "postal_code": "01266"
+      },
+      "last_updated": "2009-11-09"
+    }
+  ]
+}

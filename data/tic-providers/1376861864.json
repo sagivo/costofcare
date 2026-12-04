@@ -1,0 +1,25 @@
+{
+  "npi": "1376861864",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-04T19:54:37Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1376861864",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "DAVID",
+      "last_name": "POON",
+      "primary_taxonomy": "Ophthalmology",
+      "location": {
+        "address_1": "600 NORTHERN BLVD STE 216",
+        "city": "GREAT NECK",
+        "state": "NY",
+        "postal_code": "110215200"
+      },
+      "last_updated": "2018-09-13"
+    }
+  ]
+}
