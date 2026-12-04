@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:16:00.338120+00:00",
+  "generated_at": "2026-12-04T19:32:54.157849+00:00",
   "normalized_files": 2769,
   "quarantined": 9,
   "parser_versions": {
@@ -8,9 +8,9 @@
     "row-preserving-1.1": 1
   },
   "extraction_age_buckets": {
-    "over_7_days": 2220,
-    "1_to_7_days": 429,
-    "within_24h": 120
+    "over_7_days": 2178,
+    "1_to_7_days": 466,
+    "within_24h": 125
   },
   "failed_attempt_classes": {
     "other": 80,
@@ -188,13 +188,6 @@
       "summary_extracted_at": "2026-12-03T12:10:04Z"
     },
     {
-      "source_url": "https://www.grandviewhealth.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/203391873_grandview-medical-center_standardcharges.csv",
-      "normalized_sha256": "0dba194cf2de946d1f3dffcbc3005ef06c15f3b6de096015ac038d544f0f4f90",
-      "summary_sha256": "f6d5614d80a3809efe387d7e552a2967531ece43731c6f7788c2b1ba6b0fe2e6",
-      "normalized_extracted_at": "2026-11-11T18:03:59Z",
-      "summary_extracted_at": "2026-12-03T13:43:10Z"
-    },
-    {
       "source_url": "https://www.merithealthriveroaks.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/640626874_merit-health-river-oaks_standardcharges.csv",
       "normalized_sha256": "a8298dda4e4e024e20ebbde2b673e0eddb2a36de4a7e527ad981b403379cdfce",
       "summary_sha256": "62a673a6dab2836bfc1243c8fcbc7771256d5c991462eb2f06ebb207d06639da",
@@ -235,20 +228,6 @@
       "summary_sha256": "edd62378b3b4c43e1944f841736defe317c46edbdfe7863499d47125aa8c6253",
       "normalized_extracted_at": "2026-11-15T17:26:02Z",
       "summary_extracted_at": "2026-12-03T12:56:11Z"
-    },
-    {
-      "source_url": "https://www.gadsdenregional.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/631102774_gadsden-regional-medical-center_standardcharges.csv",
-      "normalized_sha256": "b61b95d29fcfb5960486d8fb39f0c7728e6796fa131c6049a10039c13ca8c011",
-      "summary_sha256": "2deeea276770aec3d7bd2a835277a444930f6d6659094263cf13c81edba24bac",
-      "normalized_extracted_at": "2026-11-11T18:03:07Z",
-      "summary_extracted_at": "2026-12-03T13:36:25Z"
-    },
-    {
-      "source_url": "https://www.flowershospital.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/621762412_flowers-hospital_standardcharges.csv",
-      "normalized_sha256": "dbf672fd23f51177f110cbf606563943963df802ca3e905cfeb526d461099ec9",
-      "summary_sha256": "060d32755e361e56cbb7aa3645c82bab2ba6105c5b91a78a69ba1fd52635dc1d",
-      "normalized_extracted_at": "2026-11-11T18:03:42Z",
-      "summary_extracted_at": "2026-12-03T13:34:43Z"
     },
     {
       "source_url": "https://www.moberlyregionalmedicalcenter.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/431651906_moberly-regional-medical-center_standardcharges.csv",

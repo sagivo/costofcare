@@ -1,54 +1,19 @@
 {
-  "generated_at": "2026-12-04T11:16:00.269324+00:00",
-  "records_scanned": 208966,
+  "generated_at": "2026-12-04T19:32:54.135289+00:00",
+  "records_scanned": 329698,
   "quarantined": 9,
-  "flag_counts": {
-    "large_published_amount_review": 4
-  },
-  "review_examples": [
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-gibson_area_hospital-5d33e",
-      "source_record_ordinal": 21125,
-      "source_sha256": "3526bd8fc8f8dfc810109a7647da763b1e63939946caa37da664e112c9d58574",
-      "field": "standard_charge|Aetna|General|negotiated_dollar",
-      "raw_value": "3315926.903"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-gibson_area_hospital-5d33e",
-      "source_record_ordinal": 21125,
-      "source_sha256": "3526bd8fc8f8dfc810109a7647da763b1e63939946caa37da664e112c9d58574",
-      "field": "standard_charge|max",
-      "raw_value": "3315926.903"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-gibson_area_hospital-5d33e",
-      "source_record_ordinal": 21201,
-      "source_sha256": "3526bd8fc8f8dfc810109a7647da763b1e63939946caa37da664e112c9d58574",
-      "field": "standard_charge|Aetna|General|negotiated_dollar",
-      "raw_value": "1343193.399"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-gibson_area_hospital-5d33e",
-      "source_record_ordinal": 21201,
-      "source_sha256": "3526bd8fc8f8dfc810109a7647da763b1e63939946caa37da664e112c9d58574",
-      "field": "standard_charge|max",
-      "raw_value": "1343193.399"
-    }
-  ],
+  "flag_counts": {},
+  "review_examples": [],
   "populated_qualifier_counts": {
-    "setting": 209017,
-    "billing_class": 112745,
-    "payer_name": 192610,
-    "plan_name": 192610,
-    "modifiers": 21639,
-    "json_payer_name": 44950,
-    "json_plan_name": 44950,
-    "json_methodology": 44950,
-    "json_source_records": 2078
+    "setting": 328798,
+    "billing_class": 257438,
+    "modifiers": 122555,
+    "payer_name": 309137,
+    "plan_name": 308923,
+    "json_payer_name": 43079,
+    "json_plan_name": 43079,
+    "json_methodology": 43079,
+    "json_source_records": 4682
   },
   "coverage_note": {
     "local_blob_files": 42,

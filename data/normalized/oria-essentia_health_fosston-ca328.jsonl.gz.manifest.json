@@ -5,7 +5,7 @@
   "source_url": "https://www.essentiahealth.org/standard-charges/2026/410706143_Essentia-Fosston_standardcharges.csv",
   "source_sha256": "27f0e23b18c8d9261866190e137665c133c4a5e5b1d9023ea89bd60fa7f2e23e",
   "download_bytes": 410381002,
-  "extracted_at": "2026-11-11T18:08:13Z",
+  "extracted_at": "2026-12-04T19:29:52Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 410381002,
+    "received": 410381002
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-essentia_health_fosston-ca328__357d77d2e5733dd3.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-35/oria-essentia_health_fosston-ca328__357d77d2e5733dd3.jsonl.gz",
     "asset_sha256": "357d77d2e5733dd37b0c643403ba588ad1ff645d2c9636f8f5c0b76e0f5098bc",
-    "published_at": "2026-11-11T18:11:54Z"
+    "published_at": "2026-12-04T19:30:49Z"
   }
 }
