@@ -5,7 +5,7 @@
   "source_url": "https://www.mclaren.org/Uploads/Public/Documents/corporate/ChargeMasterFile/2026/38-1613280_KarmanosCancerInstitute_standardcharges.csv",
   "source_sha256": "c80eeb3d312b23cf52e51410a0b7351e1e2e4c07605b8b75011f844c530c209e",
   "download_bytes": 49992528,
-  "extracted_at": "2026-11-12T03:12:59Z",
+  "extracted_at": "2026-12-05T18:56:22Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 49992528,
+    "received": 49992528
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-karmanos_cancer_center-6a6ad__c94118a8a9f9cd31.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-c9/oria-karmanos_cancer_center-6a6ad__c94118a8a9f9cd31.jsonl.gz",
     "asset_sha256": "c94118a8a9f9cd31e0f4555d374294b9fc244518b09175d46ac9cbe1313aa032",
-    "published_at": "2026-11-12T03:24:49Z"
+    "published_at": "2026-12-05T18:59:56Z"
   }
 }

@@ -3,9 +3,9 @@
   "schema_version": "1.0.0",
   "records": 2909,
   "source_url": "https://www.honorhealth.com/sites/default/files/2023-12/860181654_honorhealthfpmc_standardcharges.csv",
-  "source_sha256": "94bafc43dcc85d405b04a3e09b9125362653e2cd9d85d950a93ab5f04a715f12",
-  "download_bytes": 76026940,
-  "extracted_at": "2026-11-12T03:13:52Z",
+  "source_sha256": "68b44a7cabd8b93e249760956a453b9999a0f601f5b7136d8d963202e8c6dbcc",
+  "download_bytes": 58245114,
+  "extracted_at": "2026-12-05T18:57:24Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "chunked-framing",
+    "expected": null,
+    "received": 58245114
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -185,10 +190,10 @@
   "row_width_mismatch_records": 0,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-14",
-    "asset_name": "oria-honor_health_four_peaks_medical_center-452d6__147d4e81be9414b1.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-14/oria-honor_health_four_peaks_medical_center-452d6__147d4e81be9414b1.jsonl.gz",
-    "asset_sha256": "147d4e81be9414b14887a27bba547f1050a28e653d1bed611d79a3482a0396b3",
-    "published_at": "2026-11-12T03:23:29Z"
+    "release": "data-norm-99",
+    "asset_name": "oria-honor_health_four_peaks_medical_center-452d6__99f94dd1f05ff7ef.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-99/oria-honor_health_four_peaks_medical_center-452d6__99f94dd1f05ff7ef.jsonl.gz",
+    "asset_sha256": "99f94dd1f05ff7ef3e52946cc9ab5c45372fbfeefa8177c928976c9f23210636",
+    "published_at": "2026-12-05T18:59:13Z"
   }
 }

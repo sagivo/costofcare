@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:49:24.470176+00:00",
+  "generated_at": "2026-12-05T19:00:43.191368+00:00",
   "normalized_files": 2769,
   "quarantined": 9,
   "parser_versions": {
@@ -8,9 +8,9 @@
     "row-preserving-1.1": 1
   },
   "extraction_age_buckets": {
-    "over_7_days": 2178,
-    "1_to_7_days": 463,
-    "within_24h": 128
+    "over_7_days": 2224,
+    "1_to_7_days": 416,
+    "within_24h": 129
   },
   "failed_attempt_classes": {
     "other": 79,
@@ -167,13 +167,6 @@
       "summary_extracted_at": "2026-12-04T19:44:08Z"
     },
     {
-      "source_url": "https://www.honorhealth.com/sites/default/files/2023-12/860181654_honorhealthfpmc_standardcharges.csv",
-      "normalized_sha256": "94bafc43dcc85d405b04a3e09b9125362653e2cd9d85d950a93ab5f04a715f12",
-      "summary_sha256": "68b44a7cabd8b93e249760956a453b9999a0f601f5b7136d8d963202e8c6dbcc",
-      "normalized_extracted_at": "2026-11-12T03:13:52Z",
-      "summary_extracted_at": "2026-12-04T18:07:22Z"
-    },
-    {
       "source_url": "https://highlanddistricthospital.pg.quadax.revenuemasters.com/cdm-files/310653685_highland-district-hospital_standardcharges.csv",
       "normalized_sha256": "548c8097a9476087e8e129b138e9beaabc414f6874d6a40c38ca41eb0dbad0fd",
       "summary_sha256": "1e1f7feb1587d440955607ccef310eb62f6a7871fc19b2ae2eb7c76eb06678dc",
@@ -207,13 +200,6 @@
       "summary_sha256": "05cd817eabfc345ad8886a0960ee0d489838383863e111b66f764fc7d0ae56bb",
       "normalized_extracted_at": "2026-11-16T02:23:34Z",
       "summary_extracted_at": "2026-12-04T19:17:06Z"
-    },
-    {
-      "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8078/300975387_ivinson-memorial-hospital_standardcharges.csv",
-      "normalized_sha256": "3904568dc6e53f7d61be6ae6aef7da8c85fb697b46e7f2ec1b40e8b6a5476a77",
-      "summary_sha256": "7b306a7e8cd9714dbdfa67e69499e5601fa9fa0342ab4a25449021cb9df886a8",
-      "normalized_extracted_at": "2026-11-12T03:12:49Z",
-      "summary_extracted_at": "2026-12-04T18:09:12Z"
     },
     {
       "source_url": "https://secure.claraprice.net/price-transparency/OCFA-1762447939949/machine-readable/750808798_knox-county-hospital-district_standardcharges.json",
@@ -354,13 +340,6 @@
       "summary_sha256": "c5a4e4156a7118e44e880f4364c614143e1a824cc5baed96f44a6868ce03a171",
       "normalized_extracted_at": "2026-11-19T19:27:04Z",
       "summary_extracted_at": "2026-12-04T19:27:24Z"
-    },
-    {
-      "source_url": "https://www.honorhealth.com/sites/default/files/2023-12/860181654_honorhealthtmc_standardcharges.csv",
-      "normalized_sha256": "9060f3f9c4477c5bdacf3d4e9218a6e2edfdb7fbcf2935ef6529de65b2cde318",
-      "summary_sha256": "fa113a078614abea218ccc11f654ae8b0bbfba015c26564178b71d38c5400764",
-      "normalized_extracted_at": "2026-11-12T03:13:07Z",
-      "summary_extracted_at": "2026-12-04T18:07:34Z"
     },
     {
       "source_url": "https://pellahealth.slicedhealth.io/pricer/42-0842204-1578520888_PellaRegionalHealthCenter_standardcharges.CSV",
@@ -622,13 +601,6 @@
       "summary_extracted_at": "2026-12-04T19:27:50Z"
     },
     {
-      "source_url": "https://www.honorhealth.com/sites/default/files/2023-12/860181654_honorhealthfmc_standardcharges.csv",
-      "normalized_sha256": "1e298ae24cf6aef7020a1b4256218581288bdf741a6393c03ad911941e9a1c49",
-      "summary_sha256": "26d54260a29d95be301890570e0020d1c711274b8d23af066f841076356269e7",
-      "normalized_extracted_at": "2026-11-12T03:13:38Z",
-      "summary_extracted_at": "2026-12-04T18:07:20Z"
-    },
-    {
       "source_url": "https://www.commonspirit.org/content/dam/commonspiritorg/en/chisj/soky/finance/price-transparency/611334601-1437150984_saint-joseph-health-system-inc-saint-joseph-hospital_standardcharges.csv",
       "normalized_sha256": "01206b50dc40028d3227d9a1836cf458cec54826835bd932a10fbd5c09294b4f",
       "summary_sha256": "41a55c566d150d3feb6aff452ce23c3fc8d71e841181126d620f5afd04206d56",
@@ -648,13 +620,6 @@
       "summary_sha256": "39b1fa484257aced6a6bc46d55371ada91909a4e17d64b02501e4bf21820c639",
       "normalized_extracted_at": "2026-11-19T19:28:07Z",
       "summary_extracted_at": "2026-12-04T19:27:25Z"
-    },
-    {
-      "source_url": "https://www.honorhealth.com/sites/default/files/2023-12/860181654_honorhealthscmc_standardcharges.csv",
-      "normalized_sha256": "c5af0620de62e820f5cc3437d56d89d985375f0fc6c50510f681b6e611ab4157",
-      "summary_sha256": "d16ce9dd9ab044d4853e33847769338f447b974e2c6b639727d0f9120730464c",
-      "normalized_extracted_at": "2026-11-12T03:13:08Z",
-      "summary_extracted_at": "2026-12-04T18:07:32Z"
     },
     {
       "source_url": "https://www.mskcc.org/hpt/6/131924236_memorial-hospital-for-cancer-and-allied-diseases-ny-suburbs_standardcharges.json",

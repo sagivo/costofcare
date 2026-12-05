@@ -5,7 +5,7 @@
   "source_url": "https://stdidsouthcountyhealprod.blob.core.windows.net/southcountyhealth/documents/050445136_south-county-hospital_standardcharges.csv",
   "source_sha256": "9511a711bd52f96aaef71ad65c4bc3dc654918b3e7f16fbd16eeddb29b277e5c",
   "download_bytes": 20940727,
-  "extracted_at": "2026-11-12T03:12:20Z",
+  "extracted_at": "2026-12-05T18:55:17Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 20940727,
+    "received": 20940727
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-hos00114_06-da984__68a4abbaaf7e3d7d.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-68/oria-hos00114_06-da984__68a4abbaaf7e3d7d.jsonl.gz",
     "asset_sha256": "68a4abbaaf7e3d7d16578e31f3b00dcc042e2cf30800b0ba01d2c8a57d15c79c",
-    "published_at": "2026-11-12T03:23:39Z"
+    "published_at": "2026-12-05T18:59:26Z"
   }
 }
