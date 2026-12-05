@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-05T19:00:13.352779+00:00",
+  "generated_at": "2026-12-05T19:48:28.702581+00:00",
   "definition": "Measured pipeline coverage and structural QA, NOT independently verified price accuracy",
   "counts": {
     "attempted_registry_entries": 4049,
     "successful_entries": 2779,
     "distinct_successful_mrf_urls": 2779,
-    "extracted_within_24h": 1321,
+    "extracted_within_24h": 2611,
     "sources_over_365_days_old": 179,
     "source_date_unparseable": 133,
-    "hospital_code_aggregates": 360193,
+    "hospital_code_aggregates": 360229,
     "row_preserving_records": 24147135
   },
   "quarantined": 9,
@@ -91,7 +91,7 @@
     "59510": 998,
     "59515": 1001,
     "64721": 1833,
-    "66984": 1490,
+    "66984": 1491,
     "69436": 1537,
     "88112": 2309,
     "88175": 1820,
@@ -103,7 +103,7 @@
     "92134": 1135,
     "92557": 1289,
     "93000": 1145,
-    "93015": 922,
+    "93015": 923,
     "95810": 1946,
     "97110": 2532,
     "97161": 2502,
@@ -111,33 +111,33 @@
     "99223": 1252,
     "99232": 1263,
     "E0601": 450,
-    "19083": 2058,
+    "19083": 2059,
     "20610": 2506,
     "36415": 2530,
     "62323": 2086,
     "64483": 2049,
-    "70450": 2552,
-    "70460": 2485,
-    "70486": 2528,
-    "70491": 2529,
-    "70544": 2408,
-    "70551": 2463,
-    "70552": 2333,
-    "70553": 2463,
+    "70450": 2553,
+    "70460": 2486,
+    "70486": 2529,
+    "70491": 2530,
+    "70544": 2409,
+    "70551": 2464,
+    "70552": 2334,
+    "70553": 2464,
     "71250": 2536,
     "71275": 2520,
-    "72125": 2531,
-    "72131": 2525,
-    "72141": 2454,
-    "72146": 2455,
-    "72148": 2467,
+    "72125": 2532,
+    "72131": 2526,
+    "72141": 2455,
+    "72146": 2456,
+    "72148": 2468,
     "72149": 2309,
-    "72156": 2436,
-    "72158": 2448,
+    "72156": 2437,
+    "72158": 2449,
     "73218": 2342,
     "73221": 2395,
     "73222": 2219,
-    "73700": 2475,
+    "73700": 2476,
     "73718": 2367,
     "73721": 2393,
     "73722": 2178,
@@ -145,25 +145,25 @@
     "74150": 2523,
     "74160": 2503,
     "74176": 2539,
-    "76536": 2532,
-    "76642": 2325,
+    "76536": 2533,
+    "76642": 2326,
     "76700": 2566,
     "76805": 2380,
-    "77065": 2128,
-    "77066": 2186,
-    "77067": 2259,
+    "77065": 2129,
+    "77066": 2187,
+    "77067": 2260,
     "78452": 2260,
     "78815": 1772,
-    "80069": 2522,
+    "80069": 2523,
     "80074": 2489,
-    "82306": 2566,
+    "82306": 2567,
     "82947": 2548,
     "83718": 2384,
-    "83735": 2580,
-    "84132": 2567,
+    "83735": 2581,
+    "84132": 2568,
     "84295": 2554,
     "84478": 2542,
-    "84520": 2546,
+    "84520": 2547,
     "85610": 2600,
     "86580": 2062,
     "87491": 2491,
@@ -171,9 +171,9 @@
     "87635": 2469,
     "87804": 2172,
     "93306": 2485,
-    "93970": 2529,
+    "93970": 2530,
     "93971": 2505,
-    "93978": 2121,
+    "93978": 2122,
     "94010": 2411,
     "94640": 2486,
     "11042": 2431,
@@ -185,18 +185,18 @@
     "45380": 2095,
     "45384": 1805,
     "45385": 2085,
-    "55700": 1640,
+    "55700": 1639,
     "59025": 2037,
     "71045": 2580,
-    "71046": 2580,
+    "71046": 2581,
     "71260": 2531,
     "74177": 2545,
     "76775": 2423,
     "76830": 2498,
     "76856": 2535,
-    "77014": 1216,
+    "77014": 1217,
     "77063": 2105,
-    "77080": 2318,
+    "77080": 2319,
     "77385": 1189,
     "80048": 2584,
     "80053": 2590,
@@ -207,9 +207,9 @@
     "82310": 2534,
     "82565": 2556,
     "82607": 2563,
-    "82728": 2561,
+    "82728": 2562,
     "83036": 2597,
-    "84100": 2567,
+    "84100": 2568,
     "84153": 2548,
     "84439": 2572,
     "84443": 2593,
@@ -223,7 +223,7 @@
     "90686": 1508,
     "90791": 1638,
     "93303": 1703,
-    "93880": 2507,
+    "93880": 2508,
     "96372": 2525,
     "96413": 2125,
     "99202": 1927,
@@ -21021,541 +21021,9 @@
     {
       "id": "oria-charlton_memorial_hospital-0a768",
       "code": "36415",
-      "payer": "HARVARD PILGRIM [1010602]",
-      "flag": "wide_payer_range_review",
-      "ratio": 2481.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "36415",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 1091.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "36415",
       "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
       "flag": "wide_payer_range_review",
-      "ratio": 41186.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "77014",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 9132.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "77014",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 41186.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "77063",
-      "payer": "BCBS",
-      "flag": "wide_payer_range_review",
-      "ratio": 4494.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "77063",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 2965.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "80048",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 1025.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "80053",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 1278.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "80061",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 1620.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "80069",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 1052.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "80074",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 5445.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "80076",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 989.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "81001",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 334.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "81002",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 270.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "82306",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 3117.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "82310",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 544.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "82565",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 540.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "82607",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 1575.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "82728",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 1434.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "82947",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 413.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "83036",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 1022.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "83718",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 862.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "83735",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 705.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "84100",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 497.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "84132",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 483.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "84153",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 1935.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "84295",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 507.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "84439",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 949.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "84443",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 1769.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "84478",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 605.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "84520",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 415.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "84550",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 475.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "85025",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 818.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "85027",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 681.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "85610",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 414.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "85652",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 285.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "86140",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 545.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "86580",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 715.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "87086",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 850.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "87491",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 2742.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "87591",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 2742.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "87635",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 5491.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "87804",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 1205.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "88175",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 41186.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "90791",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 41186.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "90791",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 19079.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "90834",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 41186.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "90834",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 19079.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "90837",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 41186.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "90837",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 19079.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "92134",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 41186.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99202",
-      "payer": "FIRST HEALTH [1000130]",
-      "flag": "wide_payer_range_review",
-      "ratio": 30516.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99202",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 10398.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99202",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 30046.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99203",
-      "payer": "FIRST HEALTH [1000130]",
-      "flag": "wide_payer_range_review",
-      "ratio": 47639.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99203",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 15425.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99203",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 44571.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99204",
-      "payer": "FIRST HEALTH [1000130]",
-      "flag": "wide_payer_range_review",
-      "ratio": 69708.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99204",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 22570.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99204",
-      "payer": "TUFTS HEALTH PUBLIC PLANS [1010213]",
-      "flag": "wide_payer_range_review",
-      "ratio": 41186.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99204",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 65219.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99205",
-      "payer": "FIRST HEALTH [1000130]",
-      "flag": "wide_payer_range_review",
-      "ratio": 93679.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99205",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 32081.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99205",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 92702.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99212",
-      "payer": "FIRST HEALTH [1000130]",
-      "flag": "wide_payer_range_review",
-      "ratio": 32799.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99212",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 10620.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99212",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 30687.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99213",
-      "payer": "FIRST HEALTH [1000130]",
-      "flag": "wide_payer_range_review",
-      "ratio": 35767.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99213",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 11581.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99213",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 33464.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99214",
-      "payer": "FIRST HEALTH [1000130]",
-      "flag": "wide_payer_range_review",
-      "ratio": 38811.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99214",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 12566.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99214",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 36312.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99215",
-      "payer": "FIRST HEALTH [1000130]",
-      "flag": "wide_payer_range_review",
-      "ratio": 68871.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99215",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 22299.0
-    },
-    {
-      "id": "oria-charlton_memorial_hospital-0a768",
-      "code": "99215",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 64436.0
+      "ratio": 177.79
     },
     {
       "id": "hillcrest-hospital",
