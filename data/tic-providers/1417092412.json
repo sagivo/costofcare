@@ -1,0 +1,25 @@
+{
+  "npi": "1417092412",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-05T19:32:10Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1417092412",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "HILDING",
+      "last_name": "OHRSTROM",
+      "primary_taxonomy": "Counselor, Professional",
+      "location": {
+        "address_1": "1218 N DIVISION AVE STE 104",
+        "city": "SANDPOINT",
+        "state": "ID",
+        "postal_code": "838645054"
+      },
+      "last_updated": "2026-07-09"
+    }
+  ]
+}

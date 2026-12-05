@@ -1,0 +1,25 @@
+{
+  "npi": "1407256746",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-05T19:31:14Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1407256746",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "LEWIS",
+      "last_name": "BANK",
+      "primary_taxonomy": "Psychologist",
+      "location": {
+        "address_1": "1345 NW WALL ST STE 303",
+        "city": "BEND",
+        "state": "OR",
+        "postal_code": "977031970"
+      },
+      "last_updated": "2020-09-16"
+    }
+  ]
+}

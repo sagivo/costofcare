@@ -1,0 +1,25 @@
+{
+  "npi": "1396947065",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-05T19:30:57Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1396947065",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "SUSAN",
+      "last_name": "EKI",
+      "primary_taxonomy": "Nurse Practitioner, Psych/Mental Health",
+      "location": {
+        "address_1": "1217 NE BURNSIDE RD STE 503C",
+        "city": "GRESHAM",
+        "state": "OR",
+        "postal_code": "970305770"
+      },
+      "last_updated": "2023-09-13"
+    }
+  ]
+}
