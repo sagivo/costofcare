@@ -5,7 +5,7 @@
   "source_url": "https://secure.claraprice.net/price-transparency/GDQO-1767058033103/machine-readable/450231181_jamestown-regional-medical-center_standardcharges.json",
   "source_sha256": "aba2129e7d6ee661bbda1347d0a9b03a7b685ab27523617d307cbde8f11f460e",
   "download_bytes": 9974323,
-  "extracted_at": "2026-11-12T03:11:59Z",
+  "extracted_at": "2026-12-05T03:46:35Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 9974323,
+    "received": 9974323
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-jamestown_regional_medical_center-adde3__88540b0d82c30933.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-88/oria-jamestown_regional_medical_center-adde3__88540b0d82c30933.jsonl.gz",
     "asset_sha256": "88540b0d82c3093338d8e4a0c71f3d453761168ec84dc0cde3b748f4c63b994d",
-    "published_at": "2026-11-12T03:24:23Z"
+    "published_at": "2026-12-05T03:48:11Z"
   }
 }

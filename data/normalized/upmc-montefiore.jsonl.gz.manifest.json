@@ -1,11 +1,11 @@
 {
   "parser_version": "row-preserving-1.3",
   "schema_version": "1.0.0",
-  "records": 21430,
+  "records": 23384,
   "source_url": "https://dam.upmc.com/-/media/upmc/locations/hospitals/documents/cdm-json-files/250965480_upmc-presbyterian-shadyside_standardcharges.csv?",
-  "source_sha256": "5bb96a3916c93b383f2d71cb75c9406496ec0a9420b3617cec62aa945d18f315",
-  "download_bytes": 309136592,
-  "extracted_at": "2026-11-11T18:11:12Z",
+  "source_sha256": "85a6c3965eb136b1b21fc61299add88812c757fed9cae2ce6e01968a870b7f8a",
+  "download_bytes": 326806198,
+  "extracted_at": "2026-12-05T03:46:43Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 326806198,
+    "received": 326806198
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -185,10 +190,10 @@
   "row_width_mismatch_records": 0,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-d0",
-    "asset_name": "upmc-montefiore__d0c5e2d677da4220.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-d0/upmc-montefiore__d0c5e2d677da4220.jsonl.gz",
-    "asset_sha256": "d0c5e2d677da422075ab8399813f8c5dfee80f063e352658ec06e3b698b579b4",
-    "published_at": "2026-11-11T18:14:07Z"
+    "release": "data-norm-0d",
+    "asset_name": "upmc-montefiore__0d1094a4edc728d7.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-0d/upmc-montefiore__0d1094a4edc728d7.jsonl.gz",
+    "asset_sha256": "0d1094a4edc728d75fd955dfe3266aaece2c05566ee7ecd86c513c6f53fa6f17",
+    "published_at": "2026-12-05T03:48:35Z"
   }
 }

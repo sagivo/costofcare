@@ -1,11 +1,11 @@
 {
   "parser_version": "row-preserving-1.3",
   "schema_version": "1.0.0",
-  "records": 792,
+  "records": 17891,
   "source_url": "https://www.heritagevalley.org/wp-content/uploads/2026/04/251801532_heritage-valley-sewickley_standardcharges-April-2026.csv",
-  "source_sha256": "ca2793d2f7891318b04ceb82c90316465b3dc5541b9c68432dec1ccc8d04bc36",
-  "download_bytes": 5894144,
-  "extracted_at": "2026-11-12T03:11:54Z",
+  "source_sha256": "b90e507462203a88e0703011d9bc00cc0e153cc42fd5068d828e7f330577606d",
+  "download_bytes": 66323553,
+  "extracted_at": "2026-12-05T03:46:32Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 66323553,
+    "received": 66323553
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -185,10 +190,10 @@
   "row_width_mismatch_records": 0,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-75",
-    "asset_name": "oria-heritage_valley_kennedy_acu-0af09__75b12c5c0dca6067.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-75/oria-heritage_valley_kennedy_acu-0af09__75b12c5c0dca6067.jsonl.gz",
-    "asset_sha256": "75b12c5c0dca60679f4ca3c84fea79a13110eb481dfcd195b9c96945ef7cf642",
-    "published_at": "2026-11-12T03:23:08Z"
+    "release": "data-norm-d3",
+    "asset_name": "oria-heritage_valley_kennedy_acu-0af09__d3f00014e4b92469.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-d3/oria-heritage_valley_kennedy_acu-0af09__d3f00014e4b92469.jsonl.gz",
+    "asset_sha256": "d3f00014e4b92469696b929e75e64bd3235a3835d3fafe6cc02f290dfc2e3027",
+    "published_at": "2026-12-05T03:47:17Z"
   }
 }
