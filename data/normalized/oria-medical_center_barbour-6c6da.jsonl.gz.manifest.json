@@ -5,7 +5,7 @@
   "source_url": "https://medicalcenterbarbour.pg.quadax.revenuemasters.com/cdm-files/680640677_medical-center-barbour_standardcharges.csv",
   "source_sha256": "efdb6aea41cde7a2beb2e7fd4a304d55a146619ef62a8ba578a13561c4264646",
   "download_bytes": 11150214,
-  "extracted_at": "2026-11-12T18:35:47Z",
+  "extracted_at": "2026-12-06T18:54:05Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 11150214,
+    "received": 11150214
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-medical_center_barbour-6c6da__2b7cde38df12a432.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-2b/oria-medical_center_barbour-6c6da__2b7cde38df12a432.jsonl.gz",
     "asset_sha256": "2b7cde38df12a4326ac4b344efe75ba35dc94c0e8972dde2efd37f70122287c5",
-    "published_at": "2026-11-12T18:40:36Z"
+    "published_at": "2026-12-06T18:55:47Z"
   }
 }

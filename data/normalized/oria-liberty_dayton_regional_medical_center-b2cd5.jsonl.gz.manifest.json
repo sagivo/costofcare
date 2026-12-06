@@ -5,7 +5,7 @@
   "source_url": "https://secure.claraprice.net/price-transparency/RQQA-1685471383027/machine-readable/202797853_liberty-dayton-regional-medical-center_standardcharges.json",
   "source_sha256": "b2bf2b28a496009455a9cfda4c1ee10a3b031326e80aaa7e1e709d5089d08098",
   "download_bytes": 4678586,
-  "extracted_at": "2026-11-12T18:35:37Z",
+  "extracted_at": "2026-12-06T18:53:46Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 4678586,
+    "received": 4678586
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-liberty_dayton_regional_medical_center-b2cd5__c263ddf8a9759033.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-c2/oria-liberty_dayton_regional_medical_center-b2cd5__c263ddf8a9759033.jsonl.gz",
     "asset_sha256": "c263ddf8a9759033cabca48c72b89c88ad4ec2ee1d8c0dcb010576ea379de084",
-    "published_at": "2026-11-12T18:38:50Z"
+    "published_at": "2026-12-06T18:55:14Z"
   }
 }

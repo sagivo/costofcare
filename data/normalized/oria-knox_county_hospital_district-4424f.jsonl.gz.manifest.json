@@ -1,11 +1,11 @@
 {
   "parser_version": "row-preserving-1.3",
   "schema_version": "1.0.0",
-  "records": 241,
+  "records": 229,
   "source_url": "https://secure.claraprice.net/price-transparency/OCFA-1762447939949/machine-readable/750808798_knox-county-hospital-district_standardcharges.json",
-  "source_sha256": "8a2a0f8488eb34aa5823b739f7120cb42730b84ef9411598293260265d2f955c",
-  "download_bytes": 9074935,
-  "extracted_at": "2026-11-12T18:35:44Z",
+  "source_sha256": "3121d4beb463aac6cd323e91d4901749d273610dca65dc5bb082af8b366bae8f",
+  "download_bytes": 5901164,
+  "extracted_at": "2026-12-06T18:53:56Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 5901164,
+    "received": 5901164
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -185,10 +190,10 @@
   "row_width_mismatch_records": 0,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-e8",
-    "asset_name": "oria-knox_county_hospital_district-4424f__e83d229439deb1bf.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-e8/oria-knox_county_hospital_district-4424f__e83d229439deb1bf.jsonl.gz",
-    "asset_sha256": "e83d229439deb1bf38220f91725e72d8a88d5fe0a9e1739d8a32c0a11e9c2402",
-    "published_at": "2026-11-12T18:38:18Z"
+    "release": "data-norm-05",
+    "asset_name": "oria-knox_county_hospital_district-4424f__050062f98bbabeac.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-05/oria-knox_county_hospital_district-4424f__050062f98bbabeac.jsonl.gz",
+    "asset_sha256": "050062f98bbabeac9f8c4ed6ff27438ad163d41926d2c9ddbf2890aa10dfda7d",
+    "published_at": "2026-12-06T18:54:57Z"
   }
 }

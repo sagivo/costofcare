@@ -5,7 +5,7 @@
   "source_url": "https://madisonmedicalcenter.net/431445493_Madison%20Medical%20Center_standardcharges.json",
   "source_sha256": "01af781539488fb7a75ec1247e5bb7dd3b392972d2bb7e9838af9966c817c9c1",
   "download_bytes": 9814490,
-  "extracted_at": "2026-11-12T18:35:45Z",
+  "extracted_at": "2026-12-06T18:54:03Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 9814490,
+    "received": 9814490
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-madison_medical_center-c66cc__cbb236c2c1b79692.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-cb/oria-madison_medical_center-c66cc__cbb236c2c1b79692.jsonl.gz",
     "asset_sha256": "cbb236c2c1b7969233c99fde2f72d1dde51d695974c471a5365ab709f49d169b",
-    "published_at": "2026-11-12T18:39:29Z"
+    "published_at": "2026-12-06T18:55:31Z"
   }
 }
