@@ -1,0 +1,25 @@
+{
+  "npi": "1427026194",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-06T19:31:08Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1427026194",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "DEBORAH",
+      "last_name": "WINOGRAD",
+      "primary_taxonomy": "Psychologist",
+      "location": {
+        "address_1": "34091 CALLE LA PRIMAVERA UNIT B",
+        "city": "DANA POINT",
+        "state": "CA",
+        "postal_code": "926292694"
+      },
+      "last_updated": "2024-04-26"
+    }
+  ]
+}

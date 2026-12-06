@@ -1,0 +1,25 @@
+{
+  "npi": "1427218817",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-06T19:31:36Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1427218817",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "ALAN",
+      "last_name": "SIM",
+      "primary_taxonomy": "Anesthesiology",
+      "location": {
+        "address_1": "1 GUSTAVE L LEVY PL",
+        "city": "NEW YORK",
+        "state": "NY",
+        "postal_code": "100296574"
+      },
+      "last_updated": "2015-01-09"
+    }
+  ]
+}

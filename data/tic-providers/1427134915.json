@@ -1,0 +1,25 @@
+{
+  "npi": "1427134915",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-06T19:31:24Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1427134915",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "MICHAEL",
+      "last_name": "WALKER",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "3751 STOCKER ST",
+        "city": "LOS ANGELES",
+        "state": "CA",
+        "postal_code": "900085101"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

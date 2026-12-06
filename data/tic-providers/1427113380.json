@@ -1,0 +1,25 @@
+{
+  "npi": "1427113380",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-06T19:31:19Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1427113380",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "ARLENE",
+      "last_name": "STARR",
+      "primary_taxonomy": "Social Worker",
+      "location": {
+        "address_1": "200 EAST END AVENUE",
+        "city": "NEW YORK",
+        "state": "NY",
+        "postal_code": "101287888"
+      },
+      "last_updated": "2011-08-05"
+    }
+  ]
+}

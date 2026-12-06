@@ -1,0 +1,25 @@
+{
+  "npi": "1417909276",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-06T19:30:53Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1417909276",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "LINDA",
+      "last_name": "MORRISON",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "62 PORTLAND RD",
+        "city": "KENNEBUNK",
+        "state": "ME",
+        "postal_code": "040436658"
+      },
+      "last_updated": "2015-04-20"
+    }
+  ]
+}

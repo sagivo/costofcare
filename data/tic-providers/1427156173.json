@@ -1,0 +1,25 @@
+{
+  "npi": "1427156173",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-06T19:31:31Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1427156173",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "VEDHIRE",
+      "last_name": "REDDY",
+      "primary_taxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
+      "location": {
+        "address_1": "2813 S MAIN ST",
+        "city": "CORONA",
+        "state": "CA",
+        "postal_code": "928825942"
+      },
+      "last_updated": "2022-02-15"
+    }
+  ]
+}

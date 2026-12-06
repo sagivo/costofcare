@@ -1,0 +1,25 @@
+{
+  "npi": "1427195619",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-06T19:31:34Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1427195619",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "DAVID",
+      "last_name": "SELIG",
+      "primary_taxonomy": "Podiatrist",
+      "location": {
+        "address_1": "353 EAST 72ND ST",
+        "city": "NEW YORK",
+        "state": "NY",
+        "postal_code": "10021"
+      },
+      "last_updated": "2010-12-02"
+    }
+  ]
+}

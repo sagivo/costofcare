@@ -1,0 +1,25 @@
+{
+  "npi": "1427137975",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-06T19:31:25Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1427137975",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "LOIS",
+      "last_name": "MORRIS",
+      "primary_taxonomy": "Social Worker",
+      "location": {
+        "address_1": "5036 JERICHO TURNPIKE",
+        "city": "COMMACK",
+        "state": "NY",
+        "postal_code": "11725"
+      },
+      "last_updated": "2012-04-16"
+    }
+  ]
+}
