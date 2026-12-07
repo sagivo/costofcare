@@ -1,11 +1,11 @@
 {
   "parser_version": "row-preserving-1.3",
   "schema_version": "1.0.0",
-  "records": 17511,
+  "records": 16732,
   "source_url": "https://www.marshfieldclinic.org/-/media/marshfieldclinic/files/patient%20resources/cms-hpt-documents/810977948_marshfield-medical-center--eau-claire_standardcharges.zip",
-  "source_sha256": "5141abfa293dde7677f271e9f8bf6b0527a1c3e6905ca501a73c1cd3d386a30d",
-  "download_bytes": 37865773,
-  "extracted_at": "2026-11-12T18:37:52Z",
+  "source_sha256": "29fc14fcbd7599988871e9a45c93727512a22237266a9f057bf5563ed645000e",
+  "download_bytes": 34156743,
+  "extracted_at": "2026-12-07T03:45:23Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 34156743,
+    "received": 34156743
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -185,10 +190,10 @@
   "row_width_mismatch_records": 0,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-b0",
-    "asset_name": "oria-marshfield_medical_center_eau_claire-c1241__b00a9c2c978b6c7f.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-b0/oria-marshfield_medical_center_eau_claire-c1241__b00a9c2c978b6c7f.jsonl.gz",
-    "asset_sha256": "b00a9c2c978b6c7f66e5bec1bfde23a6a259ba640932533e25a309f375b112be",
-    "published_at": "2026-11-12T18:39:50Z"
+    "release": "data-norm-a1",
+    "asset_name": "oria-marshfield_medical_center_eau_claire-c1241__a1061338d096d719.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-a1/oria-marshfield_medical_center_eau_claire-c1241__a1061338d096d719.jsonl.gz",
+    "asset_sha256": "a1061338d096d7191a94a58b437c29b57c53978b947c193ad4224052dfa04c83",
+    "published_at": "2026-12-07T03:46:39Z"
   }
 }

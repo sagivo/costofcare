@@ -5,7 +5,7 @@
   "source_url": "https://www.marshfieldclinic.org/-/media/marshfieldclinic/files/patient%20resources/cms-hpt-documents/810977948_marshfield-medical-center--ladysmith_standardcharges.zip",
   "source_sha256": "9147773a4e9c42bf98ff90bcaf91c4df2b20eb86bf46d81d7e9857c250141406",
   "download_bytes": 36798977,
-  "extracted_at": "2026-11-13T02:47:02Z",
+  "extracted_at": "2026-12-07T03:45:49Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 36798977,
+    "received": 36798977
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-marshfield_medical_center_ladysmith-63374__3c5f18eb492ba1cd.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-3c/oria-marshfield_medical_center_ladysmith-63374__3c5f18eb492ba1cd.jsonl.gz",
     "asset_sha256": "3c5f18eb492ba1cd8766888835be71999609503ff78ccfe4c55702aa52b29bc0",
-    "published_at": "2026-11-13T02:59:57Z"
+    "published_at": "2026-12-07T03:46:40Z"
   }
 }

@@ -3,9 +3,9 @@
   "schema_version": "1.0.0",
   "records": 526,
   "source_url": "https://apps.nmhs.net/files/pt_mrf/334053320_marion-regional-health-winfield,-inc_standardcharges.json",
-  "source_sha256": "ee914e54fd55fff739b4bf75c5a157ddfe37339b29758afaf1bc31f9b259b273",
-  "download_bytes": 26924602,
-  "extracted_at": "2026-11-12T18:36:52Z",
+  "source_sha256": "78b221d2630526f887a1c0034c9c444acca0e003a6113743f2c9ac5952c26240",
+  "download_bytes": 26156030,
+  "extracted_at": "2026-12-07T03:43:20Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 26156030,
+    "received": 26156030
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -185,10 +190,10 @@
   "row_width_mismatch_records": 0,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-8b",
-    "asset_name": "oria-marion_regional_health_winfield_inc-545d2__8be6d0f75360aba9.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-8b/oria-marion_regional_health_winfield_inc-545d2__8be6d0f75360aba9.jsonl.gz",
-    "asset_sha256": "8be6d0f75360aba9662818daa006b0bbd52f5b99ca9739b30638cb88fd111aed",
-    "published_at": "2026-11-12T18:39:40Z"
+    "release": "data-norm-85",
+    "asset_name": "oria-marion_regional_health_winfield_inc-545d2__857ee2028b58b97d.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-85/oria-marion_regional_health_winfield_inc-545d2__857ee2028b58b97d.jsonl.gz",
+    "asset_sha256": "857ee2028b58b97daa29f3cece2934a92b64682b319ab3a2f64730197d09710b",
+    "published_at": "2026-12-07T03:46:29Z"
   }
 }
