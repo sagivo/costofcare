@@ -5,7 +5,7 @@
   "source_url": "https://www.libertyhospital.org/clientfiles/getfile/431684627_Liberty_Hospital_standardcharges.csv",
   "source_sha256": "56a82b939a39169508985ae4b72d76e1c7e059a8c0072eb825a1eb198dd51593",
   "download_bytes": 428889946,
-  "extracted_at": "2026-11-13T02:52:59Z",
+  "extracted_at": "2026-12-08T07:51:04Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "chunked-framing",
+    "expected": null,
+    "received": 428889946
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-liberty_hospital-6e363__6fd8e0f0b79f05c3.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-6f/oria-liberty_hospital-6e363__6fd8e0f0b79f05c3.jsonl.gz",
     "asset_sha256": "6fd8e0f0b79f05c31c691eab577f962cb0ae1a4de8eacb919322192f5fa95ca2",
-    "published_at": "2026-11-13T02:59:09Z"
+    "published_at": "2026-12-08T07:53:00Z"
   }
 }

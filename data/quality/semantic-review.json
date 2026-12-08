@@ -1,38 +1,19 @@
 {
-  "generated_at": "2026-12-08T00:08:03.916968+00:00",
-  "records_scanned": 232457,
+  "generated_at": "2026-12-08T07:54:19.359818+00:00",
+  "records_scanned": 146896,
   "quarantined": 9,
-  "flag_counts": {
-    "large_published_amount_review": 2
-  },
-  "review_examples": [
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-lafollette_medical_center-e040b",
-      "source_record_ordinal": 42178,
-      "source_sha256": "06c888e4fddb731558548614b87f3c0920749ac46eff5a93ef0c1b11aff420e9",
-      "field": "standard_charge|max",
-      "raw_value": "1100886.93"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-lafollette_medical_center-e040b",
-      "source_record_ordinal": 42178,
-      "source_sha256": "06c888e4fddb731558548614b87f3c0920749ac46eff5a93ef0c1b11aff420e9",
-      "field": "standard_charge|Beech Street Work Comp TN|Beech Street Work Comp TN|negotiated_dollar",
-      "raw_value": "1100886.93"
-    }
-  ],
+  "flag_counts": {},
+  "review_examples": [],
   "populated_qualifier_counts": {
-    "setting": 232727,
-    "billing_class": 137369,
-    "modifiers": 44379,
-    "payer_name": 216211,
-    "plan_name": 216211,
-    "json_payer_name": 49684,
-    "json_plan_name": 49684,
-    "json_methodology": 49684,
-    "json_source_records": 4061
+    "setting": 146896,
+    "json_payer_name": 33733,
+    "json_plan_name": 33733,
+    "json_methodology": 33733,
+    "json_source_records": 3228,
+    "billing_class": 144126,
+    "modifiers": 43523,
+    "payer_name": 130197,
+    "plan_name": 130197
   },
   "coverage_note": {
     "local_blob_files": 41,
