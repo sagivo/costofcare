@@ -1,0 +1,25 @@
+{
+  "npi": "1457483539",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-08T00:49:00Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1457483539",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "SUSAN",
+      "last_name": "CECERE",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "45 SHERIDAN ROAD",
+        "city": "ARNOLD",
+        "state": "MD",
+        "postal_code": "210122319"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

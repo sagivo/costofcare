@@ -1,0 +1,25 @@
+{
+  "npi": "1457438509",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-08T00:48:53Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1457438509",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "GREGORY",
+      "last_name": "STINE",
+      "primary_taxonomy": "Counselor",
+      "location": {
+        "address_1": "12 UNION ST",
+        "city": "ROCKLAND",
+        "state": "ME",
+        "postal_code": "048412978"
+      },
+      "last_updated": "2008-02-28"
+    }
+  ]
+}

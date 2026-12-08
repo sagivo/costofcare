@@ -1,0 +1,25 @@
+{
+  "npi": "1447754247",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-08T00:48:29Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1447754247",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "DAWN",
+      "last_name": "GONZALES",
+      "primary_taxonomy": "Counselor, Professional",
+      "location": {
+        "address_1": "1711 E CENTRAL TEXAS EXPY",
+        "city": "KILLEEN",
+        "state": "TX",
+        "postal_code": "765419166"
+      },
+      "last_updated": "2025-09-16"
+    }
+  ]
+}
