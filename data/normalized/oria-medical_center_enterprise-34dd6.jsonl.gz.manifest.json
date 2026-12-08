@@ -1,11 +1,11 @@
 {
   "parser_version": "row-preserving-1.3",
   "schema_version": "1.0.0",
-  "records": 542,
+  "records": 538,
   "source_url": "https://www.mcehospital.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/631159023_medical-center-enterprise_standardcharges.csv",
-  "source_sha256": "9c5544a4d6127d93cebef93de9b86144acfc80a503dcecde31187669bf1c2577",
-  "download_bytes": 50738854,
-  "extracted_at": "2026-11-13T02:47:36Z",
+  "source_sha256": "d4b41bc67d91f7a22f95ff4f8d20b7c4c39b0ab8fac40521cbb3eab39258a521",
+  "download_bytes": 56986790,
+  "extracted_at": "2026-12-08T00:02:00Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 56986790,
+    "received": 56986790
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -185,10 +190,10 @@
   "row_width_mismatch_records": 0,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-ba",
-    "asset_name": "oria-medical_center_enterprise-34dd6__ba904a82dba39fbb.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-ba/oria-medical_center_enterprise-34dd6__ba904a82dba39fbb.jsonl.gz",
-    "asset_sha256": "ba904a82dba39fbb9ffc29247e5acc3cfc9a28c8980647bbcd439eeeff4ecdaa",
-    "published_at": "2026-11-13T03:00:20Z"
+    "release": "data-norm-40",
+    "asset_name": "oria-medical_center_enterprise-34dd6__40310158fe6df442.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-40/oria-medical_center_enterprise-34dd6__40310158fe6df442.jsonl.gz",
+    "asset_sha256": "40310158fe6df4423e1424aad7fe556de7095ca70ef33bc325902c42f984d4d8",
+    "published_at": "2026-12-08T00:06:43Z"
   }
 }

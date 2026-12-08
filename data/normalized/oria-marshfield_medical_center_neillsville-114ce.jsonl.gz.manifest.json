@@ -5,7 +5,7 @@
   "source_url": "https://www.marshfieldclinic.org/-/media/marshfieldclinic/files/patient%20resources/cms-hpt-documents/390806828_marshfield-medical-center--neillsville_standardcharges.zip",
   "source_sha256": "3a1f9189f1eaccb5e68e878509ed711a32a396780d023d2f9ee07ac2c9560372",
   "download_bytes": 49592997,
-  "extracted_at": "2026-11-13T02:48:09Z",
+  "extracted_at": "2026-12-08T00:03:05Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 49592997,
+    "received": 49592997
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-marshfield_medical_center_neillsville-114ce__102584bd8b6f462c.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-10/oria-marshfield_medical_center_neillsville-114ce__102584bd8b6f462c.jsonl.gz",
     "asset_sha256": "102584bd8b6f462c443e0ae6867729cd93394c60d09ada350a2812529fdc2035",
-    "published_at": "2026-11-13T03:00:01Z"
+    "published_at": "2026-12-08T00:06:34Z"
   }
 }

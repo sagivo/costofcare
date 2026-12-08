@@ -5,7 +5,7 @@
   "source_url": "https://www.medstarhealth.org/-/media/project/mho/medstar/billing-and-insurance/2026/520591685_medstar_union_memorial_hospital_standardcharges.csv",
   "source_sha256": "300287d74ffa14e6cf0bc0935ab442732f776e6d9404c6b5bb93b717dd8be335",
   "download_bytes": 113014791,
-  "extracted_at": "2026-11-13T02:49:47Z",
+  "extracted_at": "2026-12-08T00:04:17Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 113014791,
+    "received": 113014791
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-medstar_union_memorial_hospital-c427b__a6ce83d872920568.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-a6/oria-medstar_union_memorial_hospital-c427b__a6ce83d872920568.jsonl.gz",
     "asset_sha256": "a6ce83d872920568c18aa91fdbf335c66d874f4a6b33d69a2a841e82449aa90b",
-    "published_at": "2026-11-13T03:00:43Z"
+    "published_at": "2026-12-08T00:06:58Z"
   }
 }
