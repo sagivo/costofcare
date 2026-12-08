@@ -5,7 +5,7 @@
   "source_url": "https://cdn.hs.uab.edu/static/81-0935368_saint-vincents-chilton_standardcharges.zip",
   "source_sha256": "3b77ea417845507c8c213153fe88186b802d7a338f95329ceb4c45ac1ff753d7",
   "download_bytes": 3950804,
-  "extracted_at": "2026-11-13T18:01:02Z",
+  "extracted_at": "2026-12-08T22:05:07Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 3950804,
+    "received": 3950804
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "st-vincent-s-chilton__9db7e24baeacdf40.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-9d/st-vincent-s-chilton__9db7e24baeacdf40.jsonl.gz",
     "asset_sha256": "9db7e24baeacdf4011a62d1728283d820506480b732fbc2e352db7c2a6fd7b07",
-    "published_at": "2026-11-13T18:09:27Z"
+    "published_at": "2026-12-08T22:08:21Z"
   }
 }

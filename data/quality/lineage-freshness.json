@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:54:19.379289+00:00",
+  "generated_at": "2026-12-08T22:09:22.428932+00:00",
   "normalized_files": 2769,
   "quarantined": 9,
   "parser_versions": {
@@ -8,14 +8,15 @@
     "row-preserving-1.1": 1
   },
   "extraction_age_buckets": {
-    "over_7_days": 2198,
-    "1_to_7_days": 488,
-    "within_24h": 83
+    "over_7_days": 2199,
+    "within_24h": 123,
+    "1_to_7_days": 447
   },
   "failed_attempt_classes": {
     "other": 81,
     "strict_encoding": 6,
-    "http_429": 1
+    "http_429": 1,
+    "timeout": 1
   },
   "summary_hash_missing_count": 1,
   "summary_normalized_hash_differences": [
@@ -413,9 +414,9 @@
     },
     {
       "source_url": "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/251737079_canonsburg-general-hospital_standardcharges.csv",
-      "normalized_sha256": "d811ba92ff524272fc10146123a542e90c80ca6c521778d159a275886d51ecd8",
+      "normalized_sha256": "9948de01213270e1c43c21f01a63daac538efe1ef4e79fa6345876ad0ef85f93",
       "summary_sha256": "a569f529ad0b81ff8ce3cd051cc65cbadde81961e7879439c3caff7d87e1bf68",
-      "normalized_extracted_at": "2026-11-09T21:07:58Z",
+      "normalized_extracted_at": "2026-12-08T22:05:02Z",
       "summary_extracted_at": "2026-11-19T19:38:35Z"
     },
     {

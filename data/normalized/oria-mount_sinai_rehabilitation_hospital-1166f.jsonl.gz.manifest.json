@@ -5,7 +5,7 @@
   "source_url": "https://hpt.trinity-health.org/061422973_mount-sinai-rehabilitation-hospital-inc_standardcharges.zip",
   "source_sha256": "b88b1c0b171e232f622dfa2e351b99807de8284508827334ee6419cb05a1d70f",
   "download_bytes": 6862361,
-  "extracted_at": "2026-11-13T18:02:17Z",
+  "extracted_at": "2026-12-08T22:06:39Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 6862361,
+    "received": 6862361
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-mount_sinai_rehabilitation_hospital-1166f__fda2783db9650211.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-fd/oria-mount_sinai_rehabilitation_hospital-1166f__fda2783db9650211.jsonl.gz",
     "asset_sha256": "fda2783db9650211695e08404f00455d217d2af400b695d8af00709a475b878f",
-    "published_at": "2026-11-13T18:08:59Z"
+    "published_at": "2026-12-08T22:08:00Z"
   }
 }
