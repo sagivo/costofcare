@@ -1,0 +1,25 @@
+{
+  "npi": "1487711800",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-08T22:40:01Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1487711800",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "ELISY",
+      "last_name": "BLANCO MERCADO",
+      "primary_taxonomy": "Social Worker, Clinical",
+      "location": {
+        "address_1": "230 RESERVOIR AVE",
+        "city": "PROVIDENCE",
+        "state": "RI",
+        "postal_code": "029073430"
+      },
+      "last_updated": "2025-12-11"
+    }
+  ]
+}

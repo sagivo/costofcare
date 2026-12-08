@@ -1,0 +1,25 @@
+{
+  "npi": "1487742821",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-08T22:40:08Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1487742821",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "KATHERINE",
+      "last_name": "LAMBERT",
+      "primary_taxonomy": "Social Worker, Clinical",
+      "location": {
+        "address_1": "3 MEETING HOUSE RD",
+        "city": "CHELMSFORD",
+        "state": "MA",
+        "postal_code": "018242742"
+      },
+      "last_updated": "2018-10-28"
+    }
+  ]
+}

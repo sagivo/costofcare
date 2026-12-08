@@ -1,0 +1,25 @@
+{
+  "npi": "1487216107",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-08T22:39:46Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1487216107",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "CIARA",
+      "last_name": "RICKERT",
+      "primary_taxonomy": "Social Worker, Clinical",
+      "location": {
+        "address_1": "2309 W CONE BLVD STE 150A",
+        "city": "GREENSBORO",
+        "state": "NC",
+        "postal_code": "274084066"
+      },
+      "last_updated": "2019-07-02"
+    }
+  ]
+}

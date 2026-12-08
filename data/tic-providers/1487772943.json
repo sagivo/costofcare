@@ -1,0 +1,25 @@
+{
+  "npi": "1487772943",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-08T22:40:14Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1487772943",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "NANCY",
+      "last_name": "MINER",
+      "primary_taxonomy": "Nurse Practitioner, Psych/Mental Health",
+      "location": {
+        "address_1": "587 MIDDLE TPKE E",
+        "city": "MANCHESTER",
+        "state": "CT",
+        "postal_code": "060403731"
+      },
+      "last_updated": "2013-05-23"
+    }
+  ]
+}

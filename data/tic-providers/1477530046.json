@@ -1,0 +1,25 @@
+{
+  "npi": "1477530046",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-08T22:39:07Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1477530046",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "MARGIE",
+      "last_name": "SOLOVAY",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "10923 71ST RD",
+        "city": "FOREST HILLS",
+        "state": "NY",
+        "postal_code": "11375"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

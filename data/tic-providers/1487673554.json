@@ -1,0 +1,25 @@
+{
+  "npi": "1487673554",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-08T22:39:57Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1487673554",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "NINA",
+      "last_name": "BICKELL",
+      "primary_taxonomy": "Internal Medicine",
+      "location": {
+        "address_1": "17 E 102ND ST",
+        "city": "NEW YORK",
+        "state": "NY",
+        "postal_code": "100295204"
+      },
+      "last_updated": "2019-02-28"
+    }
+  ]
+}

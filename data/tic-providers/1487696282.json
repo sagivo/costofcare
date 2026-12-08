@@ -1,0 +1,25 @@
+{
+  "npi": "1487696282",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-08T22:40:00Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1487696282",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "ERIC",
+      "last_name": "MILLMAN",
+      "primary_taxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
+      "location": {
+        "address_1": "64 TRUMBULL ST",
+        "city": "NEW HAVEN",
+        "state": "CT",
+        "postal_code": "065101028"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

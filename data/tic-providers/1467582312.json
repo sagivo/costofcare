@@ -1,0 +1,25 @@
+{
+  "npi": "1467582312",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-08T22:38:41Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1467582312",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "LISA",
+      "last_name": "COLEMAN",
+      "primary_taxonomy": "Social Worker, Clinical",
+      "location": {
+        "address_1": "225 PHYSICIANS PARKWAY",
+        "city": "POPLAR BLUFF",
+        "state": "MO",
+        "postal_code": "639013930"
+      },
+      "last_updated": "2026-04-01"
+    }
+  ]
+}

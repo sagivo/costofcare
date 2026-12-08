@@ -1,0 +1,25 @@
+{
+  "npi": "1477837409",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-08T22:39:35Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1477837409",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "JUDITH",
+      "last_name": "AUSTIN",
+      "primary_taxonomy": "Nurse Practitioner, Psych/Mental Health",
+      "location": {
+        "address_1": "1 BOSTON MEDICAL CTR PL",
+        "city": "BOSTON",
+        "state": "MA",
+        "postal_code": "021182908"
+      },
+      "last_updated": "2024-02-21"
+    }
+  ]
+}

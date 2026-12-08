@@ -1,0 +1,25 @@
+{
+  "npi": "1467552059",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-08T22:38:33Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1467552059",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "CHARLES",
+      "last_name": "PAGE",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "149 W HARVARD ST",
+        "city": "FORT COLLINS",
+        "state": "CO",
+        "postal_code": "805252186"
+      },
+      "last_updated": "2016-10-27"
+    }
+  ]
+}

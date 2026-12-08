@@ -1,0 +1,25 @@
+{
+  "npi": "1477569549",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-08T22:39:11Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1477569549",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "LOUISDON",
+      "last_name": "PIERRE",
+      "primary_taxonomy": "Pediatrics, Pediatric Critical Care Medicine",
+      "location": {
+        "address_1": "121 DEKALB AVE",
+        "city": "BROOKLYN",
+        "state": "NY",
+        "postal_code": "112015493"
+      },
+      "last_updated": "2026-03-26"
+    }
+  ]
+}

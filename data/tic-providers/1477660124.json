@@ -1,0 +1,25 @@
+{
+  "npi": "1477660124",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-08T22:39:25Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1477660124",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "SHIRLEY",
+      "last_name": "LANYI",
+      "primary_taxonomy": "Psychologist",
+      "location": {
+        "address_1": "4700 SPRING ST",
+        "city": "LA MESA",
+        "state": "CA",
+        "postal_code": "919415263"
+      },
+      "last_updated": "2014-12-01"
+    }
+  ]
+}
