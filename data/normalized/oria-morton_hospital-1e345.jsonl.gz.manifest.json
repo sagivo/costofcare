@@ -5,7 +5,7 @@
   "source_url": "https://www.brownhealth.org/sites/default/files/2026-05/994836263_morton-hospital-and-medical-center-inc_standardcharges.csv",
   "source_sha256": "e69a2a7136ec522eb3c49091b9c53513044e095cbf24a96f5e9ea38cdaa6ecd0",
   "download_bytes": 31315131,
-  "extracted_at": "2026-11-13T18:03:13Z",
+  "extracted_at": "2026-12-09T06:56:24Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 31315131,
+    "received": 31315131
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-morton_hospital-1e345__22464e4b347aba04.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-22/oria-morton_hospital-1e345__22464e4b347aba04.jsonl.gz",
     "asset_sha256": "22464e4b347aba047b013190977d1f3668110b6a113ddd476fbddf65534f17da",
-    "published_at": "2026-11-13T18:08:51Z"
+    "published_at": "2026-12-09T06:59:59Z"
   }
 }

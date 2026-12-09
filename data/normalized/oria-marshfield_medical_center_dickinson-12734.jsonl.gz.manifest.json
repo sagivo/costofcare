@@ -5,7 +5,7 @@
   "source_url": "https://www.marshfieldclinic.org/-/media/marshfieldclinic/files/patient%20resources/cms-hpt-documents/382780429_marshfield-medical-center--dickinson_standardcharges.csv",
   "source_sha256": "999ce1b8ddb575f693ba32d11b6767f4f9151fb2045976722b60cc3ebbcdd180",
   "download_bytes": 458218253,
-  "extracted_at": "2026-11-13T02:57:20Z",
+  "extracted_at": "2026-12-09T06:57:40Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 458218253,
+    "received": 458218253
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-marshfield_medical_center_dickinson-12734__81f01152e4788657.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-81/oria-marshfield_medical_center_dickinson-12734__81f01152e4788657.jsonl.gz",
     "asset_sha256": "81f01152e47886577a2ea01873a4ee2ec96c351f562604b8a015a76fb6e5481c",
-    "published_at": "2026-11-13T02:59:55Z"
+    "published_at": "2026-12-09T06:58:58Z"
   }
 }
