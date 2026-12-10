@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:00:39.309168+00:00",
+  "generated_at": "2026-12-10T01:21:04.230056+00:00",
   "normalized_files": 2770,
   "quarantined": 9,
   "parser_versions": {
@@ -8,12 +8,12 @@
     "row-preserving-1.1": 1
   },
   "extraction_age_buckets": {
-    "over_7_days": 2159,
-    "within_24h": 123,
-    "1_to_7_days": 488
+    "over_7_days": 2201,
+    "1_to_7_days": 487,
+    "within_24h": 82
   },
   "failed_attempt_classes": {
-    "other": 81,
+    "other": 82,
     "strict_encoding": 6,
     "http_429": 1
   },
@@ -321,13 +321,6 @@
       "summary_extracted_at": "2026-12-08T22:23:39Z"
     },
     {
-      "source_url": "https://www.mskcc.org/hpt/16/131924236_memorial-hospital-for-cancer-and-allied-diseases-northern-nj_standardcharges.json",
-      "normalized_sha256": "be428d51ee16d4f7219669966c65f20fedbe33dfe5f6ef29f325c52411d3de10",
-      "summary_sha256": "233d0c6246c2c9ed422b1c7d7428f2306ccf3ab5c3c5b948cbb22c96f8fd2819",
-      "normalized_extracted_at": "2026-11-14T02:37:07Z",
-      "summary_extracted_at": "2026-12-08T22:01:12Z"
-    },
-    {
       "source_url": "https://www.umms.org/standard-charges/520679694_UM-Shore-Medical-Center-at-Chestertown_standardcharges.csv",
       "normalized_sha256": "a00b5e89cfc48043e92d0ffd3835ee7482682402e90c9a0b620428f0e10fc582",
       "summary_sha256": "3cc9f8f5de64e16e05001b5b7f0b7eb902bef6c858a069474a65bb84f0aefcbb",
@@ -340,13 +333,6 @@
       "summary_sha256": "4e5c2610aac72fcb6d390b1eff379cefd7710cb54c3109b954f8776b682cdefa",
       "normalized_extracted_at": "2026-11-23T22:14:14Z",
       "summary_extracted_at": "2026-12-08T22:49:27Z"
-    },
-    {
-      "source_url": "https://www.merithealthwesley.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/522050792_merit-health-wesley_standardcharges.csv",
-      "normalized_sha256": "749a7aacb5458b8649c2e9a6912a9db3980d5b83b3869377c0198764585345d5",
-      "summary_sha256": "60021b283c677454ece3cff60c451cdc437af989935eae5b059e3d5962c736b2",
-      "normalized_extracted_at": "2026-11-14T02:41:49Z",
-      "summary_extracted_at": "2026-12-08T22:04:56Z"
     },
     {
       "source_url": "https://www.umms.org/standard-charges/521362793_UM-R-Adams-Cowley-Shock-Trauma-Center_standardcharges.csv",
@@ -375,13 +361,6 @@
       "summary_sha256": "322a256dedeafa549ea5d5a9f878c20e1d064e470925c7fcc5294a8b21627e28",
       "normalized_extracted_at": "2026-11-19T19:28:40Z",
       "summary_extracted_at": "2026-12-08T23:09:39Z"
-    },
-    {
-      "source_url": "https://www.merithealthnatchez.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/640833457_merit-health-natchez_standardcharges.csv",
-      "normalized_sha256": "73134f670bb4e020a4147ea1bd9ef464d4b2e61dad947d39c11cc7ac59f1cbf5",
-      "summary_sha256": "a063f9a6ac35689813c4f2a27f275e4581fb6ca12fc6b39cc837870b9f6f4431",
-      "normalized_extracted_at": "2026-11-14T02:41:49Z",
-      "summary_extracted_at": "2026-12-08T22:04:39Z"
     },
     {
       "source_url": "https://urldefense.com/v3/__https:/vcuhealth.pt.panaceainc.com/MRFDownload/vcuhealth/vcuhealthtappahannockhospital__;!!JqxBPMk!mOcOmC-wRsyqvW9oP8tVbu46_Pj-TZtfpAN2ZWljc3XQVbpmW8SnXp6J2Phjl4zbQ9y2D-k-Jg2ulasmQvvOh5wx$",
@@ -426,25 +405,11 @@
       "summary_extracted_at": "2026-12-08T23:27:14Z"
     },
     {
-      "source_url": "https://www.carlsbadmedicalcenter.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/621762526_carlsbad-medical-center_standardcharges.csv",
-      "normalized_sha256": "1b219eb34ef5d85c8bcb2ecce010b0b7751c06da9ddd216744c4d94c045963e2",
-      "summary_sha256": "7a7de6dcbaddb55705a1035e4947a3f048c0b48c3260bb0156cbf3b711510397",
-      "normalized_extracted_at": "2026-11-13T18:06:04Z",
-      "summary_extracted_at": "2026-12-08T22:19:00Z"
-    },
-    {
       "source_url": "https://www.umms.org/standard-charges/521253920_UM-Upper-Chesapeake-Behavior-Health-Pavilion-at-Aberdeen_standardcharges.csv",
       "normalized_sha256": "9568ee635d6ab997fbe05f8ed9bde5336bb5c9022df5edf4404f8051f769c398",
       "summary_sha256": "9fb0434ec7bc0f846adae25f71ff1a20d52daceea3a831101e49ee300143646d",
       "normalized_extracted_at": "2026-11-19T19:27:06Z",
       "summary_extracted_at": "2026-12-08T23:10:25Z"
-    },
-    {
-      "source_url": "https://www.mskcc.org/hpt/11/131924236_memorial-hospital-for-cancer-and-allied-monmouth-nj_standardcharges.json",
-      "normalized_sha256": "7fa0ea83c3a0121570faa215479915769ba6f36aee36e6e52f4d20dbc3607aec",
-      "summary_sha256": "18f2399a8f41d47ae543cf1b83c22152994a7b8c94aa43526a4dbb14078d8cbb",
-      "normalized_extracted_at": "2026-11-14T02:37:27Z",
-      "summary_extracted_at": "2026-12-08T22:01:20Z"
     },
     {
       "source_url": "https://www.umms.org/standard-charges/520610538_UM-Shore-Medical-Center-at-Cambridge_standardcharges.csv",
@@ -496,13 +461,6 @@
       "summary_extracted_at": "2026-12-08T22:21:53Z"
     },
     {
-      "source_url": "https://www.mountainviewregional.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/752905434_mountainview-regional-medical-center_standardcharges.csv",
-      "normalized_sha256": "c2c0e2d08c74e1afad106fadbff517fc2442da7697c618418f6fe16cecfbce39",
-      "summary_sha256": "a17d99195673db534baa9bfc3e0367d848b2ddf4b0ac32fd67f7c65bde7f5042",
-      "normalized_extracted_at": "2026-11-14T02:35:07Z",
-      "summary_extracted_at": "2026-12-08T22:08:55Z"
-    },
-    {
       "source_url": "https://secure.claraprice.net/price-transparency/JXVV-1691592288793/machine-readable/752597537_graham-regional-medical-center_standardcharges.json",
       "normalized_sha256": "80f389b8ce25f6b4458eccffc9bd6ef57dffc2b30f60ab4ec661d975139edce9",
       "summary_sha256": "b609155d21ed602a110485873c00369b833ba023e16bf8989fef02b5e2cc3470",
@@ -550,13 +508,6 @@
       "summary_sha256": "39b1fa484257aced6a6bc46d55371ada91909a4e17d64b02501e4bf21820c639",
       "normalized_extracted_at": "2026-11-19T19:28:07Z",
       "summary_extracted_at": "2026-12-08T23:10:03Z"
-    },
-    {
-      "source_url": "https://www.mskcc.org/hpt/6/131924236_memorial-hospital-for-cancer-and-allied-diseases-ny-suburbs_standardcharges.json",
-      "normalized_sha256": "3d2f4724b93437f295e4263dd028c5bd11b6f1508c94e7f4830a22da8a22ee5d",
-      "summary_sha256": "d58e7978e609f177c473e3ed2e399b45a3f733b7559931b183cae70c8bb35ba9",
-      "normalized_extracted_at": "2026-11-14T02:40:10Z",
-      "summary_extracted_at": "2026-12-08T22:01:19Z"
     },
     {
       "source_url": "https://www.merithealthriverregion.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/621752111_merit-health-river-region_standardcharges.csv",
@@ -627,13 +578,6 @@
       "summary_sha256": "6a8dfa6116ffcec931a53e66b73e70e6d570ae37277a3316d5e05257e829d554",
       "normalized_extracted_at": "2026-11-23T22:14:45Z",
       "summary_extracted_at": "2026-12-08T21:26:03Z"
-    },
-    {
-      "source_url": "https://www.merithealthwomanshospital.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/640780035_merit-health-womans-hospital_standardcharges.csv",
-      "normalized_sha256": "f87ca0f8ca6405a8776414ac9a46cc1d5c74ebb3876e08c223762bdb44005392",
-      "summary_sha256": "359db5888973d9c8bfeb9d7111c744bb93fa7ce691d84425504f3e30f7e31c6a",
-      "normalized_extracted_at": "2026-11-14T02:39:54Z",
-      "summary_extracted_at": "2026-12-08T22:05:10Z"
     },
     {
       "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8025/010238552-1932164795_mainehealth_standardcharges.csv",

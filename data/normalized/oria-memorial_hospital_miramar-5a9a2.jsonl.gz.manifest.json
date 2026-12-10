@@ -5,7 +5,7 @@
   "source_url": "https://www.mhs.net/-/media/Files/Standard%20charges/596014973memorialhospitalmiramarstandardchargescsv.zip",
   "source_sha256": "c638c33632b92e78ee0ab331a553b71b1187a79de1788463755fdfb1a406a82d",
   "download_bytes": 142317153,
-  "extracted_at": "2026-11-14T02:39:24Z",
+  "extracted_at": "2026-12-10T01:13:54Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 142317153,
+    "received": 142317153
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-memorial_hospital_miramar-5a9a2__ffaabc7939a9661f.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-ff/oria-memorial_hospital_miramar-5a9a2__ffaabc7939a9661f.jsonl.gz",
     "asset_sha256": "ffaabc7939a9661f7327baf92aae5845d05d3283de3941cd51750d5e8c0ac74d",
-    "published_at": "2026-11-14T02:50:14Z"
+    "published_at": "2026-12-10T01:18:18Z"
   }
 }

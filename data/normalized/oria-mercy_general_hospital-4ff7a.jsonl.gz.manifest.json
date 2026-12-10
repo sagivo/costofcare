@@ -5,7 +5,7 @@
   "source_url": "https://www.commonspirit.org/content/dam/commonspiritorg/en/dhsac/casa/finance/price-transparency/941196203-1487694857_dignity-health_standardcharges.json",
   "source_sha256": "ff47bb71f1dc1c9cd287da6d98f917782eb5533dfde4c16b2bb8077cd2aed983",
   "download_bytes": 116044875,
-  "extracted_at": "2026-11-14T02:38:35Z",
+  "extracted_at": "2026-12-10T01:10:36Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 116044875,
+    "received": 116044875
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-mercy_general_hospital-4ff7a__82af52552dde1e32.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-82/oria-mercy_general_hospital-4ff7a__82af52552dde1e32.jsonl.gz",
     "asset_sha256": "82af52552dde1e3294828aee55a29ae1f7e647462c1cf65beab31e76fd3429e3",
-    "published_at": "2026-11-14T02:50:30Z"
+    "published_at": "2026-12-10T01:18:30Z"
   }
 }

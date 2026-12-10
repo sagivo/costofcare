@@ -5,7 +5,7 @@
   "source_url": "https://harlingenmedicalcenter.com/wp-content/uploads/2026/04/562143518_HarlingenMedicalCenter_standardcharges.JSON",
   "source_sha256": "94f755fa096a9cdef147dc389f4fdd2c586286573170aa1f6710b299a3b42726",
   "download_bytes": 63815601,
-  "extracted_at": "2026-11-14T02:34:56Z",
+  "extracted_at": "2026-12-10T01:07:03Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "chunked-framing",
+    "expected": null,
+    "received": 63815601
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-harlingen_medical_center-3e024__c5b62abae1d0ad1d.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-c5/oria-harlingen_medical_center-3e024__c5b62abae1d0ad1d.jsonl.gz",
     "asset_sha256": "c5b62abae1d0ad1d7f6d6d4af2409c1b042564820134543220b077db2a8d7214",
-    "published_at": "2026-11-14T02:50:07Z"
+    "published_at": "2026-12-10T01:18:14Z"
   }
 }

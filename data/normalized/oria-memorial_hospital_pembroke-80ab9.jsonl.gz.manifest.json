@@ -5,7 +5,7 @@
   "source_url": "https://www.mhs.net/-/media/Files/Standard%20charges/596014973memorialhospitalpembrokestandardchargescsv.zip",
   "source_sha256": "d38e5d1c8e818cb2ad7fbe2d44de8a1189c23c80b7f84d6b16cbc57b3d5d7868",
   "download_bytes": 142671125,
-  "extracted_at": "2026-11-14T02:40:07Z",
+  "extracted_at": "2026-12-10T01:15:26Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 142671125,
+    "received": 142671125
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-memorial_hospital_pembroke-80ab9__20a3e62d108307eb.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-20/oria-memorial_hospital_pembroke-80ab9__20a3e62d108307eb.jsonl.gz",
     "asset_sha256": "20a3e62d108307eb68e7590481edfa107a2d9983550c16caa600ebd89367666d",
-    "published_at": "2026-11-14T02:50:19Z"
+    "published_at": "2026-12-10T01:18:20Z"
   }
 }
