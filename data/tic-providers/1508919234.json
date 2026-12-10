@@ -1,0 +1,25 @@
+{
+  "npi": "1508919234",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-10T01:46:44Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1508919234",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "MARCIA",
+      "last_name": "DEAN",
+      "primary_taxonomy": "Marriage & Family Therapist",
+      "location": {
+        "address_1": "576 B ST STE 1A",
+        "city": "SANTA ROSA",
+        "state": "CA",
+        "postal_code": "954015269"
+      },
+      "last_updated": "2022-11-21"
+    }
+  ]
+}

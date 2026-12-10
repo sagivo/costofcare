@@ -1,0 +1,25 @@
+{
+  "npi": "1508359134",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-10T01:46:30Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1508359134",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "JO",
+      "last_name": "ELBERT",
+      "primary_taxonomy": "Nurse Practitioner, Psych/Mental Health",
+      "location": {
+        "address_1": "601 DOE RUN DR STE 5",
+        "city": "MT STERLING",
+        "state": "KY",
+        "postal_code": "403539097"
+      },
+      "last_updated": "2025-03-17"
+    }
+  ]
+}

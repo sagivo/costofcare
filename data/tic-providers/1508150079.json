@@ -1,0 +1,25 @@
+{
+  "npi": "1508150079",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-10T01:46:23Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1508150079",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "CATHY",
+      "last_name": "ARRINGTON",
+      "primary_taxonomy": "Counselor",
+      "location": {
+        "address_1": "175 LANGLEY DR STE E3",
+        "city": "LAWRENCEVILLE",
+        "state": "GA",
+        "postal_code": "300466952"
+      },
+      "last_updated": "2019-02-04"
+    }
+  ]
+}

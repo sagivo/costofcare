@@ -1,0 +1,25 @@
+{
+  "npi": "1497012330",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-10T01:45:27Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1497012330",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "CLARE",
+      "last_name": "MOSS",
+      "primary_taxonomy": "Social Worker, Clinical",
+      "location": {
+        "address_1": "98 CLEARWATER DR STE 4",
+        "city": "FALMOUTH",
+        "state": "ME",
+        "postal_code": "041051397"
+      },
+      "last_updated": "2017-12-27"
+    }
+  ]
+}

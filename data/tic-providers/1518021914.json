@@ -1,0 +1,25 @@
+{
+  "npi": "1518021914",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-10T01:46:58Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1518021914",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "JEAN",
+      "last_name": "KALACHE",
+      "primary_taxonomy": "Orthopaedic Surgery",
+      "location": {
+        "address_1": "102 PARK AVE",
+        "city": "YONKERS",
+        "state": "NY",
+        "postal_code": "10703"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

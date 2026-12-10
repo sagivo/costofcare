@@ -1,0 +1,25 @@
+{
+  "npi": "1508183229",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-10T01:46:25Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1508183229",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "JAMES",
+      "last_name": "UNGVARSKY",
+      "primary_taxonomy": "Marriage & Family Therapist",
+      "location": {
+        "address_1": "990 PINON RANCH VW",
+        "city": "COLORADO SPRINGS",
+        "state": "CO",
+        "postal_code": "809073309"
+      },
+      "last_updated": "2010-04-21"
+    }
+  ]
+}

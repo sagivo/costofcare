@@ -1,0 +1,25 @@
+{
+  "npi": "1487988846",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-10T01:45:26Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1487988846",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "SHERRY",
+      "last_name": "BECKMANN",
+      "primary_taxonomy": "Psychologist",
+      "location": {
+        "address_1": "22831 SW FOREST CREEK DR STE B",
+        "city": "SHERWOOD",
+        "state": "OR",
+        "postal_code": "971409604"
+      },
+      "last_updated": "2022-04-25"
+    }
+  ]
+}

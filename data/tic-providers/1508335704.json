@@ -1,0 +1,25 @@
+{
+  "npi": "1508335704",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-10T01:46:28Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1508335704",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "JACQUELINE",
+      "last_name": "MULAR",
+      "primary_taxonomy": "Dietitian, Registered",
+      "location": {
+        "address_1": "20255 WILLAMETTE DR",
+        "city": "WEST LINN",
+        "state": "OR",
+        "postal_code": "970682027"
+      },
+      "last_updated": "2026-03-18"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "npi": "1497801948",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-10T01:45:51Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1497801948",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "PATRICIA",
+      "last_name": "FAIR",
+      "primary_taxonomy": "Social Worker, Clinical",
+      "location": {
+        "address_1": "200 CORDWAINER DR",
+        "city": "NORWELL",
+        "state": "MA",
+        "postal_code": "020611671"
+      },
+      "last_updated": "2022-01-30"
+    }
+  ]
+}
