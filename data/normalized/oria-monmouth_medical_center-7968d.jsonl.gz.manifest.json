@@ -5,7 +5,7 @@
   "source_url": "https://mrfs.hyvehealthcare.com/RWJBarnabasHealth/223452412_monmouth-medical-center_standardcharges.json",
   "source_sha256": "c2989ce7550a096575a0fef4715254b752d965946848f332e38e251bc7b52655",
   "download_bytes": 445153911,
-  "extracted_at": "2026-11-14T02:47:52Z",
+  "extracted_at": "2026-12-10T10:45:41Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 445153911,
+    "received": 445153911
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-monmouth_medical_center-7968d__3819ad9be1927c91.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-38/oria-monmouth_medical_center-7968d__3819ad9be1927c91.jsonl.gz",
     "asset_sha256": "3819ad9be1927c9171cfbf03958a7ff9d5a6297f601c49909bc1677b944b7524",
-    "published_at": "2026-11-14T02:51:40Z"
+    "published_at": "2026-12-10T10:47:41Z"
   }
 }

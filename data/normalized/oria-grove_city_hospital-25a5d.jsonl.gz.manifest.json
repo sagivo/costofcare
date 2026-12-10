@@ -1,11 +1,11 @@
 {
   "parser_version": "row-preserving-1.3",
   "schema_version": "1.0.0",
-  "records": 1188,
+  "records": 39939,
   "source_url": "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/251340370_grove-city-medical-center_standardcharges.csv",
-  "source_sha256": "b23585d5edabb23e6a41667b12a8b5782eaab5ec3b6564c307914b653114b4f5",
-  "download_bytes": 54729457,
-  "extracted_at": "2026-11-14T02:39:21Z",
+  "source_sha256": "c297e2e2e1fd484cd563264d95c20e77c8cdb07468e310c3c759d3c34e9c95e1",
+  "download_bytes": 339336611,
+  "extracted_at": "2026-12-10T10:38:00Z",
   "code_filter": [
     "11042",
     "12001",
@@ -176,37 +176,24 @@
     "G0121",
     "G0439"
   ],
-  "complete_source_download": false,
-  "complete_target_code_scan": false,
+  "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 339336611,
+    "received": 339336611
+  },
+  "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
-  "source_encoding": "utf-8-sig",
-  "source_encoding_inferred": false,
-  "strict_utf8_failure": null,
+  "source_encoding": "cp1252",
+  "source_encoding_inferred": true,
+  "strict_utf8_failure": "invalid start byte at byte 6868",
   "row_width_mismatch_records": 0,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-1b",
-    "asset_name": "oria-grove_city_hospital-25a5d__1b3e1ac3457e7786.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-1b/oria-grove_city_hospital-25a5d__1b3e1ac3457e7786.jsonl.gz",
-    "asset_sha256": "1b3e1ac3457e77860fdf0c935e4b9398d22da11252dc610ad3671bac45f700fd",
-    "published_at": "2026-11-14T02:50:05Z"
-  },
-  "quarantine": {
-    "prior_release_asset": {
-      "release": "data-norm-1b",
-      "asset_name": "oria-grove_city_hospital-25a5d__1b3e1ac3457e7786.jsonl.gz",
-      "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-1b/oria-grove_city_hospital-25a5d__1b3e1ac3457e7786.jsonl.gz",
-      "asset_sha256": "1b3e1ac3457e77860fdf0c935e4b9398d22da11252dc610ad3671bac45f700fd",
-      "published_at": "2026-11-14T02:50:05Z"
-    },
-    "quarantined_at": "2026-11-20T08:27:07Z",
-    "reason": "silent download truncation published as complete (false-complete); contained by Nov 20 audit",
-    "evidence": {
-      "audit_date": "2026-11-20",
-      "observed_download_bytes": 54729457,
-      "live_content_length": 339336611,
-      "prior_records": 39787,
-      "note": "AHN DAM truncation; last-modified Nov 11 predates Nov 14 extraction"
-    }
+    "release": "data-norm-40",
+    "asset_name": "oria-grove_city_hospital-25a5d__409de91baaf35487.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-40/oria-grove_city_hospital-25a5d__409de91baaf35487.jsonl.gz",
+    "asset_sha256": "409de91baaf35487bd5c5ff82b01d84d04d94192531fb70e8625d95e0de58e84",
+    "published_at": "2026-12-10T10:47:17Z"
   }
 }

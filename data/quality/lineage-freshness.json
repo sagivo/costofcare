@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-10T01:21:04.230056+00:00",
-  "normalized_files": 2770,
-  "quarantined": 9,
+  "generated_at": "2026-12-10T10:49:53.655356+00:00",
+  "normalized_files": 2777,
+  "quarantined": 8,
   "parser_versions": {
-    "row-preserving-1.3": 2763,
+    "row-preserving-1.3": 2770,
     "row-preserving-1.2": 6,
     "row-preserving-1.1": 1
   },
   "extraction_age_buckets": {
-    "over_7_days": 2201,
-    "1_to_7_days": 487,
-    "within_24h": 82
+    "over_7_days": 2168,
+    "1_to_7_days": 528,
+    "within_24h": 81
   },
   "failed_attempt_classes": {
     "other": 82,
@@ -31,7 +31,7 @@
       "normalized_sha256": "4adfe17d128cfbf705c92c3dc8278fc2a55498961aa04e97f277b072173398d9",
       "summary_sha256": "1aca997942b34a726ae131d82faf42f0ca0d8b29fda82e07877b6fbcdb82ea88",
       "normalized_extracted_at": "2026-11-15T02:05:20Z",
-      "summary_extracted_at": "2026-12-08T22:23:52Z"
+      "summary_extracted_at": "2026-12-10T01:18:28Z"
     },
     {
       "source_url": "https://unmhealth.org/patients-visitors/_files/856003005_university-of-new-mexico-hospital_standardcharges.csv",
@@ -45,42 +45,42 @@
       "normalized_sha256": "87d16227cf91801c390a9b6416307d4e43e615b9d0153f0da17576dd7c9f165f",
       "summary_sha256": "7544fdd0347c63a5ac2d08c594c795813e0598abed18c3f54146cb961a4b7dc1",
       "normalized_extracted_at": "2026-11-15T02:05:03Z",
-      "summary_extracted_at": "2026-12-08T22:20:51Z"
+      "summary_extracted_at": "2026-12-10T01:14:47Z"
     },
     {
       "source_url": "https://s3.amazonaws.com/ycubaa-production-marlin-1-charge-management-public/facilities/a7b918c3-56d9-410c-bec6-e3d86fde3f92/160743921_BERTRAND-CHAFFEE-HOSPITAL_standardcharges.zip",
       "normalized_sha256": "5df59afedb1064f57ba2f993ac1bae79c24d75b453004577beacca6a59ddb183",
       "summary_sha256": "41bf1b4703aab7870e0cf00f7e7786c94ec16a5518dcba1c47aa24c811c9eeba",
       "normalized_extracted_at": "2026-11-18T04:01:31Z",
-      "summary_extracted_at": "2026-12-08T21:57:19Z"
+      "summary_extracted_at": "2026-12-10T00:44:59Z"
     },
     {
       "source_url": "https://www.valleymed.org/916000986-1649209230_PUBLIC-HOSPITAL-DISTRICT-NO-1-OF-KING-COUNTY-WASHINGTON-dba-VALLEY-MEDICAL-CENTER_standardcharges.csv",
       "normalized_sha256": "54feb404d987436106ab2c91e0d325120fc90507d96d6bd3270e702e66cc55cf",
       "summary_sha256": "db4d4b5704827ba3dee6d6de6e61d9ff028762c290cc399148d5e4f71a80535a",
       "normalized_extracted_at": "2026-11-15T17:30:25Z",
-      "summary_extracted_at": "2026-12-08T22:41:12Z"
+      "summary_extracted_at": "2026-12-10T01:29:55Z"
     },
     {
       "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7978/010238552-1922791417_mainehealth_standardcharges.csv",
       "normalized_sha256": "e297f0f64a60fc82d0b076c9f19dc1ca52039526253bf7afd09df81c72a00f7d",
       "summary_sha256": "c7ff020e5a06db6017c5e270e048b4da65529702b9c06eb185d6e9cd545348e3",
       "normalized_extracted_at": "2026-11-23T03:00:45Z",
-      "summary_extracted_at": "2026-12-08T22:16:20Z"
+      "summary_extracted_at": "2026-12-10T01:08:23Z"
     },
     {
       "source_url": "https://www.umms.org/standard-charges/352445106_UM-St.-Joseph-Medical-Center_standardcharges.csv",
       "normalized_sha256": "d89a1241bc48aa2b39061a71b069063007279b5a72e8d2e4308e528ffe1e375d",
       "summary_sha256": "083f4c27dce3b01270e236fcabb21959328f7cb094f6bda529f054314f694eba",
       "normalized_extracted_at": "2026-11-19T19:28:23Z",
-      "summary_extracted_at": "2026-12-08T23:10:24Z"
+      "summary_extracted_at": "2026-12-10T01:59:23Z"
     },
     {
       "source_url": "https://trinityhealth.com/341842025-1285715144_trinity-hospital-holding-company_standardcharges.json",
       "normalized_sha256": "442aa187e99fd591c35b7e6306438435504e567e58d6fcdd94e1384385ca26ad",
       "summary_sha256": "9ca363f4d99a9903c797321a5e86ee05f9f66623bd74456fb324fc0c8a7f8853",
       "normalized_extracted_at": "2026-11-21T17:47:03Z",
-      "summary_extracted_at": "2026-12-08T23:34:32Z"
+      "summary_extracted_at": "2026-12-10T02:30:26Z"
     },
     {
       "source_url": "https://www.commonspirit.org/content/dam/commonspiritorg/en/chisv/soar/finance/price-transparency/710236913-1689628232_chi-st-vincent-hospital-hot-springs_standardcharges.csv",
@@ -94,49 +94,42 @@
       "normalized_sha256": "1ef75746fc86d92141792d5e29cac7dc10832313e348c555e8192d39e2d46b37",
       "summary_sha256": "3a8539939e941ccc4f4b1f4aaa99868a6b89d955935d8b1c5c14dd80b0f718d5",
       "normalized_extracted_at": "2026-11-17T19:22:42Z",
-      "summary_extracted_at": "2026-12-08T23:22:21Z"
+      "summary_extracted_at": "2026-12-10T02:13:49Z"
     },
     {
       "source_url": "https://www.okheart.com/wp-content/uploads/price-transparency/261131647-1841442274_Oklahoma-Heart-Hospital-South-LLC_standardcharges.json",
       "normalized_sha256": "208991b827f3e1c187ab08b866bc418fe9d20ce8112bf7cc2bb94c31c4a23f45",
       "summary_sha256": "ccff1ace6bf7f7e4c4f2a70186db14e53885f29104b0fcf046725e6aff48f748",
       "normalized_extracted_at": "2026-11-15T02:04:53Z",
-      "summary_extracted_at": "2026-12-08T22:21:53Z"
+      "summary_extracted_at": "2026-12-10T01:15:50Z"
     },
     {
       "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/11039/383743546_post-acute-medical-at-san-antonio-llc_standardcharges.csv",
       "normalized_sha256": "f437dc22806654ba207451fccec5c83d87cb257ee512ca038dd9a304aa82e4bb",
       "summary_sha256": "45ea1c727b854f1dddf20d89b249de789db88bc7da62abe529ecfe582d4224de",
       "normalized_extracted_at": "2026-11-15T02:04:41Z",
-      "summary_extracted_at": "2026-12-08T22:22:30Z"
+      "summary_extracted_at": "2026-12-10T01:16:53Z"
     },
     {
       "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7976/010238552-1982645305_mainehealth_standardcharges.csv",
       "normalized_sha256": "54696b67b4b60b05ec5d5013252cb165698c9c8ac111243c319c5fb1b1ba52b3",
       "summary_sha256": "5579f070226dca483407f19cacd18c99e71f8e3e1a5e5676ce594156be5b0fae",
       "normalized_extracted_at": "2026-11-23T22:17:44Z",
-      "summary_extracted_at": "2026-12-08T23:14:20Z"
+      "summary_extracted_at": "2026-12-10T02:03:49Z"
     },
     {
       "source_url": "https://www.umms.org/standard-charges/520591639_UM-Rehabilitation-and-Orthopaedic-Institute_standardcharges.csv",
       "normalized_sha256": "75c461d18e56798cac324f54fad82ed2b14c7390e40d9c852f692037cfa74f84",
       "summary_sha256": "19291ffbc75d7ba71c8d60a11d1ac588fe045fd616aa0d4ae1ab4d4faf2deb54",
       "normalized_extracted_at": "2026-11-19T19:28:36Z",
-      "summary_extracted_at": "2026-12-08T23:10:14Z"
-    },
-    {
-      "source_url": "https://cdn.hs.uab.edu/static/63-6005396_University-of-Alabama-Hospital_standardcharges.zip",
-      "normalized_sha256": "d81f34d756358b0d6851f332515aae16ec938e207aaa8a380453072266cbd67f",
-      "summary_sha256": "0d4bc183a4b2b7e78ebbceccb6917cd948d1c2076625ce5be8b9f12f3d25c62c",
-      "normalized_extracted_at": "2026-11-23T03:03:31Z",
-      "summary_extracted_at": "2026-12-08T23:31:33Z"
+      "summary_extracted_at": "2026-12-10T01:59:14Z"
     },
     {
       "source_url": "https://www.physiciansregional.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/204401957_physicians-regional-healthcare-system-collier_standardcharges.csv",
       "normalized_sha256": "974db0cdd61151e482a7c46d1f6c157e63e53e193b6dfa7f8c8966485bc341bd",
       "summary_sha256": "298730e4c513109e5195c0df2535c2bb54c8e94331b139d50945280cc266bda6",
       "normalized_extracted_at": "2026-11-16T02:19:09Z",
-      "summary_extracted_at": "2026-12-08T22:38:22Z"
+      "summary_extracted_at": "2026-12-10T01:26:04Z"
     },
     {
       "source_url": "https://www.commonspirit.org/content/dam/commonspiritorg/en/chisj/soky/finance/price-transparency/611334601-1679679146_saint-joseph-health-system-inc_standardcharges.csv",
@@ -150,35 +143,35 @@
       "normalized_sha256": "27ee1beca1437ad6f3c3ed0b6d7979e5b102ccec3d370b2824fa53966cb9a384",
       "summary_sha256": "cdfbca8b189ba667c87cc68241839aa2e77e2020b5666ddf2a301e13352b5e02",
       "normalized_extracted_at": "2026-11-19T19:27:35Z",
-      "summary_extracted_at": "2026-12-08T23:08:18Z"
+      "summary_extracted_at": "2026-12-10T01:57:22Z"
     },
     {
       "source_url": "https://www.tennovanewport.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/452528314_tennova-newport-medical-center_standardcharges.csv",
       "normalized_sha256": "3525acdb19f331d6ef9a8390ba20a7409ac4555f2dfaf23010f39440effcbc6a",
       "summary_sha256": "59f7024bc403d562149114e91293c243a53901ec2e6850598d9bbe9a6772aaa7",
       "normalized_extracted_at": "2026-11-15T02:04:01Z",
-      "summary_extracted_at": "2026-12-08T22:20:22Z"
+      "summary_extracted_at": "2026-12-10T01:13:52Z"
     },
     {
       "source_url": "https://www.umms.org/standard-charges/520610538_UM-Shore-Emergency-Center-at-Queenstown_standardcharges.csv",
       "normalized_sha256": "232c7191c109e08a7f0e50540baceaeb6cb4b8f6f3ddc8af6f653a6e67314c28",
       "summary_sha256": "7e828e4ba762613de74abe8a049a5be6c935daad8fc78f1bb2270b087801f678",
       "normalized_extracted_at": "2026-11-19T19:27:05Z",
-      "summary_extracted_at": "2026-12-08T23:10:14Z"
+      "summary_extracted_at": "2026-12-10T01:59:18Z"
     },
     {
       "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8076/460796114-1144397134_uchmhs_standardcharges.csv",
       "normalized_sha256": "6f97493304d801949cb57ca24abc41086fa99d45e07b64b464c4f25461738fe6",
       "summary_sha256": "3d18046996236de947934e352755740af1dd4b9b66b708419f2e4340d4343e8b",
       "normalized_extracted_at": "2026-11-25T20:09:35Z",
-      "summary_extracted_at": "2026-12-08T23:29:42Z"
+      "summary_extracted_at": "2026-12-10T02:23:15Z"
     },
     {
       "source_url": "https://highlanddistricthospital.pg.quadax.revenuemasters.com/cdm-files/310653685_highland-district-hospital_standardcharges.csv",
       "normalized_sha256": "548c8097a9476087e8e129b138e9beaabc414f6874d6a40c38ca41eb0dbad0fd",
       "summary_sha256": "1e1f7feb1587d440955607ccef310eb62f6a7871fc19b2ae2eb7c76eb06678dc",
       "normalized_extracted_at": "2026-11-19T03:48:56Z",
-      "summary_extracted_at": "2026-12-08T21:29:26Z"
+      "summary_extracted_at": "2026-12-10T00:13:30Z"
     },
     {
       "source_url": "https://www.pbrmc.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/431238701_poplar-bluff-regional-medical-center_standardcharges.csv",
@@ -188,67 +181,67 @@
       "summary_extracted_at": "2026-12-08T22:39:48Z"
     },
     {
-      "source_url": "https://www.merithealthriveroaks.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/640626874_merit-health-river-oaks_standardcharges.csv",
-      "normalized_sha256": "a8298dda4e4e024e20ebbde2b673e0eddb2a36de4a7e527ad981b403379cdfce",
-      "summary_sha256": "62a673a6dab2836bfc1243c8fcbc7771256d5c991462eb2f06ebb207d06639da",
-      "normalized_extracted_at": "2026-11-14T02:47:58Z",
-      "summary_extracted_at": "2026-12-08T22:04:47Z"
-    },
-    {
       "source_url": "https://secure.claraprice.net/price-transparency/IIVO-1760710869693/machine-readable/450227391_smp-health---st-kateri_standardcharges.json",
       "normalized_sha256": "f570986f029241cafd565479fea51cc4bb63bbf413e9439f64e25ee0c67b58e4",
       "summary_sha256": "05cd817eabfc345ad8886a0960ee0d489838383863e111b66f764fc7d0ae56bb",
       "normalized_extracted_at": "2026-11-16T02:23:34Z",
-      "summary_extracted_at": "2026-12-08T22:57:33Z"
+      "summary_extracted_at": "2026-12-10T01:46:00Z"
     },
     {
       "source_url": "https://secure.claraprice.net/price-transparency/OCFA-1762447939949/machine-readable/750808798_knox-county-hospital-district_standardcharges.json",
       "normalized_sha256": "3121d4beb463aac6cd323e91d4901749d273610dca65dc5bb082af8b366bae8f",
       "summary_sha256": "ed5bc70f8e34c9073de9f096211c475c491925eda0bc44c22b818f0fb8f4497f",
       "normalized_extracted_at": "2026-12-06T18:53:56Z",
-      "summary_extracted_at": "2026-12-08T21:47:56Z"
+      "summary_extracted_at": "2026-12-10T00:35:04Z"
     },
     {
       "source_url": "https://secure.claraprice.net/price-transparency/BILX-1758056023835/machine-readable/481058737_pratt-regional-medical-center_standardcharges.json",
       "normalized_sha256": "df00f0c28e399dde1a57e35343a79995f9a8afee6c3a0e23f46a413a1090c994",
       "summary_sha256": "edd62378b3b4c43e1944f841736defe317c46edbdfe7863499d47125aa8c6253",
       "normalized_extracted_at": "2026-11-15T17:26:02Z",
-      "summary_extracted_at": "2026-12-08T22:39:58Z"
+      "summary_extracted_at": "2026-12-10T01:28:53Z"
+    },
+    {
+      "source_url": "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/251340370_grove-city-medical-center_standardcharges.csv",
+      "normalized_sha256": "c297e2e2e1fd484cd563264d95c20e77c8cdb07468e310c3c759d3c34e9c95e1",
+      "summary_sha256": "3ab0f3f7de6861ecda547cd1745624d389df05578c4b480aa82e58351d59a505",
+      "normalized_extracted_at": "2026-12-10T10:38:00Z",
+      "summary_extracted_at": "2026-11-19T20:52:41Z"
     },
     {
       "source_url": "https://www.southcoast.org/222592333_st-lukes-hospital_standardcharges/",
       "normalized_sha256": "ca7ed5d6c0ae6040261afcc7fe456ca3e46af4a9dfb06325d9474704e98aaec2",
       "summary_sha256": "ab3ceffccf724b493ebe3fd5e6329655322cd9cbbff558163b3405e07ecf6819",
       "normalized_extracted_at": "2026-11-19T19:24:20Z",
-      "summary_extracted_at": "2026-12-08T23:02:58Z"
+      "summary_extracted_at": "2026-12-10T01:51:13Z"
     },
     {
       "source_url": "https://www.umms.org/standard-charges/521289729_UM-Capital-Region-Medical-Center_standardcharges.csv",
       "normalized_sha256": "9f3c3bf8a3479aeca3a5dcc4d56bfae0273530cc59841430ca857a2e9fb6ddde",
       "summary_sha256": "698df4a65c8e00c479fc2b06ffdf388e595c3ff8967d12544ae20c447eaa8e37",
       "normalized_extracted_at": "2026-11-19T19:28:17Z",
-      "summary_extracted_at": "2026-12-08T23:09:50Z"
+      "summary_extracted_at": "2026-12-10T01:59:03Z"
     },
     {
       "source_url": "https://www.woodlandheights.net/Uploads/Public/Documents/charge-masters/charge-masters-2024/621762559_woodland-heights-medical-center_standardcharges.csv",
       "normalized_sha256": "ab6f04460550bb9fe54b08adb4d7b25fba555eb237e60b503ba396c55d41d861",
       "summary_sha256": "b0e967c83e85dea0bf16179c223575d631d4954314b9cf5653cb39cd76edc3b8",
       "normalized_extracted_at": "2026-11-17T19:21:27Z",
-      "summary_extracted_at": "2026-12-08T23:23:17Z"
+      "summary_extracted_at": "2026-12-10T02:15:01Z"
     },
     {
       "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8079/824191576_uchealth-pikes-peak-regional-hospital_standardcharges.csv",
       "normalized_sha256": "8455a0d349660bfd3aa69ec4753c955a676d74384dcdf81682fa49d2071e96c8",
       "summary_sha256": "670510d9991f18c0406ac6237c9790e5b50833ad6c33b931567d54e30a9f4dad",
       "normalized_extracted_at": "2026-11-23T02:59:13Z",
-      "summary_extracted_at": "2026-12-08T23:29:44Z"
+      "summary_extracted_at": "2026-12-10T02:23:31Z"
     },
     {
       "source_url": "https://www.ohsu.edu/sites/default/files/custom/931176109_Oregon-Health-and-Science-University_standardcharges.zip",
       "normalized_sha256": "7c1720fc0fa6b25d6bafe43e483487fe735e14acc310bb85fdc2a25c2dcc8900",
       "summary_sha256": "6af1090de2376bb7b09770e9dd99af116f99879b1370eae46053ebb2df78744f",
       "normalized_extracted_at": "2026-11-18T03:48:55Z",
-      "summary_extracted_at": "2026-12-08T23:14:02Z"
+      "summary_extracted_at": "2026-12-10T02:03:33Z"
     },
     {
       "source_url": "https://www.lorettohospital.org/documents/362200248_loretto-hospital_standardcharges.csv",
@@ -262,35 +255,35 @@
       "normalized_sha256": "0f7ea84129492d4aef2ec680c92760749991daa34e190ad75be92f95322271e2",
       "summary_sha256": "fe7892f16210a2dc201deb2dd8759c7b142a8fa7100383a9ab9ea30719a0e179",
       "normalized_extracted_at": "2026-11-15T17:34:00Z",
-      "summary_extracted_at": "2026-12-08T22:38:24Z"
+      "summary_extracted_at": "2026-12-10T01:26:06Z"
     },
     {
       "source_url": "https://tupa-q-001.sitecorecontenthub.cloud/api/public/content/231352174_doylestown-hospital_standardcharges.csv",
       "normalized_sha256": "ac6f141c25b648f5282771dd1d1caad4338774b4aabd41a39ce5f48e985ff441",
       "summary_sha256": "630c7429ceb98f63c52666c4442f470f16b3bc35c6c5ffe2dcbba92b79d4b7ab",
       "normalized_extracted_at": "2026-11-21T17:47:02Z",
-      "summary_extracted_at": "2026-12-08T22:15:47Z"
+      "summary_extracted_at": "2026-12-10T01:07:31Z"
     },
     {
       "source_url": "https://secure.claraprice.net/price-transparency/QSJB-1666892650444/machine-readable/476000803_chase-county-hospital_standardcharges.json",
       "normalized_sha256": "1d8060747c545cf46a720b94654382cfbdc23362a397d189a0c5b24fccb7d40e",
       "summary_sha256": "c5d30693c4af7777d23b3b648363aad60fd71618d3c164416eac9556736011e5",
       "normalized_extracted_at": "2026-11-28T18:25:30Z",
-      "summary_extracted_at": "2026-12-08T22:19:34Z"
+      "summary_extracted_at": "2026-12-10T01:13:08Z"
     },
     {
       "source_url": "https://www.umms.org/standard-charges/521253920_UM-Upper-Chesapeake-Medical-Center_standardcharges.csv",
       "normalized_sha256": "ef39b1aa50e08eb34e7460560836166ece918c7d3360be82e3bc88ec3cc2c1c5",
       "summary_sha256": "842c2b73799e402ad3a060f16582507ddc1a5042d63c743f1e3d2b84226ddc3c",
       "normalized_extracted_at": "2026-11-19T19:28:32Z",
-      "summary_extracted_at": "2026-12-08T23:10:25Z"
+      "summary_extracted_at": "2026-12-10T01:59:25Z"
     },
     {
       "source_url": "https://secure.claraprice.net/price-transparency/ANSH-1701370906574/machine-readable/850313268_rehoboth-mckinley-christian-health-care-services_standardcharges.json",
       "normalized_sha256": "5be2cd034801b39ac3aa7e11b542567a7fc8e8519da6e4f30d5eee35e1386fe6",
       "summary_sha256": "e128b15fdffd27c6477bb238de540aad0cda870086567d0875c17b6de7c3f957",
       "normalized_extracted_at": "2026-11-15T02:07:49Z",
-      "summary_extracted_at": "2026-12-08T22:42:00Z"
+      "summary_extracted_at": "2026-12-10T01:30:59Z"
     },
     {
       "source_url": "https://www.silverlakehospital.org/price-transparency/272315199-1104144641_silver-lake-hospital_standardcharges.csv",
@@ -304,84 +297,84 @@
       "normalized_sha256": "211c9937825c7bb67ec9b6f05adb8bcd32e32fbed7f2ae42521e32b865d0c854",
       "summary_sha256": "872b0a49f17b5261915d39311ac062fe9b630f1fd3b59fcd728cd48637b7c7ab",
       "normalized_extracted_at": "2026-11-16T02:18:50Z",
-      "summary_extracted_at": "2026-12-08T22:38:25Z"
+      "summary_extracted_at": "2026-12-10T01:26:12Z"
     },
     {
       "source_url": "https://www.umms.org/standard-charges/521289729_UM-Bowie-Health-Center_standardcharges.csv",
       "normalized_sha256": "91c256c27a6a2cd19f4299a6af307ce741a96beb2711993109c5e0442648bea4",
       "summary_sha256": "c5a4e4156a7118e44e880f4364c614143e1a824cc5baed96f44a6868ce03a171",
       "normalized_extracted_at": "2026-11-19T19:27:04Z",
-      "summary_extracted_at": "2026-12-08T23:09:49Z"
+      "summary_extracted_at": "2026-12-10T01:59:01Z"
     },
     {
       "source_url": "https://pellahealth.slicedhealth.io/pricer/42-0842204-1578520888_PellaRegionalHealthCenter_standardcharges.CSV",
       "normalized_sha256": "720ee34eb8bd9ebaecd952a06fb6e1d0098c0f3bf60021c8851feb901b1e64f5",
       "summary_sha256": "40fbe2cbee24f5b24b1ce874b4bf9a6a478d528ad32983d1a6c1d895f44e0b08",
       "normalized_extracted_at": "2026-11-14T16:46:36Z",
-      "summary_extracted_at": "2026-12-08T22:23:39Z"
+      "summary_extracted_at": "2026-12-10T01:18:15Z"
     },
     {
       "source_url": "https://www.umms.org/standard-charges/520679694_UM-Shore-Medical-Center-at-Chestertown_standardcharges.csv",
       "normalized_sha256": "a00b5e89cfc48043e92d0ffd3835ee7482682402e90c9a0b620428f0e10fc582",
       "summary_sha256": "3cc9f8f5de64e16e05001b5b7f0b7eb902bef6c858a069474a65bb84f0aefcbb",
       "normalized_extracted_at": "2026-11-19T19:28:29Z",
-      "summary_extracted_at": "2026-12-08T23:10:14Z"
+      "summary_extracted_at": "2026-12-10T01:59:20Z"
     },
     {
       "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7981/010238552-1912094806_mainehealth_standardcharges.csv",
       "normalized_sha256": "759e37527d621fc1c534cb32461d4485661990c02d1a9ba88f0995e416af0ee8",
       "summary_sha256": "4e5c2610aac72fcb6d390b1eff379cefd7710cb54c3109b954f8776b682cdefa",
       "normalized_extracted_at": "2026-11-23T22:14:14Z",
-      "summary_extracted_at": "2026-12-08T22:49:27Z"
+      "summary_extracted_at": "2026-12-10T01:38:38Z"
     },
     {
       "source_url": "https://www.umms.org/standard-charges/521362793_UM-R-Adams-Cowley-Shock-Trauma-Center_standardcharges.csv",
       "normalized_sha256": "9910e1105c6d6c200f4c3e1422c98d676514116acf15f8b7d76919eeb1056c4b",
       "summary_sha256": "7714f14766e75e37a5e3e7039ad5238ca087b3e7bc3ca24df71ca119f5880afa",
       "normalized_extracted_at": "2026-11-19T19:28:53Z",
-      "summary_extracted_at": "2026-12-08T23:10:03Z"
+      "summary_extracted_at": "2026-12-10T01:59:13Z"
+    },
+    {
+      "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/11428/370661215_kirby-medical-center_standardcharges.csv",
+      "normalized_sha256": "38c33b1a7defea5c9a027094862dc569137ea723eecc6957b116e89e0c9d4dca",
+      "summary_sha256": "2f9af87bdfea63f8479410c920c5dba58d13eea2d91656a7a9c10ccea3501147",
+      "normalized_extracted_at": "2026-12-08T00:03:16Z",
+      "summary_extracted_at": "2026-12-10T00:35:00Z"
     },
     {
       "source_url": "https://www.telecarecorp.com/s/941735271_telecare-willow-rock-center_standardcharges.csv",
       "normalized_sha256": "e78fbc0ec1eb98ff1a46bc7ff3e60f61949c6cb26c91cd935032888f88099cdb",
       "summary_sha256": "8c586fe52a2cf067770a5d79b456774cc2700b1687c2e94c75cf90287c4c991f",
       "normalized_extracted_at": "2026-11-21T17:48:34Z",
-      "summary_extracted_at": "2026-12-08T23:07:40Z"
-    },
-    {
-      "source_url": "https://www.merithealthcentral.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/640907122_merit-health-central_standardcharges.csv",
-      "normalized_sha256": "d8c6464336d2c3b62032a1a3c6f8bab5de5fa45c163aebdc27e1f975e7bbb769",
-      "summary_sha256": "5fcaa26908ff57b9b6013e8be7b01c0d101ee652726d885d580de99c34a6d978",
-      "normalized_extracted_at": "2026-11-14T02:42:46Z",
-      "summary_extracted_at": "2026-12-08T22:04:32Z"
+      "summary_extracted_at": "2026-12-10T01:56:50Z"
     },
     {
       "source_url": "https://www.umms.org/standard-charges/520689917_UM-Baltimore-Washington-Medical-Center_standardcharges.csv",
       "normalized_sha256": "21b192d36d94b5d3c9de273c05b55bdbd4d54ce2743fee5d1a925d7e6f64db22",
       "summary_sha256": "322a256dedeafa549ea5d5a9f878c20e1d064e470925c7fcc5294a8b21627e28",
       "normalized_extracted_at": "2026-11-19T19:28:40Z",
-      "summary_extracted_at": "2026-12-08T23:09:39Z"
+      "summary_extracted_at": "2026-12-10T01:58:59Z"
     },
     {
       "source_url": "https://urldefense.com/v3/__https:/vcuhealth.pt.panaceainc.com/MRFDownload/vcuhealth/vcuhealthtappahannockhospital__;!!JqxBPMk!mOcOmC-wRsyqvW9oP8tVbu46_Pj-TZtfpAN2ZWljc3XQVbpmW8SnXp6J2Phjl4zbQ9y2D-k-Jg2ulasmQvvOh5wx$",
       "normalized_sha256": "32250fb25e6967f2221cd98d53cb248e00a737ea15d21640b765020c4f09a66a",
       "summary_sha256": "a3ffc0924efacb92a300885ade7686f9a53de01dd95a6aa055e1eb96d7bcb7b4",
       "normalized_extracted_at": "2026-11-23T22:15:03Z",
-      "summary_extracted_at": "2026-12-08T21:26:03Z"
+      "summary_extracted_at": "2026-12-10T00:10:13Z"
     },
     {
       "source_url": "https://www.umms.org/standard-charges/521362793_University-of-Maryland-Medical-Center_standardcharges.csv",
       "normalized_sha256": "51807147888b8dba2f9ecf4615693a5142a0f8804654c1212257b19bf5421f35",
       "summary_sha256": "b17d2e1fa8b0070cd0e8c590c2ae054cc9bdcdd4f1b865df7821f729883ff176",
       "normalized_extracted_at": "2026-11-20T03:40:06Z",
-      "summary_extracted_at": "2026-12-08T23:11:00Z"
+      "summary_extracted_at": "2026-12-10T02:00:02Z"
     },
     {
       "source_url": "https://www.southcoast.org/222592333_charlton-memorial-hospital_standardcharges/",
       "normalized_sha256": "7eebc436ee170c229056e22cb81b65beb7bd21680f9a943599e8975206facaef",
       "summary_sha256": "1216a8a5bc093b151d2ac0f2807435fe5af75523df16264e32e1b2cbaa792916",
       "normalized_extracted_at": "2026-11-18T04:02:57Z",
-      "summary_extracted_at": "2026-12-08T22:19:33Z"
+      "summary_extracted_at": "2026-12-10T01:13:06Z"
     },
     {
       "source_url": "https://www.commonspirit.org/content/dam/commonspiritorg/en/chisj/soky/finance/price-transparency/611334601-1437150984_saint-joseph-health-system-inc-saint-joseph-jessamine_standardcharges.csv",
@@ -398,74 +391,95 @@
       "summary_extracted_at": "2026-11-19T19:38:35Z"
     },
     {
+      "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/10963/842770812_pam-specialty-hospital-of-shreveport-llc_standardcharges.csv",
+      "normalized_sha256": "5d69eeb03f9a9b2ba9b59885867c96ca56b0ff719491ea21a369ada87b21c50a",
+      "summary_sha256": "3d5e16e291991e091fc45004ba960f1408bf998fa60f272ae2e98b0b91cf9b73",
+      "normalized_extracted_at": "2026-11-14T16:46:57Z",
+      "summary_extracted_at": "2026-12-10T01:17:24Z"
+    },
+    {
       "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8065/010238552-1598798787_mainehealth_standardcharges.csv",
       "normalized_sha256": "6048918a125854adbb54c95e064f6676071d2e229a7aae3214955b97421a7522",
       "summary_sha256": "b4b8ad19df26882fa3ff3fddbfb7826b49e09558d9ec83427e06382d44e31338",
       "normalized_extracted_at": "2026-11-21T17:47:22Z",
-      "summary_extracted_at": "2026-12-08T23:27:14Z"
+      "summary_extracted_at": "2026-12-10T02:20:19Z"
     },
     {
       "source_url": "https://www.umms.org/standard-charges/521253920_UM-Upper-Chesapeake-Behavior-Health-Pavilion-at-Aberdeen_standardcharges.csv",
       "normalized_sha256": "9568ee635d6ab997fbe05f8ed9bde5336bb5c9022df5edf4404f8051f769c398",
       "summary_sha256": "9fb0434ec7bc0f846adae25f71ff1a20d52daceea3a831101e49ee300143646d",
       "normalized_extracted_at": "2026-11-19T19:27:06Z",
-      "summary_extracted_at": "2026-12-08T23:10:25Z"
+      "summary_extracted_at": "2026-12-10T01:59:24Z"
     },
     {
       "source_url": "https://www.umms.org/standard-charges/520610538_UM-Shore-Medical-Center-at-Cambridge_standardcharges.csv",
       "normalized_sha256": "2713ba3ce062f183330ee44b6a437a13b407b869d24ded634ad2cd1276ee404a",
       "summary_sha256": "32dc1e93f68ecc679e5ba3f3d88874d8108854a23cf279d9139a490fc184ec1c",
       "normalized_extracted_at": "2026-11-19T19:27:07Z",
-      "summary_extracted_at": "2026-12-08T23:10:14Z"
+      "summary_extracted_at": "2026-12-10T01:59:19Z"
     },
     {
       "source_url": "https://urldefense.com/v3/__https:/vcuhealth.pt.panaceainc.com/MRFDownload/vcuhealth/vcucommunitymemorialhospital__;!!JqxBPMk!mOcOmC-wRsyqvW9oP8tVbu46_Pj-TZtfpAN2ZWljc3XQVbpmW8SnXp6J2Phjl4zbQ9y2D-k-Jg2ulasmQpq9MSH-$",
       "normalized_sha256": "76f47c2ee012dd448bca07bb25432cda367c917053602f2cf2cb4c01e988b3d7",
       "summary_sha256": "1741ca96a988540d2c6c5fb0b7752738249523f3c358427a23ab2ec726f5d6f6",
       "normalized_extracted_at": "2026-11-24T06:17:28Z",
-      "summary_extracted_at": "2026-12-08T21:26:02Z"
+      "summary_extracted_at": "2026-12-10T00:10:13Z"
     },
     {
       "source_url": "https://vcuhealth.pt.panaceainc.com/MRFDownload/vcuhealth/vcumedicalcenter",
       "normalized_sha256": "3050dc24c426e48fed7750eeec3fd9f253289bd80a76191c60ad1b1ffdb2b01b",
       "summary_sha256": "ecf988a89e6cb387d4984ec5fe8c0a6de079318cf70d041ba5d7f83049fcc304",
       "normalized_extracted_at": "2026-11-26T04:31:22Z",
-      "summary_extracted_at": "2026-12-08T21:26:03Z"
+      "summary_extracted_at": "2026-12-10T00:10:15Z"
     },
     {
       "source_url": "https://secure.claraprice.net/price-transparency/ZZKG-1724785095238/machine-readable/94-1634554_oroville-hospital_standardcharges.json",
       "normalized_sha256": "811ced2459b82bad415c297f9b76e9074492c0511f62bf367afcfd9c0098ddc4",
       "summary_sha256": "f00df0e5ab7465b5a1294f69b8ff2d85adb8d6376ad2c477226098444408af0b",
       "normalized_extracted_at": "2026-11-14T16:47:58Z",
-      "summary_extracted_at": "2026-12-08T22:22:13Z"
+      "summary_extracted_at": "2026-12-10T01:16:38Z"
     },
     {
       "source_url": "https://stjosephhospital.com/CMS%20Files/020222215_st-joseph-hospital-of-nashua_standardcharges.csv",
       "normalized_sha256": "f52caf1394b0ed2e78e376bfcfb2fb944d1fa45fd51305b61958ac95e9a506c3",
       "summary_sha256": "2340391f78e9fe1cf85c79fe169e208886d1f0e610b753682f62696d1178cd6b",
       "normalized_extracted_at": "2026-11-16T02:23:43Z",
-      "summary_extracted_at": "2026-12-08T22:58:37Z"
+      "summary_extracted_at": "2026-12-10T01:47:12Z"
     },
     {
       "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8086/841179794_university-of-colorado-hospital-authority_standardcharges.csv",
       "normalized_sha256": "08632880481e4848d88257ae1a4c26ad372c847d5d0a4d6edd1c8d98174b4fb1",
       "summary_sha256": "cbfd4b41b81c6b6b2c6249c34be61f4a4ed4548e870fef04cf8308f282bdb3d8",
       "normalized_extracted_at": "2026-11-26T04:18:29Z",
-      "summary_extracted_at": "2026-12-08T23:29:47Z"
+      "summary_extracted_at": "2026-12-10T02:23:32Z"
+    },
+    {
+      "source_url": "https://secure.claraprice.net/price-transparency/ZFYY-1731000747134/machine-readable/330737312_pacifica-hospital-of-the-valley_standardcharges.json",
+      "normalized_sha256": "f8fe701e458a7730fda0fca2a0d6e9d57cea07f1828266a7eb3caf3bc124652b",
+      "summary_sha256": "9989e6f66f7d64f09be8712c1b584815d51d124999aaa5e459a3c10f337f9658",
+      "normalized_extracted_at": "2026-11-14T16:44:42Z",
+      "summary_extracted_at": "2026-12-10T01:16:46Z"
     },
     {
       "source_url": "https://www.okheart.com/wp-content/uploads/price-transparency/731575187-1083617005_Oklahoma-Heart-Hospital-LLC_standardcharges.json",
       "normalized_sha256": "18b6b9d363fc24b1cc7f9447ea0228ca56281252604cd4458fd78374e04b1fd0",
       "summary_sha256": "bbde2fc936b9235dc63b6c86b7b79d0050698e032b7ab27352822f4e225e2b15",
       "normalized_extracted_at": "2026-11-15T02:04:55Z",
-      "summary_extracted_at": "2026-12-08T22:21:53Z"
+      "summary_extracted_at": "2026-12-10T01:15:48Z"
     },
     {
       "source_url": "https://secure.claraprice.net/price-transparency/JXVV-1691592288793/machine-readable/752597537_graham-regional-medical-center_standardcharges.json",
       "normalized_sha256": "80f389b8ce25f6b4458eccffc9bd6ef57dffc2b30f60ab4ec661d975139edce9",
       "summary_sha256": "b609155d21ed602a110485873c00369b833ba023e16bf8989fef02b5e2cc3470",
       "normalized_extracted_at": "2026-12-03T21:43:29Z",
-      "summary_extracted_at": "2026-12-08T23:24:10Z"
+      "summary_extracted_at": "2026-12-10T02:16:15Z"
+    },
+    {
+      "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/10978/300752846_post-acute-medical-at-hammond-llc_standardcharges.csv",
+      "normalized_sha256": "ae9827a2dd53412c0fb9656b13ac1de835ad3c8725ef74b36f945953654f3567",
+      "summary_sha256": "ea07264c62d0888a4d00d576a8688863bb04f4d8be286de67433444d65c0ee41",
+      "normalized_extracted_at": "2026-11-14T16:47:05Z",
+      "summary_extracted_at": "2026-12-10T01:17:40Z"
     },
     {
       "source_url": "https://www.vmfh.org/content/dam/vmfhorg/documents/price-transparency/910565546-1518912609_commonspirit-washington-community-care_standardcharges.json",
@@ -486,7 +500,7 @@
       "normalized_sha256": "a56ff10662fbb4e3978a7e29568c86259510526013eb6a4ddc387e8fde453ab5",
       "summary_sha256": "0206f61a5ddcae24ba88f2aa50afcc48444dbeb01b1b2988e9912e88e585690c",
       "normalized_extracted_at": "2026-11-19T19:27:09Z",
-      "summary_extracted_at": "2026-12-08T23:10:25Z"
+      "summary_extracted_at": "2026-12-10T01:59:33Z"
     },
     {
       "source_url": "https://www.commonspirit.org/content/dam/commonspiritorg/en/chisj/soky/finance/price-transparency/611334601-1437150984_saint-joseph-health-system-inc-saint-joseph-hospital_standardcharges.csv",
@@ -500,21 +514,14 @@
       "normalized_sha256": "f4c6e576fc3d5dd60802d000cba5897cdf7f18ea5fe4399ef149a97b94298787",
       "summary_sha256": "00e21cd5de1d48079bc45e5b8e51a1a4118fbf0240278e7e6f6dec327346beb7",
       "normalized_extracted_at": "2026-11-17T04:45:42Z",
-      "summary_extracted_at": "2026-12-08T23:09:13Z"
+      "summary_extracted_at": "2026-12-10T01:58:34Z"
     },
     {
       "source_url": "https://www.umms.org/standard-charges/520445374_UM-Charles-Regional-Medical-Center_standardcharges.csv",
       "normalized_sha256": "0fde21bdbda442dacb82ad5cd58766eaafba483bab69f4ec5661bbebf8c0ac46",
       "summary_sha256": "39b1fa484257aced6a6bc46d55371ada91909a4e17d64b02501e4bf21820c639",
       "normalized_extracted_at": "2026-11-19T19:28:07Z",
-      "summary_extracted_at": "2026-12-08T23:10:03Z"
-    },
-    {
-      "source_url": "https://www.merithealthriverregion.com/Uploads/Public/Documents/charge-masters/charge-masters-2024/621752111_merit-health-river-region_standardcharges.csv",
-      "normalized_sha256": "662ac50491bafe12f3ff82f46efabd038df426657a3fce34a65dde89a034330d",
-      "summary_sha256": "0f2dbdb7a127ee57fca62bd34ae7489767246c5ee8760aee429e70b6285c7f27",
-      "normalized_extracted_at": "2026-11-14T02:43:02Z",
-      "summary_extracted_at": "2026-12-08T22:04:56Z"
+      "summary_extracted_at": "2026-12-10T01:59:05Z"
     },
     {
       "source_url": "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/251260215_jefferson-regional-medical-center_standardcharges.csv",
@@ -535,35 +542,42 @@
       "normalized_sha256": "5c53bab19f7f4aa8d8df5988f18eb6040fb744284f067a233713ee2f61ed5254",
       "summary_sha256": "0cd820c69d8f26dbfbe58f4700ae13755058b966fb79e8af2fb859edabdad2c5",
       "normalized_extracted_at": "2026-11-23T03:00:35Z",
-      "summary_extracted_at": "2026-12-08T23:28:30Z"
+      "summary_extracted_at": "2026-12-10T02:22:00Z"
     },
     {
       "source_url": "https://www.umms.org/standard-charges/520610538_UM-Shore-Medical-Center-at-Easton_standardcharges.csv",
       "normalized_sha256": "46c7f497f9c6447543b67c7dbbb000856dc38ca7611c10941fd3767559f17638",
       "summary_sha256": "244bc46dcdc3719a74545a41f109fe75114e0afc591708670d973902c7ebb93a",
       "normalized_extracted_at": "2026-11-19T19:28:18Z",
-      "summary_extracted_at": "2026-12-08T23:10:15Z"
+      "summary_extracted_at": "2026-12-10T01:59:22Z"
+    },
+    {
+      "source_url": "https://candlercountyhospital.slicedhealth.io/pricer/58-0593388-1790888089_CandlerCountyHospital_standardcharges.CSV",
+      "normalized_sha256": "bdcb6d17e01e6aab625e429a0735cf78a9715ce7ac20bb0888f4444594dcfbbb",
+      "summary_sha256": "788ac0256ac47a8e720205e2ac6f4f20eeeef9e83147b82c8f4e92c7e82c0761",
+      "normalized_extracted_at": "2026-11-29T03:09:09Z",
+      "summary_extracted_at": "2026-12-10T01:10:05Z"
     },
     {
       "source_url": "https://www.umms.org/standard-charges/521289729_UM-Laurel-Medical-Center_standardcharges.csv",
       "normalized_sha256": "1f4e61abfe6352be2fa252a3858f2ff9c3b969035cc8dc0bb7ed561e9e4b2b87",
       "summary_sha256": "cd0bfe1a1f213928719934465e91d9f719a92b0d095012062b7135910e0c27b9",
       "normalized_extracted_at": "2026-11-19T19:27:50Z",
-      "summary_extracted_at": "2026-12-08T23:10:03Z"
+      "summary_extracted_at": "2026-12-10T01:59:09Z"
     },
     {
       "source_url": "https://www.umms.org/standard-charges/520591667_UMMC-Midtown-Campus_standardcharges.csv",
       "normalized_sha256": "6bf4ad22ce5e86161d758f65e4e880ad77b173c1c520ff551d9de208e88f580d",
       "summary_sha256": "81a3520eb50bb0a30a7e67451a7937ee15631dcdeb72e423ba6e8815e2e254d5",
       "normalized_extracted_at": "2026-11-19T19:28:02Z",
-      "summary_extracted_at": "2026-12-08T23:10:42Z"
+      "summary_extracted_at": "2026-12-10T01:59:41Z"
     },
     {
       "source_url": "https://whidbeyhealth.org/wp-content/uploads/CMS/910843135_whidbeyhealth-medical-center_standardcharges.csv",
       "normalized_sha256": "74a659458c80b912cd83fec37222b67cd88726c05c596a352c2176e690b530fe",
       "summary_sha256": "7b2ebdc6541e789f1dde1131d2b7f4ffc64a8719a9ed1abd1c543c4d5ea09279",
       "normalized_extracted_at": "2026-11-17T19:20:13Z",
-      "summary_extracted_at": "2026-12-08T23:22:34Z"
+      "summary_extracted_at": "2026-12-10T02:14:15Z"
     },
     {
       "source_url": "https://www.commonspirit.org/content/dam/commonspiritorg/en/chisj/soky/finance/price-transparency/611334601-1992701429_saint-joseph-health-system-inc_standardcharges.csv",
@@ -577,21 +591,21 @@
       "normalized_sha256": "ef683889c6134d1a7a30c90b03c089a7f377113bdbdd4093c1276d21fa633be7",
       "summary_sha256": "6a8dfa6116ffcec931a53e66b73e70e6d570ae37277a3316d5e05257e829d554",
       "normalized_extracted_at": "2026-11-23T22:14:45Z",
-      "summary_extracted_at": "2026-12-08T21:26:03Z"
+      "summary_extracted_at": "2026-12-10T00:10:20Z"
     },
     {
       "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/8025/010238552-1932164795_mainehealth_standardcharges.csv",
       "normalized_sha256": "77fcd28b6221bf1dbd2192be2b301c8ce1786c7f15b3195006548afd8f5ddb39",
       "summary_sha256": "fdc0fe6055dcf670851a18e41c2ad6450385e16d370c793629430ae138b5bb69",
       "normalized_extracted_at": "2026-11-24T06:17:19Z",
-      "summary_extracted_at": "2026-12-08T22:55:52Z"
+      "summary_extracted_at": "2026-12-10T01:44:26Z"
     },
     {
       "source_url": "https://stmarysmaine.com/CMS%20Files/010211551_st-mary-_s-regional-medical-center_standardcharges.csv",
       "normalized_sha256": "c31a8ff60c91fba33a8540fe9fe733dac24bcad899cc241eec60ebde1d8fab22",
       "summary_sha256": "9fe8bec77566274196f91f9402fdae4dd317b6a34b7d2c77ecc73f99f44ca5fd",
       "normalized_extracted_at": "2026-11-16T02:23:40Z",
-      "summary_extracted_at": "2026-12-08T23:01:03Z"
+      "summary_extracted_at": "2026-12-10T01:48:58Z"
     }
   ],
   "normalized_without_successful_summary": [
