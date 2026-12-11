@@ -1,0 +1,25 @@
+{
+  "npi": "1518059070",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-11T04:46:32Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1518059070",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "BARBARA",
+      "last_name": "REEVE",
+      "primary_taxonomy": "Psychiatry & Neurology, Psychiatry",
+      "location": {
+        "address_1": "36 DEANE ST",
+        "city": "ELLSWORTH",
+        "state": "ME",
+        "postal_code": "046052003"
+      },
+      "last_updated": "2020-08-31"
+    }
+  ]
+}

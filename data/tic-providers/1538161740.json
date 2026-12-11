@@ -1,0 +1,25 @@
+{
+  "npi": "1538161740",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-11T04:47:52Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1538161740",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "ALAN",
+      "last_name": "SCHLUSSEL",
+      "primary_taxonomy": "Optometrist, Corneal and Contact Management",
+      "location": {
+        "address_1": "200 E 33RD ST",
+        "city": "NEW YORK",
+        "state": "NY",
+        "postal_code": "100164874"
+      },
+      "last_updated": "2010-12-16"
+    }
+  ]
+}

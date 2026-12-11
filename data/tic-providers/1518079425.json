@@ -1,0 +1,25 @@
+{
+  "npi": "1518079425",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-11T04:46:34Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1518079425",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "DIANE",
+      "last_name": "MCHIRELLA",
+      "primary_taxonomy": "Counselor, Professional",
+      "location": {
+        "address_1": "225 HUMPHREY RD",
+        "city": "GREENSBURG",
+        "state": "PA",
+        "postal_code": "156014571"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "npi": "1518476647",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-11T04:46:52Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1518476647",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "SEQUILLA",
+      "last_name": "CARTER",
+      "primary_taxonomy": "Registered Nurse, Psych/Mental Health",
+      "location": {
+        "address_1": "3 BARNARD LN STE 311",
+        "city": "BLOOMFIELD",
+        "state": "CT",
+        "postal_code": "060022495"
+      },
+      "last_updated": "2026-08-04"
+    }
+  ]
+}
