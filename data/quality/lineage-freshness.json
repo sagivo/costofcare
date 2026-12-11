@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:49:53.655356+00:00",
+  "generated_at": "2026-12-11T03:52:03.666705+00:00",
   "normalized_files": 2777,
   "quarantined": 8,
   "parser_versions": {
@@ -8,12 +8,12 @@
     "row-preserving-1.1": 1
   },
   "extraction_age_buckets": {
-    "over_7_days": 2168,
-    "1_to_7_days": 528,
-    "within_24h": 81
+    "over_7_days": 2207,
+    "1_to_7_days": 490,
+    "within_24h": 80
   },
   "failed_attempt_classes": {
-    "other": 82,
+    "other": 83,
     "strict_encoding": 6,
     "http_429": 1
   },
@@ -452,13 +452,6 @@
       "summary_sha256": "cbfd4b41b81c6b6b2c6249c34be61f4a4ed4548e870fef04cf8308f282bdb3d8",
       "normalized_extracted_at": "2026-11-26T04:18:29Z",
       "summary_extracted_at": "2026-12-10T02:23:32Z"
-    },
-    {
-      "source_url": "https://secure.claraprice.net/price-transparency/ZFYY-1731000747134/machine-readable/330737312_pacifica-hospital-of-the-valley_standardcharges.json",
-      "normalized_sha256": "f8fe701e458a7730fda0fca2a0d6e9d57cea07f1828266a7eb3caf3bc124652b",
-      "summary_sha256": "9989e6f66f7d64f09be8712c1b584815d51d124999aaa5e459a3c10f337f9658",
-      "normalized_extracted_at": "2026-11-14T16:44:42Z",
-      "summary_extracted_at": "2026-12-10T01:16:46Z"
     },
     {
       "source_url": "https://www.okheart.com/wp-content/uploads/price-transparency/731575187-1083617005_Oklahoma-Heart-Hospital-LLC_standardcharges.json",

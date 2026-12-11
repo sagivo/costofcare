@@ -5,7 +5,7 @@
   "source_url": "https://secure.claraprice.net/price-transparency/XBZP-1715710889221/machine-readable/481040759_nmc-health_standardcharges.json",
   "source_sha256": "e8bc37f9968330e2eb037123bad1393cc1a6a35d052e96c253e07506c8269b43",
   "download_bytes": 10833151,
-  "extracted_at": "2026-11-14T16:44:39Z",
+  "extracted_at": "2026-12-11T03:49:54Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 10833151,
+    "received": 10833151
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-nmc_health-80e2e__a5a310a293cbb0ff.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-a5/oria-nmc_health-80e2e__a5a310a293cbb0ff.jsonl.gz",
     "asset_sha256": "a5a310a293cbb0ff76aa773bcde77d90e786ec8e8ebed3259837c7c326d45a69",
-    "published_at": "2026-11-14T16:49:28Z"
+    "published_at": "2026-12-11T03:50:21Z"
   }
 }

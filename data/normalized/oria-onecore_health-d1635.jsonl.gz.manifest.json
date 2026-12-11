@@ -5,7 +5,7 @@
   "source_url": "https://onecorehealth.slicedhealth.io/pricer/00-0000000-1851344188_OneCoreHealth_standardcharges.CSV",
   "source_sha256": "0ae77ac8ed81509a1d3a93ddc5425a52c83eb862f0a71222bb099b12574f8996",
   "download_bytes": 3359867,
-  "extracted_at": "2026-11-14T02:48:37Z",
+  "extracted_at": "2026-12-11T03:48:46Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 3359867,
+    "received": 3359867
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-onecore_health-d1635__82cae877dd93a5d2.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-82/oria-onecore_health-d1635__82cae877dd93a5d2.jsonl.gz",
     "asset_sha256": "82cae877dd93a5d2a414416ad7c6eacc1d929e4ab87b73e97790690112912ec8",
-    "published_at": "2026-11-14T02:52:40Z"
+    "published_at": "2026-12-11T03:50:50Z"
   }
 }
