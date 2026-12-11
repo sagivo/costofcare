@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T03:51:44.034830+00:00",
+  "generated_at": "2026-12-11T04:25:07.444830+00:00",
   "definition": "Measured pipeline coverage and structural QA, NOT independently verified price accuracy",
   "counts": {
     "attempted_registry_entries": 4049,
     "successful_entries": 2786,
     "distinct_successful_mrf_urls": 2786,
-    "extracted_within_24h": 0,
+    "extracted_within_24h": 2538,
     "sources_over_365_days_old": 181,
     "source_date_unparseable": 133,
     "hospital_code_aggregates": 361290,
@@ -178750,14 +178750,14 @@
       "code": "70491",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
-      "ratio": 1340.65
+      "ratio": 1851.5
     },
     {
       "id": "oria-ephraim_mcdowell_james_b_haggin_hospital-6533f",
       "code": "70544",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
-      "ratio": 1462.2
+      "ratio": 2188.96
     },
     {
       "id": "oria-ephraim_mcdowell_james_b_haggin_hospital-6533f",
@@ -178778,21 +178778,21 @@
       "code": "70553",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
-      "ratio": 2126.01
+      "ratio": 2188.96
     },
     {
       "id": "oria-ephraim_mcdowell_james_b_haggin_hospital-6533f",
       "code": "71045",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
-      "ratio": 208.5
+      "ratio": 264.85
     },
     {
       "id": "oria-ephraim_mcdowell_james_b_haggin_hospital-6533f",
       "code": "71046",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
-      "ratio": 189.66
+      "ratio": 254.22
     },
     {
       "id": "oria-ephraim_mcdowell_james_b_haggin_hospital-6533f",
@@ -178806,14 +178806,14 @@
       "code": "71260",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
-      "ratio": 1591.32
+      "ratio": 1938.44
     },
     {
       "id": "oria-ephraim_mcdowell_james_b_haggin_hospital-6533f",
       "code": "71275",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
-      "ratio": 1708.85
+      "ratio": 1986.1
     },
     {
       "id": "oria-ephraim_mcdowell_james_b_haggin_hospital-6533f",
@@ -178876,14 +178876,14 @@
       "code": "74150",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
-      "ratio": 1392.01
+      "ratio": 1894.49
     },
     {
       "id": "oria-ephraim_mcdowell_james_b_haggin_hospital-6533f",
       "code": "74160",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
-      "ratio": 1591.32
+      "ratio": 1980.3
     },
     {
       "id": "oria-ephraim_mcdowell_james_b_haggin_hospital-6533f",
@@ -178932,7 +178932,7 @@
       "code": "76830",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
-      "ratio": 743.02
+      "ratio": 955.7
     },
     {
       "id": "oria-ephraim_mcdowell_james_b_haggin_hospital-6533f",
@@ -178953,7 +178953,7 @@
       "code": "77066",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
-      "ratio": 339.23
+      "ratio": 368.05
     },
     {
       "id": "oria-ephraim_mcdowell_james_b_haggin_hospital-6533f",
@@ -179009,7 +179009,7 @@
       "code": "80074",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
-      "ratio": 345.99
+      "ratio": 252.22
     },
     {
       "id": "oria-ephraim_mcdowell_james_b_haggin_hospital-6533f",
@@ -179017,6 +179017,13 @@
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
       "ratio": 196.42
+    },
+    {
+      "id": "oria-ephraim_mcdowell_james_b_haggin_hospital-6533f",
+      "code": "83036",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 167.28
     },
     {
       "id": "oria-ephraim_mcdowell_james_b_haggin_hospital-6533f",
@@ -179030,7 +179037,7 @@
       "code": "84153",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
-      "ratio": 115.76
+      "ratio": 107.87
     },
     {
       "id": "oria-ephraim_mcdowell_james_b_haggin_hospital-6533f",
@@ -179049,6 +179056,13 @@
     {
       "id": "oria-ephraim_mcdowell_james_b_haggin_hospital-6533f",
       "code": "87491",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 169.05
+    },
+    {
+      "id": "oria-ephraim_mcdowell_james_b_haggin_hospital-6533f",
+      "code": "87591",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
       "ratio": 169.05
