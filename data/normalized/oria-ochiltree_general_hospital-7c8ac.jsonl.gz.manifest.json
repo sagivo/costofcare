@@ -5,7 +5,7 @@
   "source_url": "https://secure.claraprice.net/price-transparency/LOMV-1774906742396/machine-readable/751211903_ochiltree-general-hospital_standardcharges.json",
   "source_sha256": "d3040b9705206173eab2e5618ddcce43fe6f2e76c2f2412cd1e67e6628ec8d50",
   "download_bytes": 15728572,
-  "extracted_at": "2026-11-14T16:46:12Z",
+  "extracted_at": "2026-12-11T11:41:34Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 15728572,
+    "received": 15728572
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-ochiltree_general_hospital-7c8ac__2e3cd9bf3905d806.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-2e/oria-ochiltree_general_hospital-7c8ac__2e3cd9bf3905d806.jsonl.gz",
     "asset_sha256": "2e3cd9bf3905d8066b1ef145989abae475551cb6323e03348e4851996c71875b",
-    "published_at": "2026-11-14T16:50:01Z"
+    "published_at": "2026-12-11T11:43:22Z"
   }
 }

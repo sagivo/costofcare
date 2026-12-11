@@ -3,9 +3,9 @@
   "schema_version": "1.0.0",
   "records": 3536,
   "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/10963/842770812_pam-specialty-hospital-of-shreveport-llc_standardcharges.csv",
-  "source_sha256": "5d69eeb03f9a9b2ba9b59885867c96ca56b0ff719491ea21a369ada87b21c50a",
-  "download_bytes": 40870334,
-  "extracted_at": "2026-11-14T16:46:57Z",
+  "source_sha256": "3d5e16e291991e091fc45004ba960f1408bf998fa60f272ae2e98b0b91cf9b73",
+  "download_bytes": 40870335,
+  "extracted_at": "2026-12-11T11:42:08Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 40870335,
+    "received": 40870335
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -185,10 +190,10 @@
   "row_width_mismatch_records": 0,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-c8",
-    "asset_name": "oria-pam_health_specialty_hospital_of_shreveport-51eea__c8796c7f85082330.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-c8/oria-pam_health_specialty_hospital_of_shreveport-51eea__c8796c7f85082330.jsonl.gz",
-    "asset_sha256": "c8796c7f850823300db459ed242065add382c8dcf03acbf6a960c7a1470a2b0c",
-    "published_at": "2026-11-14T16:50:38Z"
+    "release": "data-norm-3b",
+    "asset_name": "oria-pam_health_specialty_hospital_of_shreveport-51eea__3b10ee80b065dfc0.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-3b/oria-pam_health_specialty_hospital_of_shreveport-51eea__3b10ee80b065dfc0.jsonl.gz",
+    "asset_sha256": "3b10ee80b065dfc0db6bd925726f8a272af1ae76fd1a68b9adfaa092510e13c1",
+    "published_at": "2026-12-11T11:43:36Z"
   }
 }

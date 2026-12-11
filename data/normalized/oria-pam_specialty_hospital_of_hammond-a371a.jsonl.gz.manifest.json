@@ -3,9 +3,9 @@
   "schema_version": "1.0.0",
   "records": 3800,
   "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/10978/300752846_post-acute-medical-at-hammond-llc_standardcharges.csv",
-  "source_sha256": "ae9827a2dd53412c0fb9656b13ac1de835ad3c8725ef74b36f945953654f3567",
+  "source_sha256": "ea07264c62d0888a4d00d576a8688863bb04f4d8be286de67433444d65c0ee41",
   "download_bytes": 41522482,
-  "extracted_at": "2026-11-14T16:47:05Z",
+  "extracted_at": "2026-12-11T11:42:19Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 41522482,
+    "received": 41522482
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -185,10 +190,10 @@
   "row_width_mismatch_records": 0,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-5e",
-    "asset_name": "oria-pam_specialty_hospital_of_hammond-a371a__5e6a569d8bff3865.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-5e/oria-pam_specialty_hospital_of_hammond-a371a__5e6a569d8bff3865.jsonl.gz",
-    "asset_sha256": "5e6a569d8bff38653dd8c413496eed63fa7c8ed94fa74419670f17492578feee",
-    "published_at": "2026-11-14T16:50:51Z"
+    "release": "data-norm-19",
+    "asset_name": "oria-pam_specialty_hospital_of_hammond-a371a__1902284fa082341e.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-19/oria-pam_specialty_hospital_of_hammond-a371a__1902284fa082341e.jsonl.gz",
+    "asset_sha256": "1902284fa082341e7a00d1ece14e2745dbd0b0aa41d3482765b81ca4fd8fbc1b",
+    "published_at": "2026-12-11T11:43:40Z"
   }
 }
