@@ -5,7 +5,7 @@
   "source_url": "https://rogersbh.org/wp-content/uploads/2026/05/391139101_rogers-memorial-hospital-west-allis_standardcharges.csv",
   "source_sha256": "1496b99b4ab14d98d3b1d0f23dc54550955ee55b822eff77e9001090f2d927fc",
   "download_bytes": 263829,
-  "extracted_at": "2026-11-15T02:06:52Z",
+  "extracted_at": "2026-12-12T11:59:14Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 263829,
+    "received": 263829
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-rogers_memorial_hospital_west_allis-42a51__ceb706316c2fbb90.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-ce/oria-rogers_memorial_hospital_west_allis-42a51__ceb706316c2fbb90.jsonl.gz",
     "asset_sha256": "ceb706316c2fbb90de0986e162cf4883fa12f0e9c00aba6e82a61a49fe3dc44c",
-    "published_at": "2026-11-15T02:12:02Z"
+    "published_at": "2026-12-12T12:01:09Z"
   }
 }
