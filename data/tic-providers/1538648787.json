@@ -1,0 +1,25 @@
+{
+  "npi": "1538648787",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-12T04:31:14Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1538648787",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "KATIE",
+      "last_name": "BALL",
+      "primary_taxonomy": "Social Worker, Clinical",
+      "location": {
+        "address_1": "92 N BROADWAY",
+        "city": "BELGRADE",
+        "state": "MT",
+        "postal_code": "597143701"
+      },
+      "last_updated": "2024-02-24"
+    }
+  ]
+}

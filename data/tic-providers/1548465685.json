@@ -1,0 +1,25 @@
+{
+  "npi": "1548465685",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-12T04:31:55Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1548465685",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "LEONA",
+      "last_name": "FRANKLIN",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "435 WARREN ST",
+        "city": "ROXBURY",
+        "state": "MA",
+        "postal_code": "021191833"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

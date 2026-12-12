@@ -1,0 +1,25 @@
+{
+  "npi": "1558453589",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-12T04:32:43Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1558453589",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "LESLIE",
+      "last_name": "O'CONNELL",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "600 5TH AVE",
+        "city": "SAN RAFAEL",
+        "state": "CA",
+        "postal_code": "949013348"
+      },
+      "last_updated": "2011-06-21"
+    }
+  ]
+}
