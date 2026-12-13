@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13T02:19:00.614195+00:00",
+  "generated_at": "2026-12-13T03:46:10.434204+00:00",
   "definition": "Measured pipeline coverage and structural QA, NOT independently verified price accuracy",
   "counts": {
     "attempted_registry_entries": 4049,
     "successful_entries": 2786,
     "distinct_successful_mrf_urls": 2786,
-    "extracted_within_24h": 2597,
+    "extracted_within_24h": 2596,
     "sources_over_365_days_old": 182,
     "source_date_unparseable": 133,
     "hospital_code_aggregates": 361204,
@@ -14,8 +14,8 @@
   "quarantined": 8,
   "status_counts": {
     "ok": 2793,
-    "failed": 793,
-    "no_target_codes": 463
+    "failed": 792,
+    "no_target_codes": 464
   },
   "successful_entries_by_state": {
     "TX": 299,
