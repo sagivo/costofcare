@@ -1,0 +1,25 @@
+{
+  "npi": "1578718532",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-13T03:20:14Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1578718532",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "PAUL",
+      "last_name": "BAIL",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "2 BEVERLY DR",
+        "city": "STERLING",
+        "state": "MA",
+        "postal_code": "015642150"
+      },
+      "last_updated": "2008-11-18"
+    }
+  ]
+}

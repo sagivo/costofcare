@@ -1,0 +1,25 @@
+{
+  "npi": "1568906204",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-13T03:19:42Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1568906204",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "MARISA",
+      "last_name": "STRONG",
+      "primary_taxonomy": "Social Worker, Clinical",
+      "location": {
+        "address_1": "18 CENTRAL ST",
+        "city": "ROCKPORT",
+        "state": "ME",
+        "postal_code": "048565936"
+      },
+      "last_updated": "2026-05-12"
+    }
+  ]
+}

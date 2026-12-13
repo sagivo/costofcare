@@ -1,0 +1,25 @@
+{
+  "npi": "1568759157",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-13T03:19:36Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1568759157",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "CHARLES",
+      "last_name": "MITCHELL",
+      "primary_taxonomy": "Counselor, Professional",
+      "location": {
+        "address_1": "1215 SW G ST",
+        "city": "GRANTS PASS",
+        "state": "OR",
+        "postal_code": "975262544"
+      },
+      "last_updated": "2017-12-27"
+    }
+  ]
+}

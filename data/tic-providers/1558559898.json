@@ -1,0 +1,25 @@
+{
+  "npi": "1558559898",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-13T03:18:51Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1558559898",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "DUK",
+      "last_name": "MYUNG",
+      "primary_taxonomy": "Acupuncturist",
+      "location": {
+        "address_1": "11501 BROOKHURST ST",
+        "city": "GARDEN GROVE",
+        "state": "CA",
+        "postal_code": "92840"
+      },
+      "last_updated": "2007-10-11"
+    }
+  ]
+}
