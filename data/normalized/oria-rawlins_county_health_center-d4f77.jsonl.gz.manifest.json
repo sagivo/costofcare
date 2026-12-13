@@ -5,7 +5,7 @@
   "source_url": "https://rchc.slicedhealth.io/pricer/480545181_rawlins-county-health-center_standardcharges.csv",
   "source_sha256": "e46133aba496c998b319f1a8a046f9510716e32cf06d282538c938825c824b8f",
   "download_bytes": 1553233,
-  "extracted_at": "2026-11-15T02:07:15Z",
+  "extracted_at": "2026-12-13T02:15:33Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 1553233,
+    "received": 1553233
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-rawlins_county_health_center-d4f77__379b93d64f74b9ac.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-37/oria-rawlins_county_health_center-d4f77__379b93d64f74b9ac.jsonl.gz",
     "asset_sha256": "379b93d64f74b9ac96a08e979f659cf8cbfa73192b053f7053b69a918f274f1a",
-    "published_at": "2026-11-15T02:11:29Z"
+    "published_at": "2026-12-13T02:17:58Z"
   }
 }

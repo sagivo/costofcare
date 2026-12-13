@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:02:08.738276+00:00",
+  "generated_at": "2026-12-13T02:19:26.120666+00:00",
   "normalized_files": 2777,
   "quarantined": 8,
   "parser_versions": {
@@ -8,12 +8,12 @@
     "row-preserving-1.1": 1
   },
   "extraction_age_buckets": {
-    "over_7_days": 2218,
-    "1_to_7_days": 480,
-    "within_24h": 79
+    "over_7_days": 2224,
+    "1_to_7_days": 437,
+    "within_24h": 116
   },
   "failed_attempt_classes": {
-    "other": 83,
+    "other": 85,
     "strict_encoding": 6,
     "http_429": 1
   },
@@ -284,13 +284,6 @@
       "summary_sha256": "842c2b73799e402ad3a060f16582507ddc1a5042d63c743f1e3d2b84226ddc3c",
       "normalized_extracted_at": "2026-11-19T19:28:32Z",
       "summary_extracted_at": "2026-12-12T04:23:59Z"
-    },
-    {
-      "source_url": "https://secure.claraprice.net/price-transparency/ANSH-1701370906574/machine-readable/850313268_rehoboth-mckinley-christian-health-care-services_standardcharges.json",
-      "normalized_sha256": "5be2cd034801b39ac3aa7e11b542567a7fc8e8519da6e4f30d5eee35e1386fe6",
-      "summary_sha256": "e128b15fdffd27c6477bb238de540aad0cda870086567d0875c17b6de7c3f957",
-      "normalized_extracted_at": "2026-11-15T02:07:49Z",
-      "summary_extracted_at": "2026-12-12T03:53:13Z"
     },
     {
       "source_url": "https://www.silverlakehospital.org/price-transparency/272315199-1104144641_silver-lake-hospital_standardcharges.csv",
