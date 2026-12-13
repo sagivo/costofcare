@@ -5,7 +5,7 @@
   "source_url": "https://www.commonspirit.org/content/dam/commonspiritorg/en/dhnev/celv/finance/price-transparency/941196203-1528101284_dignity-health_standardcharges.json",
   "source_sha256": "64b3afa6f32a8dc3e5afdb31e721e468b6e1bc55568028a8741771851c97bf31",
   "download_bytes": 57354270,
-  "extracted_at": "2026-11-15T17:26:05Z",
+  "extracted_at": "2026-12-13T09:45:30Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 57354270,
+    "received": 57354270
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-san_martin_hospital-dd89d__707339393da8582e.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-70/oria-san_martin_hospital-dd89d__707339393da8582e.jsonl.gz",
     "asset_sha256": "707339393da8582ee9bd21967e64f62006258284e5143539e54707a54e1d11f4",
-    "published_at": "2026-11-15T17:38:15Z"
+    "published_at": "2026-12-13T09:46:34Z"
   }
 }

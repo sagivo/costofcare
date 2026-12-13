@@ -5,7 +5,7 @@
   "source_url": "https://www.commonspirit.org/content/dam/commonspiritorg/en/dhnev/celv/finance/price-transparency/941196203-1447393152_dignity-health_standardcharges.json",
   "source_sha256": "d6d9ea6dfd4eca928b8fd83ba2eb19d3bc2bf442f09bd6b09a20b23e64d3a19f",
   "download_bytes": 50610504,
-  "extracted_at": "2026-11-15T17:25:49Z",
+  "extracted_at": "2026-12-13T09:45:18Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 50610504,
+    "received": 50610504
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-rose_de_lima_hospital-036db__fdf5e84e2f3a78fb.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-fd/oria-rose_de_lima_hospital-036db__fdf5e84e2f3a78fb.jsonl.gz",
     "asset_sha256": "fdf5e84e2f3a78fb8a297c29a88146ea189746b76a5b9af677cec0b9152740a3",
-    "published_at": "2026-11-15T17:37:39Z"
+    "published_at": "2026-12-13T09:46:14Z"
   }
 }
