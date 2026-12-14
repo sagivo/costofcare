@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-14T02:16:51.080404+00:00",
+  "generated_at": "2026-12-14T03:45:22.177906+00:00",
   "definition": "Measured pipeline coverage and structural QA, NOT independently verified price accuracy",
   "counts": {
     "attempted_registry_entries": 4049,
     "successful_entries": 2786,
     "distinct_successful_mrf_urls": 2786,
-    "extracted_within_24h": 1714,
+    "extracted_within_24h": 2588,
     "sources_over_365_days_old": 182,
     "source_date_unparseable": 133,
-    "hospital_code_aggregates": 361204,
+    "hospital_code_aggregates": 361206,
     "row_preserving_records": 24238539
   },
   "quarantined": 8,
   "status_counts": {
     "ok": 2793,
-    "failed": 792,
-    "no_target_codes": 464
+    "failed": 801,
+    "no_target_codes": 455
   },
   "successful_entries_by_state": {
     "TX": 299,
@@ -94,7 +94,7 @@
     "66984": 1497,
     "69436": 1544,
     "88112": 2315,
-    "88175": 1826,
+    "88175": 1828,
     "90471": 2445,
     "90834": 1677,
     "90837": 1673,
@@ -73987,6 +73987,76 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "11042",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 104.8
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "19083",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 127.04
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "19083",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 165.63
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "19083",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 165.63
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "19083",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 165.63
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "19083",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 165.63
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "19083",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 165.63
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "19083",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 165.63
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "19083",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 165.63
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "19083",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 165.63
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "19083",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
@@ -73998,6 +74068,27 @@
       "payer": "PREFERRED ADMINISTRATORS [19]",
       "flag": "wide_payer_range_review",
       "ratio": 165.63
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "19083",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 165.63
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "27130",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 121.95
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "27130",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 134.95
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74016,6 +74107,20 @@
     {
       "id": "oria-anmed_health-a4e50",
       "code": "27130",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 139.79
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "27130",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 111.83
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "27130",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
       "ratio": 139.81
@@ -74030,6 +74135,20 @@
     {
       "id": "oria-anmed_health-a4e50",
       "code": "27447",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 128.94
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "27447",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 139.63
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "27447",
       "payer": "Cigna",
       "flag": "wide_payer_range_review",
       "ratio": 378.66
@@ -74040,6 +74159,20 @@
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 139.65
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "27447",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 139.63
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "27447",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 111.77
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74068,6 +74201,13 @@
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 116.62
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "29827",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 116.6
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74106,6 +74246,90 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "43239",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 116.75
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "43239",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 152.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "43239",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 152.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "43239",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 152.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "43239",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 608.61
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "43239",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 152.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "43239",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 152.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "43239",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 152.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "43239",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 152.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "43239",
+      "payer": "PHCS [940]",
+      "flag": "wide_payer_range_review",
+      "ratio": 152.23
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "43239",
+      "payer": "PREFERRED ADMINISTRATORS [19]",
+      "flag": "wide_payer_range_review",
+      "ratio": 152.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "43239",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 152.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "47562",
       "payer": "Cigna",
       "flag": "wide_payer_range_review",
@@ -74127,13 +74351,6 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
-      "code": "55700",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 132.45
-    },
-    {
-      "id": "oria-anmed_health-a4e50",
       "code": "58150",
       "payer": "Cigna",
       "flag": "wide_payer_range_review",
@@ -74145,6 +74362,13 @@
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 112.44
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "58150",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 104.65
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74163,9 +74387,86 @@
     {
       "id": "oria-anmed_health-a4e50",
       "code": "59400",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.04
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59400",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 125.16
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59400",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 121.8
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59400",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 104.49
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59400",
+      "payer": "BRIGHT HEALTH ALT PAYER [1001]",
+      "flag": "wide_payer_range_review",
+      "ratio": 101.06
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59400",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 143.69
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59400",
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 263.48
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59400",
+      "payer": "FIRST CHOICE NEXT [96]",
+      "flag": "wide_payer_range_review",
+      "ratio": 126.91
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59400",
+      "payer": "HEALTHSCOPE [98]",
+      "flag": "wide_payer_range_review",
+      "ratio": 153.17
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59400",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 181.33
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59400",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 171.31
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59400",
+      "payer": "Molina",
+      "flag": "wide_payer_range_review",
+      "ratio": 126.91
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74183,10 +74484,31 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "59400",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 126.64
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59400",
+      "payer": "WORKERS COMPENSATION [622]",
+      "flag": "wide_payer_range_review",
+      "ratio": 148.01
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "59410",
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 115.96
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59410",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 101.26
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74201,6 +74523,55 @@
       "payer": "PREFERRED ADMINISTRATORS [19]",
       "flag": "wide_payer_range_review",
       "ratio": 115.94
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59510",
+      "payer": "ABSOLUTE TOTAL CARE MCR PLANS ALT PAYER [4101]",
+      "flag": "wide_payer_range_review",
+      "ratio": 101.05
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59510",
+      "payer": "ABSOLUTE TOTAL CARE MCR PLANS [41]",
+      "flag": "wide_payer_range_review",
+      "ratio": 101.05
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59510",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 156.21
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59510",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 139.61
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59510",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 117.42
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59510",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 104.49
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59510",
+      "payer": "BRIGHT HEALTH ALT PAYER [1001]",
+      "flag": "wide_payer_range_review",
+      "ratio": 111.33
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74219,6 +74590,76 @@
     {
       "id": "oria-anmed_health-a4e50",
       "code": "59510",
+      "payer": "FIRST CHOICE NEXT [96]",
+      "flag": "wide_payer_range_review",
+      "ratio": 141.56
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59510",
+      "payer": "FIRST CHOICE VIP CAREPLUS ALT PAYER [3301]",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.51
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59510",
+      "payer": "FIRST CHOICE VIP [33]",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.51
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59510",
+      "payer": "HEALTHSCOPE [98]",
+      "flag": "wide_payer_range_review",
+      "ratio": 170.85
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59510",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 205.42
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59510",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 189.26
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59510",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 101.05
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59510",
+      "payer": "Molina",
+      "flag": "wide_payer_range_review",
+      "ratio": 141.56
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59510",
+      "payer": "NHC ADVANTAGE ALT PAYER [6101]",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.51
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59510",
+      "payer": "NHC ADVANTAGE [61]",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.51
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59510",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
       "ratio": 290.21
@@ -74232,10 +74673,45 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "59510",
+      "payer": "TRICARE",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.12
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59510",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 139.99
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59510",
+      "payer": "WORKERS COMPENSATION [622]",
+      "flag": "wide_payer_range_review",
+      "ratio": 164.16
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "59515",
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 144.95
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59515",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 120.77
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "59515",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.83
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74253,10 +74729,80 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "64483",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 112.4
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "64483",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 125.58
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "64721",
       "payer": "Cigna",
       "flag": "wide_payer_range_review",
       "ratio": 118.71
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70460",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.66
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70460",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.66
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70460",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.66
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70460",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.66
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70460",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.66
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70460",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.66
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70460",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.66
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70460",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.66
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74274,6 +74820,69 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "70460",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.66
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70491",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 118.01
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70491",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 118.01
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70491",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 118.01
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70491",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 118.01
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70491",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 118.01
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70491",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 118.01
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70491",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 118.01
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70491",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 118.01
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "70491",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
@@ -74285,6 +74894,69 @@
       "payer": "PREFERRED ADMINISTRATORS [19]",
       "flag": "wide_payer_range_review",
       "ratio": 118.01
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70491",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 118.01
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70544",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70544",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70544",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70544",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70544",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70544",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70544",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70544",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74302,10 +74974,66 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "70544",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70551",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 134.58
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70551",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 134.58
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70551",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 134.58
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "70551",
       "payer": "Cigna",
       "flag": "wide_payer_range_review",
       "ratio": 538.08
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70551",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 134.58
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70551",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 134.58
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70551",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 134.58
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70551",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 134.58
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74323,6 +75051,69 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "70551",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 134.58
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70552",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 169.77
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70552",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 169.77
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70552",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 169.77
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70552",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 169.77
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70552",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 169.77
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70552",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 169.77
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70552",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 169.77
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70552",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 169.77
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "70552",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
@@ -74334,6 +75125,34 @@
       "payer": "PREFERRED ADMINISTRATORS [19]",
       "flag": "wide_payer_range_review",
       "ratio": 169.77
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70552",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 169.77
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70553",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70553",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70553",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74352,6 +75171,34 @@
     {
       "id": "oria-anmed_health-a4e50",
       "code": "70553",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70553",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70553",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70553",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70553",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
       "ratio": 182.21
@@ -74362,6 +75209,69 @@
       "payer": "PREFERRED ADMINISTRATORS [19]",
       "flag": "wide_payer_range_review",
       "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "70553",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "71260",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "71260",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "71260",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "71260",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "71260",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "71260",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "71260",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "71260",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74376,6 +75286,69 @@
       "payer": "PREFERRED ADMINISTRATORS [19]",
       "flag": "wide_payer_range_review",
       "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "71260",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "71275",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 136.65
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "71275",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 136.65
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "71275",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 136.65
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "71275",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 136.65
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "71275",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 136.65
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "71275",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 136.65
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "71275",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 136.65
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "71275",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 136.65
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74393,6 +75366,69 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "71275",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 136.65
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72125",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 115.94
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72125",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 115.94
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72125",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 115.94
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72125",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 115.94
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72125",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 115.94
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72125",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 115.94
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72125",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 115.94
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72125",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 115.94
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "72125",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
@@ -74404,6 +75440,69 @@
       "payer": "PREFERRED ADMINISTRATORS [19]",
       "flag": "wide_payer_range_review",
       "ratio": 115.94
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72125",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 115.94
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72131",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 103.52
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72131",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 103.52
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72131",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 103.52
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72131",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 103.52
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72131",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 103.52
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72131",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 103.52
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72131",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 103.52
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72131",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 103.52
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74421,10 +75520,66 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "72131",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 103.52
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72141",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72141",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72141",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "72141",
       "payer": "Cigna",
       "flag": "wide_payer_range_review",
       "ratio": 496.69
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72141",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72141",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72141",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72141",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74442,10 +75597,66 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "72141",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72146",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72146",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72146",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "72146",
       "payer": "Cigna",
       "flag": "wide_payer_range_review",
       "ratio": 496.69
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72146",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72146",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72146",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72146",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74460,6 +75671,34 @@
       "payer": "PREFERRED ADMINISTRATORS [19]",
       "flag": "wide_payer_range_review",
       "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72146",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72148",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 132.51
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72148",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 132.51
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72148",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 132.51
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74467,6 +75706,34 @@
       "payer": "Cigna",
       "flag": "wide_payer_range_review",
       "ratio": 529.8
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72148",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 132.51
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72148",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 132.51
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72148",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 132.51
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72148",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 132.51
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74484,6 +75751,69 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "72148",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 132.51
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72149",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 157.35
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72149",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 157.35
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72149",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 157.35
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72149",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 157.35
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72149",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 157.35
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72149",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 157.35
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72149",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 157.35
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72149",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 157.35
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "72149",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
@@ -74495,6 +75825,34 @@
       "payer": "PREFERRED ADMINISTRATORS [19]",
       "flag": "wide_payer_range_review",
       "ratio": 157.35
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72149",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 157.35
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72156",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72156",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72156",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74513,6 +75871,34 @@
     {
       "id": "oria-anmed_health-a4e50",
       "code": "72156",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72156",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72156",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72156",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72156",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
       "ratio": 198.78
@@ -74526,10 +75912,38 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "72156",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72158",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72158",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72158",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "72158",
       "payer": "Cigna",
       "flag": "wide_payer_range_review",
-      "ratio": 728.48
+      "ratio": 182.19
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74537,6 +75951,34 @@
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 106.3
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72158",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72158",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72158",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "72158",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74554,6 +75996,69 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "72158",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73218",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 149.07
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73218",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 149.07
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73218",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 149.07
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73218",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 149.07
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73218",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 149.07
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73218",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 149.07
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73218",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 149.07
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73218",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 149.07
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "73218",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
@@ -74568,6 +76073,34 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "73218",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 149.07
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73221",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73221",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73221",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "73221",
       "payer": "Cigna",
       "flag": "wide_payer_range_review",
@@ -74576,6 +76109,34 @@
     {
       "id": "oria-anmed_health-a4e50",
       "code": "73221",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73221",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73221",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73221",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73221",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
       "ratio": 144.94
@@ -74589,6 +76150,69 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "73221",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73222",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73222",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73222",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73222",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73222",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73222",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73222",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73222",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "73222",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
@@ -74600,6 +76224,69 @@
       "payer": "PREFERRED ADMINISTRATORS [19]",
       "flag": "wide_payer_range_review",
       "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73222",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73700",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.87
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73700",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.87
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73700",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.87
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73700",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.87
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73700",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.87
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73700",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.87
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73700",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.87
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73700",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.87
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74617,6 +76304,69 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "73700",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.87
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73718",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.79
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73718",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.79
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73718",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.79
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73718",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.79
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73718",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.79
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73718",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.79
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73718",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.79
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73718",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.79
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "73718",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
@@ -74631,10 +76381,66 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "73718",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.79
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73721",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73721",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73721",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "73721",
       "payer": "Cigna",
       "flag": "wide_payer_range_review",
-      "ratio": 579.47
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73721",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73721",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73721",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73721",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74652,10 +76458,73 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "73721",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73722",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.98
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73722",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.98
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73722",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.98
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73722",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.98
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "73722",
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 102.67
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73722",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.98
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73722",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.98
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73722",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.98
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73722",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.98
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74673,10 +76542,73 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "73722",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.98
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73723",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73723",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73723",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73723",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 794.7
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "73723",
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 115.96
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73723",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73723",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73723",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "73723",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74694,6 +76626,69 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "73723",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74160",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 120.08
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74160",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 120.08
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74160",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 120.08
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74160",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 120.08
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74160",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 120.08
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74160",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 120.08
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74160",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 120.08
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74160",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 120.08
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "74160",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
@@ -74708,10 +76703,73 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "74160",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 120.08
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74176",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 202.9
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74176",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 202.9
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74176",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 202.9
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74176",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 202.9
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "74176",
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 118.38
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74176",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 202.9
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74176",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 202.9
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74176",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 202.9
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74176",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 202.9
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74729,10 +76787,73 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "74176",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 202.9
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74177",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 236.02
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74177",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 236.02
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74177",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 236.02
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74177",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 236.02
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "74177",
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 137.7
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74177",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 236.02
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74177",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 236.02
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74177",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 236.02
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "74177",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 236.02
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74750,10 +76871,17 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "74177",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 236.02
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "77080",
       "payer": "Medicaid",
       "flag": "wide_payer_range_review",
-      "ratio": 122.3
+      "ratio": 116.44
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74765,6 +76893,34 @@
     {
       "id": "oria-anmed_health-a4e50",
       "code": "78815",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 307.59
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "78815",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 401.04
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "78815",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 401.04
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "78815",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 401.04
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "78815",
       "payer": "BRIGHT HEALTH ALT PAYER [1001]",
       "flag": "wide_payer_range_review",
       "ratio": 124.14
@@ -74772,30 +76928,72 @@
     {
       "id": "oria-anmed_health-a4e50",
       "code": "78815",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 401.04
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "78815",
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
-      "ratio": 159.45
+      "ratio": 233.98
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "78815",
+      "payer": "HEALTHSCOPE [98]",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.11
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "78815",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 401.04
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "78815",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 401.04
     },
     {
       "id": "oria-anmed_health-a4e50",
       "code": "78815",
       "payer": "Medicare",
       "flag": "wide_payer_range_review",
-      "ratio": 910.34
+      "ratio": 401.04
     },
     {
       "id": "oria-anmed_health-a4e50",
       "code": "78815",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
-      "ratio": 273.32
+      "ratio": 401.07
     },
     {
       "id": "oria-anmed_health-a4e50",
       "code": "78815",
       "payer": "PREFERRED ADMINISTRATORS [19]",
       "flag": "wide_payer_range_review",
-      "ratio": 273.29
+      "ratio": 401.04
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "78815",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 401.04
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "80048",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.31
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74813,24 +77011,31 @@
     },
     {
       "id": "oria-anmed_health-a4e50",
+      "code": "80076",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 106.52
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
       "code": "81001",
       "payer": "Cigna",
       "flag": "wide_payer_range_review",
-      "ratio": 115.47
+      "ratio": 138.12
     },
     {
       "id": "oria-anmed_health-a4e50",
       "code": "85610",
       "payer": "Cigna",
       "flag": "wide_payer_range_review",
-      "ratio": 112.68
+      "ratio": 115.02
     },
     {
       "id": "oria-anmed_health-a4e50",
       "code": "86580",
       "payer": "BCBS",
       "flag": "wide_payer_range_review",
-      "ratio": 110.95
+      "ratio": 256.48
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74842,16 +77047,9 @@
     {
       "id": "oria-anmed_health-a4e50",
       "code": "86580",
-      "payer": "Medicaid",
-      "flag": "wide_payer_range_review",
-      "ratio": 148.7
-    },
-    {
-      "id": "oria-anmed_health-a4e50",
-      "code": "86580",
       "payer": "Medicare",
       "flag": "wide_payer_range_review",
-      "ratio": 121.42
+      "ratio": 105.52
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74863,16 +77061,86 @@
     {
       "id": "oria-anmed_health-a4e50",
       "code": "93303",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 116.5
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "93303",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 151.88
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "93303",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 151.88
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "93303",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 151.88
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "93303",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 151.88
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "93303",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 151.88
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "93303",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 151.88
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "93303",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 151.88
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "93303",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 151.88
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "93303",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
-      "ratio": 103.53
+      "ratio": 151.9
     },
     {
       "id": "oria-anmed_health-a4e50",
       "code": "93303",
       "payer": "PREFERRED ADMINISTRATORS [19]",
       "flag": "wide_payer_range_review",
-      "ratio": 103.52
+      "ratio": 151.88
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "93303",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 151.88
     },
     {
       "id": "oria-anmed_health-a4e50",
@@ -74880,6 +77148,13 @@
       "payer": "Medicaid",
       "flag": "wide_payer_range_review",
       "ratio": 151.55
+    },
+    {
+      "id": "oria-anmed_health-a4e50",
+      "code": "94640",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 125.05
     },
     {
       "id": "oria-piedmont_walton-917fd",
@@ -88355,6 +90630,62 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "11042",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 195.62
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "19083",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 165.63
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "19083",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 165.63
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "19083",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 165.63
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "19083",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 165.63
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "19083",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 165.63
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "19083",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 165.63
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "19083",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 165.63
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "19083",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
@@ -88369,10 +90700,38 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "19083",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 165.63
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "27130",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 121.95
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "27130",
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 139.82
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "27130",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 139.79
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "27130",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 111.83
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88391,9 +90750,37 @@
     {
       "id": "oria-anmed_health_cannon-d537c",
       "code": "27447",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 128.94
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "27447",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.54
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "27447",
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 139.65
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "27447",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 139.63
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "27447",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 111.77
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88419,6 +90806,13 @@
     {
       "id": "oria-anmed_health_cannon-d537c",
       "code": "29827",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 116.6
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "29827",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
       "ratio": 116.62
@@ -88432,10 +90826,87 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "43239",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 152.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "43239",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 152.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "43239",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 152.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "43239",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 152.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "43239",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 152.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "43239",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 195.62
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "43239",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 152.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "43239",
+      "payer": "PHCS [940]",
+      "flag": "wide_payer_range_review",
+      "ratio": 114.17
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "43239",
+      "payer": "PREFERRED ADMINISTRATORS [19]",
+      "flag": "wide_payer_range_review",
+      "ratio": 152.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "43239",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 152.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "58150",
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 112.44
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "58150",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 104.65
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88456,7 +90927,56 @@
       "code": "59025",
       "payer": "BCBS",
       "flag": "wide_payer_range_review",
-      "ratio": 101.62
+      "ratio": 105.8
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59025",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.8
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59400",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.04
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59400",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 125.16
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59400",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.23
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59400",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 106.58
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59400",
+      "payer": "BRIGHT HEALTH ALT PAYER [1001]",
+      "flag": "wide_payer_range_review",
+      "ratio": 101.06
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59400",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 143.69
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88464,6 +90984,41 @@
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 263.48
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59400",
+      "payer": "FIRST CHOICE NEXT [96]",
+      "flag": "wide_payer_range_review",
+      "ratio": 126.91
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59400",
+      "payer": "HEALTHSCOPE [98]",
+      "flag": "wide_payer_range_review",
+      "ratio": 153.17
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59400",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 181.33
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59400",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 171.31
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59400",
+      "payer": "Molina",
+      "flag": "wide_payer_range_review",
+      "ratio": 126.91
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88481,10 +91036,31 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "59400",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 126.64
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59400",
+      "payer": "WORKERS COMPENSATION [622]",
+      "flag": "wide_payer_range_review",
+      "ratio": 148.01
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "59410",
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 115.96
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59410",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 101.26
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88503,9 +91079,135 @@
     {
       "id": "oria-anmed_health_cannon-d537c",
       "code": "59510",
+      "payer": "ABSOLUTE TOTAL CARE MCR PLANS ALT PAYER [4101]",
+      "flag": "wide_payer_range_review",
+      "ratio": 101.05
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59510",
+      "payer": "ABSOLUTE TOTAL CARE MCR PLANS [41]",
+      "flag": "wide_payer_range_review",
+      "ratio": 101.05
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59510",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 156.21
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59510",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 139.61
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59510",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 119.77
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59510",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 106.58
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59510",
+      "payer": "BRIGHT HEALTH ALT PAYER [1001]",
+      "flag": "wide_payer_range_review",
+      "ratio": 111.33
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59510",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 158.85
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59510",
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 290.24
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59510",
+      "payer": "FIRST CHOICE NEXT [96]",
+      "flag": "wide_payer_range_review",
+      "ratio": 141.56
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59510",
+      "payer": "FIRST CHOICE VIP CAREPLUS ALT PAYER [3301]",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.51
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59510",
+      "payer": "FIRST CHOICE VIP [33]",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.51
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59510",
+      "payer": "HEALTHSCOPE [98]",
+      "flag": "wide_payer_range_review",
+      "ratio": 170.85
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59510",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 205.42
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59510",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 189.26
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59510",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 101.05
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59510",
+      "payer": "Molina",
+      "flag": "wide_payer_range_review",
+      "ratio": 141.56
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59510",
+      "payer": "NHC ADVANTAGE ALT PAYER [6101]",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.51
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59510",
+      "payer": "NHC ADVANTAGE [61]",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.51
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88523,10 +91225,45 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "59510",
+      "payer": "TRICARE",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.12
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59510",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 139.99
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59510",
+      "payer": "WORKERS COMPENSATION [622]",
+      "flag": "wide_payer_range_review",
+      "ratio": 164.16
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "59515",
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 144.95
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59515",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 120.77
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "59515",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.83
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88545,9 +91282,114 @@
     {
       "id": "oria-anmed_health_cannon-d537c",
       "code": "70460",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.66
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70460",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.66
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70460",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.66
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70460",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.66
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70460",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.66
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70460",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.66
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70460",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.66
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70460",
       "payer": "PREFERRED ADMINISTRATORS [19]",
       "flag": "wide_payer_range_review",
       "ratio": 107.66
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70460",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.66
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70491",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 118.01
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70491",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 118.01
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70491",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 118.01
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70491",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 118.01
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70491",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 118.01
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70491",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 118.01
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70491",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 118.01
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88558,10 +91400,122 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "70491",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 118.01
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70544",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70544",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70544",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70544",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70544",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70544",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70544",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "70544",
       "payer": "PREFERRED ADMINISTRATORS [19]",
       "flag": "wide_payer_range_review",
       "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70544",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70551",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 134.58
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70551",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 134.58
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70551",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 134.58
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70551",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 134.58
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70551",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 134.58
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70551",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 134.58
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70551",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 134.58
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88579,6 +91533,62 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "70551",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 134.58
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70552",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 169.77
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70552",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 169.77
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70552",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 169.77
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70552",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 169.77
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70552",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 169.77
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70552",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 169.77
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70552",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 169.77
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "70552",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
@@ -88593,10 +91603,73 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "70552",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 169.77
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70553",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 103.49
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70553",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70553",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70553",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "70553",
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 106.3
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70553",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70553",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70553",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 190.04
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "70553",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88614,10 +91687,122 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "70553",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "71260",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "71260",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "71260",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "71260",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "71260",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "71260",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "71260",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "71260",
       "payer": "PREFERRED ADMINISTRATORS [19]",
       "flag": "wide_payer_range_review",
       "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "71260",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "71275",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 136.65
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "71275",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 136.65
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "71275",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 136.65
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "71275",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 136.65
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "71275",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 136.65
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "71275",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 136.65
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "71275",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 136.65
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88635,10 +91820,122 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "71275",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 136.65
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72125",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 115.94
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72125",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 115.94
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72125",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 115.94
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72125",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 115.94
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72125",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 115.94
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72125",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 115.94
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72125",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 115.94
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "72125",
       "payer": "PREFERRED ADMINISTRATORS [19]",
       "flag": "wide_payer_range_review",
       "ratio": 115.94
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72125",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 115.94
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72131",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 103.52
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72131",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 103.52
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72131",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 103.52
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72131",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 103.52
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72131",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 103.52
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72131",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 103.52
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72131",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 103.52
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88649,8 +91946,120 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "72131",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 103.52
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72141",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72141",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72141",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72141",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72141",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72141",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72141",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "72141",
       "payer": "PREFERRED ADMINISTRATORS [19]",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72141",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72146",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72146",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72146",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72146",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72146",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72146",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72146",
+      "payer": "Medicare",
       "flag": "wide_payer_range_review",
       "ratio": 124.22
     },
@@ -88663,10 +92072,122 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "72146",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 124.22
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72148",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 132.51
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72148",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 132.51
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72148",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 132.51
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72148",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 132.51
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72148",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 132.51
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72148",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 132.51
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72148",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 132.51
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "72148",
       "payer": "PREFERRED ADMINISTRATORS [19]",
       "flag": "wide_payer_range_review",
       "ratio": 132.51
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72148",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 132.51
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72149",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 157.35
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72149",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 157.35
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72149",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 157.35
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72149",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 157.35
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72149",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 157.35
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72149",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 157.35
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72149",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 157.35
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88684,10 +92205,73 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "72149",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 157.35
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72156",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 112.89
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72156",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72156",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72156",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "72156",
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 115.96
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72156",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72156",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72156",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72156",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88705,10 +92289,73 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "72156",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72158",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 103.49
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72158",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72158",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72158",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "72158",
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 106.3
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72158",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72158",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72158",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 190.04
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "72158",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88726,6 +92373,62 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "72158",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 182.19
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73218",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 149.07
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73218",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 149.07
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73218",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 149.07
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73218",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 149.07
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73218",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 149.07
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73218",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 149.07
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73218",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 149.07
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "73218",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
@@ -88740,6 +92443,62 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "73218",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 149.07
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73221",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73221",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73221",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73221",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73221",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73221",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73221",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "73221",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
@@ -88749,6 +92508,62 @@
       "id": "oria-anmed_health_cannon-d537c",
       "code": "73221",
       "payer": "PREFERRED ADMINISTRATORS [19]",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73221",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73222",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73222",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73222",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73222",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73222",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73222",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73222",
+      "payer": "Medicare",
       "flag": "wide_payer_range_review",
       "ratio": 144.93
     },
@@ -88765,6 +92580,62 @@
       "payer": "PREFERRED ADMINISTRATORS [19]",
       "flag": "wide_payer_range_review",
       "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73222",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73700",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.87
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73700",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.87
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73700",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.87
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73700",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.87
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73700",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.87
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73700",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.87
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73700",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.87
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88772,6 +92643,62 @@
       "payer": "PREFERRED ADMINISTRATORS [19]",
       "flag": "wide_payer_range_review",
       "ratio": 113.87
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73700",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.87
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73718",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.79
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73718",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.79
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73718",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.79
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73718",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.79
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73718",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.79
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73718",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.79
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73718",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.79
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88789,6 +92716,62 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "73718",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.79
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73721",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73721",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73721",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73721",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73721",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73721",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73721",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "73721",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
@@ -88803,10 +92786,66 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "73721",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.93
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73722",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.98
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73722",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.98
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73722",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.98
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "73722",
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 102.67
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73722",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.98
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73722",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.98
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73722",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.98
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73722",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.98
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88824,10 +92863,73 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "73722",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.98
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73723",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 112.89
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73723",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73723",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73723",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "73723",
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 115.96
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73723",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73723",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73723",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 239.08
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "73723",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88845,6 +92947,62 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "73723",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 198.76
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74160",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 120.08
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74160",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 120.08
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74160",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 120.08
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74160",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 120.08
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74160",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 120.08
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74160",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 120.08
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74160",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 120.08
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "74160",
       "payer": "PREFERRED ADMINISTRATORS [19]",
       "flag": "wide_payer_range_review",
@@ -88852,10 +93010,73 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "74160",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 120.08
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74176",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 115.25
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74176",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 202.9
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74176",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 202.9
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74176",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 202.9
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "74176",
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 118.38
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74176",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 202.9
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74176",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 202.9
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74176",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 202.9
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74176",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 202.9
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88873,10 +93094,73 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "74176",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 202.9
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74177",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 134.06
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74177",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 236.02
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74177",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 236.02
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74177",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 236.02
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "74177",
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
       "ratio": 137.7
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74177",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 236.02
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74177",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 236.02
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74177",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 236.02
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "74177",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 236.02
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88894,17 +93178,45 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "74177",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 236.02
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "77080",
       "payer": "Medicaid",
       "flag": "wide_payer_range_review",
-      "ratio": 122.3
+      "ratio": 116.44
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
       "code": "78452",
       "payer": "Medicaid",
       "flag": "wide_payer_range_review",
-      "ratio": 111.79
+      "ratio": 106.47
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "78815",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 227.79
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "78815",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 401.04
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "78815",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 401.04
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88916,30 +93228,72 @@
     {
       "id": "oria-anmed_health_cannon-d537c",
       "code": "78815",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 401.04
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "78815",
       "payer": "EMPLOYEE BENEFIT MANAGEMENT SERVICES [869]",
       "flag": "wide_payer_range_review",
-      "ratio": 159.45
+      "ratio": 233.98
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "78815",
+      "payer": "HEALTHSCOPE [98]",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.11
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "78815",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 401.04
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "78815",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 401.04
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
       "code": "78815",
       "payer": "Medicare",
       "flag": "wide_payer_range_review",
-      "ratio": 910.34
+      "ratio": 401.04
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
       "code": "78815",
       "payer": "PHCS [940]",
       "flag": "wide_payer_range_review",
-      "ratio": 204.99
+      "ratio": 300.8
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
       "code": "78815",
       "payer": "PREFERRED ADMINISTRATORS [19]",
       "flag": "wide_payer_range_review",
-      "ratio": 273.29
+      "ratio": 401.04
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "78815",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 401.04
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "80048",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.31
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88957,17 +93311,38 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
+      "code": "80076",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 106.52
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
       "code": "81001",
       "payer": "Cigna",
       "flag": "wide_payer_range_review",
-      "ratio": 115.47
+      "ratio": 138.12
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
       "code": "85610",
       "payer": "Cigna",
       "flag": "wide_payer_range_review",
-      "ratio": 112.68
+      "ratio": 115.02
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "86580",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.92
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "86580",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.92
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -88978,17 +93353,73 @@
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
-      "code": "86580",
+      "code": "93303",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 151.88
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "93303",
+      "payer": "BLUE CHOICE HEALTH PLAN [922]",
+      "flag": "wide_payer_range_review",
+      "ratio": 151.88
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "93303",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 151.88
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "93303",
+      "payer": "Humana",
+      "flag": "wide_payer_range_review",
+      "ratio": 151.88
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "93303",
+      "payer": "MEDCOST [206]",
+      "flag": "wide_payer_range_review",
+      "ratio": 151.88
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "93303",
       "payer": "Medicaid",
       "flag": "wide_payer_range_review",
-      "ratio": 116.48
+      "ratio": 151.88
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "93303",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 151.88
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "93303",
+      "payer": "PHCS [940]",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.92
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
       "code": "93303",
       "payer": "PREFERRED ADMINISTRATORS [19]",
       "flag": "wide_payer_range_review",
-      "ratio": 103.52
+      "ratio": 151.88
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "93303",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 151.88
     },
     {
       "id": "oria-anmed_health_cannon-d537c",
@@ -89003,6 +93434,13 @@
       "payer": "Medicaid",
       "flag": "wide_payer_range_review",
       "ratio": 286.59
+    },
+    {
+      "id": "oria-anmed_health_cannon-d537c",
+      "code": "94640",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 125.05
     },
     {
       "id": "oria-good_shepherd_rehabilitation_hospital-0f7de",
