@@ -1,0 +1,25 @@
+{
+  "npi": "1588716419",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-14T02:39:54Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1588716419",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "MARY",
+      "last_name": "YANULIS",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "102 OAKLAND AVE",
+        "city": "PORT WASHINGTON",
+        "state": "NY",
+        "postal_code": "110501842"
+      },
+      "last_updated": "2020-07-07"
+    }
+  ]
+}

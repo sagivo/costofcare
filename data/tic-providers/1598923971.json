@@ -1,0 +1,25 @@
+{
+  "npi": "1598923971",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-14T02:40:40Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1598923971",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "MADELEINE",
+      "last_name": "SCHABERG",
+      "primary_taxonomy": "Otolaryngology",
+      "location": {
+        "address_1": "925 CHESTNUT ST FL 6",
+        "city": "PHILADELPHIA",
+        "state": "PA",
+        "postal_code": "191074204"
+      },
+      "last_updated": "2011-06-06"
+    }
+  ]
+}

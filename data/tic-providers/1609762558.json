@@ -1,0 +1,25 @@
+{
+  "npi": "1609762558",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-14T02:41:00Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1609762558",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "DUC",
+      "last_name": "LE",
+      "primary_taxonomy": "Optometrist, Vision Therapy",
+      "location": {
+        "address_1": "4600 7TH ST",
+        "city": "BAY CITY",
+        "state": "TX",
+        "postal_code": "774148743"
+      },
+      "last_updated": "2026-09-26"
+    }
+  ]
+}

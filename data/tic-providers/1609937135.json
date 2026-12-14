@@ -1,0 +1,25 @@
+{
+  "npi": "1609937135",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-14T02:41:16Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1609937135",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "LISA",
+      "last_name": "MCMICHAEL",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "608 W GLEN ARBOR WAY",
+        "city": "BLOOMINGTON",
+        "state": "IN",
+        "postal_code": "474034537"
+      },
+      "last_updated": "2020-10-09"
+    }
+  ]
+}

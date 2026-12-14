@@ -1,0 +1,25 @@
+{
+  "npi": "1588792394",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-14T02:40:06Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1588792394",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "MARLENE",
+      "last_name": "SHURELL",
+      "primary_taxonomy": "Psychologist",
+      "location": {
+        "address_1": "20525 CENTER RIDGE RD STE 610",
+        "city": "ROCKY RIVER",
+        "state": "OH",
+        "postal_code": "441163447"
+      },
+      "last_updated": "2007-11-29"
+    }
+  ]
+}

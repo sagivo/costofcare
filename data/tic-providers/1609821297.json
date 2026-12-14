@@ -1,0 +1,25 @@
+{
+  "npi": "1609821297",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-14T02:41:02Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1609821297",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "BORIS",
+      "last_name": "CHERNOBILSKY",
+      "primary_taxonomy": "Otolaryngology",
+      "location": {
+        "address_1": "923 5TH AVE APT NEW",
+        "city": "NEW YORK",
+        "state": "NY",
+        "postal_code": "100212649"
+      },
+      "last_updated": "2024-05-29"
+    }
+  ]
+}
