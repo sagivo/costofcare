@@ -5,7 +5,7 @@
   "source_url": "https://saintjosephmedicalcenter.com/wp-content/uploads/2026/04/992141118_SaintJosephMedicalCenter_standardcharges.JSON",
   "source_sha256": "7049c8e91ae37387d404016d47eb3e97bdb751ac8ab5fd7e6a3662ddf733d257",
   "download_bytes": 70601355,
-  "extracted_at": "2026-11-15T17:26:52Z",
+  "extracted_at": "2026-12-14T02:11:18Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "chunked-framing",
+    "expected": null,
+    "received": 70601355
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-saint_joseph_medical_center-5d698__dac7baeb56cca360.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-da/oria-saint_joseph_medical_center-5d698__dac7baeb56cca360.jsonl.gz",
     "asset_sha256": "dac7baeb56cca36095f10647c430d1d51305549ad85ff5eb36c42f0523c1103a",
-    "published_at": "2026-11-15T17:37:57Z"
+    "published_at": "2026-12-14T02:16:31Z"
   }
 }

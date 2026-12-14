@@ -1,11 +1,11 @@
 {
   "parser_version": "row-preserving-1.3",
   "schema_version": "1.0.0",
-  "records": 12815,
+  "records": 27564,
   "source_url": "https://www.valleymed.org/916000986-1649209230_PUBLIC-HOSPITAL-DISTRICT-NO-1-OF-KING-COUNTY-WASHINGTON-dba-VALLEY-MEDICAL-CENTER_standardcharges.csv",
-  "source_sha256": "54feb404d987436106ab2c91e0d325120fc90507d96d6bd3270e702e66cc55cf",
-  "download_bytes": 84627103,
-  "extracted_at": "2026-11-15T17:30:25Z",
+  "source_sha256": "db4d4b5704827ba3dee6d6de6e61d9ff028762c290cc399148d5e4f71a80535a",
+  "download_bytes": 106153354,
+  "extracted_at": "2026-12-14T02:15:07Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 106153354,
+    "received": 106153354
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -185,10 +190,10 @@
   "row_width_mismatch_records": 0,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-5d",
-    "asset_name": "oria-public_hospital_district_no_1_of_king_county_washington_dba_valley_medical_cente-9b791__5d6224b1d74694bf.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-5d/oria-public_hospital_district_no_1_of_king_county_washington_dba_valley_medical_cente-9b791__5d6224b1d74694bf.jsonl.gz",
-    "asset_sha256": "5d6224b1d74694bf8d3d4f0df03c3670c1c5fcfd49b546057f69f9b7988c70ad",
-    "published_at": "2026-11-15T17:37:19Z"
+    "release": "data-norm-4f",
+    "asset_name": "oria-public_hospital_district_no_1_of_king_county_washington_dba_valley_medical_cente-9b791__4ff45a6af16f39a1.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-4f/oria-public_hospital_district_no_1_of_king_county_washington_dba_valley_medical_cente-9b791__4ff45a6af16f39a1.jsonl.gz",
+    "asset_sha256": "4ff45a6af16f39a17bf2c9440a4e25debea7ac5adb3d8ca9a189a7a3ff9fc088",
+    "published_at": "2026-12-14T02:16:13Z"
   }
 }
