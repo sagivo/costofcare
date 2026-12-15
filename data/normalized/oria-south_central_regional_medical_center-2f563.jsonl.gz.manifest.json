@@ -5,7 +5,7 @@
   "source_url": "https://scrmc.com/price-transparency/646001540_south-central-regional-medical-center_standardcharges.csv",
   "source_sha256": "13e1aee633bacf846303017a8d505e9bf8e641451c4bb8d845511cae90899b6a",
   "download_bytes": 26759735,
-  "extracted_at": "2026-11-16T02:24:59Z",
+  "extracted_at": "2026-12-15T16:09:24Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 26759735,
+    "received": 26759735
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-south_central_regional_medical_center-2f563__cfc5bd9c316574da.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-cf/oria-south_central_regional_medical_center-2f563__cfc5bd9c316574da.jsonl.gz",
     "asset_sha256": "cfc5bd9c316574da3d4c800f66e832782cbcf002815b37b4fe9a6ca830324d70",
-    "published_at": "2026-11-16T02:29:38Z"
+    "published_at": "2026-12-15T16:13:59Z"
   }
 }

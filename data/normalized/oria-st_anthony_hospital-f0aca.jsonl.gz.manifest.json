@@ -5,7 +5,7 @@
   "source_url": "https://www.sahpendleton.org/content/dam/sahpendletonorg/financial-forms/mrf-json/930391614-1649276734_commonspirit-oregon_standardcharges.json",
   "source_sha256": "480079f4a5b12724c0b7a54381972aa101cd440645897d97e50650e6cf7d7fd4",
   "download_bytes": 14724429,
-  "extracted_at": "2026-11-16T02:24:36Z",
+  "extracted_at": "2026-12-15T16:09:07Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "chunked-framing",
+    "expected": null,
+    "received": 14724429
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-st_anthony_hospital-f0aca__74c732b7bd577573.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-74/oria-st_anthony_hospital-f0aca__74c732b7bd577573.jsonl.gz",
     "asset_sha256": "74c732b7bd5775734a9954c9567fb1a3d2b68212c29936a1ef42d1fe11ec4668",
-    "published_at": "2026-11-16T02:30:20Z"
+    "published_at": "2026-12-15T16:14:27Z"
   }
 }

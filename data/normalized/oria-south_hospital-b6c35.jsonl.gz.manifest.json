@@ -5,7 +5,7 @@
   "source_url": "https://uoflhealth.org/wp-content/uploads/2026/04/843178740_UofL-Health-South-Hospital_standardcharges.zip",
   "source_sha256": "e0062acbca13b7c07f514d1463c691c14787c53cb4f632cf6f1e14f7c2795d85",
   "download_bytes": 7263316,
-  "extracted_at": "2026-11-16T02:24:21Z",
+  "extracted_at": "2026-12-15T16:09:01Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 7263316,
+    "received": 7263316
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-south_hospital-b6c35__34dfa29c5004bdb0.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-34/oria-south_hospital-b6c35__34dfa29c5004bdb0.jsonl.gz",
     "asset_sha256": "34dfa29c5004bdb0110b6760dd08784a7f7aadf2d8cf8349feaada08fc93d56d",
-    "published_at": "2026-11-16T02:29:41Z"
+    "published_at": "2026-12-15T16:14:04Z"
   }
 }
