@@ -5,7 +5,7 @@
   "source_url": "https://stjosephbangor.org/CMS%20Files/010212435_st-joseph-hospital_standardcharges.csv",
   "source_sha256": "e6c92f6b857b1af59e0c6bbd70feede84c50d01d1b359e6dce2134a5db40f918",
   "download_bytes": 5505434,
-  "extracted_at": "2026-11-16T02:23:40Z",
+  "extracted_at": "2026-12-15T07:57:32Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 5505434,
+    "received": 5505434
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-st_joseph_hospital-16462__c4bf00cfcf51b85c.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-c4/oria-st_joseph_hospital-16462__c4bf00cfcf51b85c.jsonl.gz",
     "asset_sha256": "c4bf00cfcf51b85c7b780eff78fdd33eac927b955c704b257fcebdb4497416d9",
-    "published_at": "2026-11-16T02:30:34Z"
+    "published_at": "2026-12-15T07:58:17Z"
   }
 }

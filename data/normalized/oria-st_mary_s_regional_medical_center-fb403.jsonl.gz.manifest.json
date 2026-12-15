@@ -1,11 +1,11 @@
 {
   "parser_version": "row-preserving-1.3",
   "schema_version": "1.0.0",
-  "records": 244,
+  "records": 568,
   "source_url": "https://stmarysmaine.com/CMS%20Files/010211551_st-mary-_s-regional-medical-center_standardcharges.csv",
-  "source_sha256": "c31a8ff60c91fba33a8540fe9fe733dac24bcad899cc241eec60ebde1d8fab22",
-  "download_bytes": 5638882,
-  "extracted_at": "2026-11-16T02:23:40Z",
+  "source_sha256": "9fe8bec77566274196f91f9402fdae4dd317b6a34b7d2c77ecc73f99f44ca5fd",
+  "download_bytes": 13869718,
+  "extracted_at": "2026-12-15T07:57:34Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 13869718,
+    "received": 13869718
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -185,10 +190,10 @@
   "row_width_mismatch_records": 0,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-03",
-    "asset_name": "oria-st_mary_s_regional_medical_center-fb403__03e6a26c56ac829f.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-03/oria-st_mary_s_regional_medical_center-fb403__03e6a26c56ac829f.jsonl.gz",
-    "asset_sha256": "03e6a26c56ac829feaf932291761672c07e6298a5eb79c7259db4ea4bcecde23",
-    "published_at": "2026-11-16T02:30:49Z"
+    "release": "data-norm-49",
+    "asset_name": "oria-st_mary_s_regional_medical_center-fb403__49a87a625de858a5.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-49/oria-st_mary_s_regional_medical_center-fb403__49a87a625de858a5.jsonl.gz",
+    "asset_sha256": "49a87a625de858a5433ca5e42e4138a0611b3a2da59ee8d42caef33abcd32416",
+    "published_at": "2026-12-15T07:58:22Z"
   }
 }

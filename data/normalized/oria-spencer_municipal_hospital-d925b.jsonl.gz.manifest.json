@@ -5,7 +5,7 @@
   "source_url": "https://www.spencerhospital.org/webres/File/426005883_Spencer-Municipal-Hospital_standard_charges.csv",
   "source_sha256": "8cf620d91351094ab9bb3dc3ea579222bb8dbf1e8b8a97531ea0ab9c347d3aef",
   "download_bytes": 4056193,
-  "extracted_at": "2026-11-16T02:23:38Z",
+  "extracted_at": "2026-12-15T07:57:30Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 4056193,
+    "received": 4056193
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-spencer_municipal_hospital-d925b__21286cfe3f4703fa.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-21/oria-spencer_municipal_hospital-d925b__21286cfe3f4703fa.jsonl.gz",
     "asset_sha256": "21286cfe3f4703fabb74f1c2556b7e86c85019571a58b6b3e970271f2bc917b0",
-    "published_at": "2026-11-16T02:30:11Z"
+    "published_at": "2026-12-15T07:58:10Z"
   }
 }

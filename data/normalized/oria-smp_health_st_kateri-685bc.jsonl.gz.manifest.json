@@ -1,11 +1,11 @@
 {
   "parser_version": "row-preserving-1.3",
   "schema_version": "1.0.0",
-  "records": 266,
+  "records": 246,
   "source_url": "https://secure.claraprice.net/price-transparency/IIVO-1760710869693/machine-readable/450227391_smp-health---st-kateri_standardcharges.json",
-  "source_sha256": "f570986f029241cafd565479fea51cc4bb63bbf413e9439f64e25ee0c67b58e4",
-  "download_bytes": 2614303,
-  "extracted_at": "2026-11-16T02:23:34Z",
+  "source_sha256": "05cd817eabfc345ad8886a0960ee0d489838383863e111b66f764fc7d0ae56bb",
+  "download_bytes": 2471704,
+  "extracted_at": "2026-12-15T07:57:28Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 2471704,
+    "received": 2471704
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -185,10 +190,10 @@
   "row_width_mismatch_records": 0,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-97",
-    "asset_name": "oria-smp_health_st_kateri-685bc__978214a7eaa51e88.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-97/oria-smp_health_st_kateri-685bc__978214a7eaa51e88.jsonl.gz",
-    "asset_sha256": "978214a7eaa51e88c3485dbe24d73e67c0931080cead043d5cc126d2c63253e7",
-    "published_at": "2026-11-16T02:29:36Z"
+    "release": "data-norm-2e",
+    "asset_name": "oria-smp_health_st_kateri-685bc__2e1961a628f0191a.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-2e/oria-smp_health_st_kateri-685bc__2e1961a628f0191a.jsonl.gz",
+    "asset_sha256": "2e1961a628f0191abc2655af553e9f9be1dd943e1d98fc5cd672cbd2bc93a061",
+    "published_at": "2026-12-15T07:58:00Z"
   }
 }
