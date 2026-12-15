@@ -1,0 +1,25 @@
+{
+  "npi": "1619992690",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-15T08:58:00Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1619992690",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "JASON",
+      "last_name": "GANNON",
+      "primary_taxonomy": null,
+      "location": {
+        "address_1": "111 MULBERRY ST",
+        "city": "NEWARK",
+        "state": "NJ",
+        "postal_code": "071024008"
+      },
+      "last_updated": "2010-12-22"
+    }
+  ]
+}

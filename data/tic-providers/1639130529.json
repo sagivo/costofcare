@@ -1,0 +1,25 @@
+{
+  "npi": "1639130529",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-15T08:59:03Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1639130529",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "STEPHEN",
+      "last_name": "KRONENBERG",
+      "primary_taxonomy": "Ophthalmology",
+      "location": {
+        "address_1": "605 PARK AVE STE 1B",
+        "city": "NEW YORK",
+        "state": "NY",
+        "postal_code": "100657016"
+      },
+      "last_updated": "2025-11-20"
+    }
+  ]
+}

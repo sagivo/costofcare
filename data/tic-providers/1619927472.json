@@ -1,0 +1,25 @@
+{
+  "npi": "1619927472",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-15T08:57:50Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1619927472",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "ARTHUR",
+      "last_name": "VAYNER",
+      "primary_taxonomy": "Optometrist",
+      "location": {
+        "address_1": "187 AVENUE U",
+        "city": "BROOKLYN",
+        "state": "NY",
+        "postal_code": "112233741"
+      },
+      "last_updated": "2007-07-09"
+    }
+  ]
+}
