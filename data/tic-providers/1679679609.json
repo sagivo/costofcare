@@ -1,0 +1,25 @@
+{
+  "npi": "1679679609",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-16T20:27:33Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1679679609",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "DAVID",
+      "last_name": "ZWERDLING",
+      "primary_taxonomy": "Psychiatry & Neurology, Psychiatry",
+      "location": {
+        "address_1": "10112 KENSINGTON PKWY",
+        "city": "KENSINGTON",
+        "state": "MD",
+        "postal_code": "208953432"
+      },
+      "last_updated": "2022-08-02"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "npi": "1679824411",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-16T20:27:45Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1679824411",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "KELLEY",
+      "last_name": "FERGUSON",
+      "primary_taxonomy": "Counselor, Professional",
+      "location": {
+        "address_1": "970 RD 300 NW",
+        "city": "HAVRE",
+        "state": "MT",
+        "postal_code": "595013106"
+      },
+      "last_updated": "2012-09-19"
+    }
+  ]
+}

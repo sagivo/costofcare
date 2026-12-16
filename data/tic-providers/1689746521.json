@@ -1,0 +1,25 @@
+{
+  "npi": "1689746521",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-16T20:28:14Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1689746521",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "ROGER",
+      "last_name": "CHABOT",
+      "primary_taxonomy": "Social Worker, Clinical",
+      "location": {
+        "address_1": "1324 FRED SNOW RD",
+        "city": "BECKET",
+        "state": "MA",
+        "postal_code": "012239775"
+      },
+      "last_updated": "2024-01-26"
+    }
+  ]
+}

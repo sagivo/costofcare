@@ -1,0 +1,25 @@
+{
+  "npi": "1689728396",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-16T20:28:07Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1689728396",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "MARGARET",
+      "last_name": "KIMBALL",
+      "primary_taxonomy": "Counselor, Mental Health",
+      "location": {
+        "address_1": "32 LINWOOD RD",
+        "city": "FREEPORT",
+        "state": "ME",
+        "postal_code": "040321132"
+      },
+      "last_updated": "2020-08-31"
+    }
+  ]
+}
