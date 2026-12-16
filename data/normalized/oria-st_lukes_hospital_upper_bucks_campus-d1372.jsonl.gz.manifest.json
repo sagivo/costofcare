@@ -2,10 +2,10 @@
   "parser_version": "row-preserving-1.3",
   "schema_version": "1.0.0",
   "records": 4616,
-  "source_url": "https://www.slhn.org/-/media/sluhn/billing/pdf/standard-charges/23-1352203_stlukeshospitalupperbuckscampus_standardcharges.ashx",
+  "source_url": "https://www.slhn.org/-/media/sluhn/billing/files/standard-charges/23-1352203_stlukeshospitalupperbuckscampus_standardcharges.ashx",
   "source_sha256": "dcc97c8fb345e9b099841b5a82ec7aaa21ca5663b404391aaec5e4eb86603ee8",
   "download_bytes": 301980962,
-  "extracted_at": "2026-11-16T20:46:11Z",
+  "extracted_at": "2026-12-16T10:00:43Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 301980962,
+    "received": 301980962
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -185,10 +190,10 @@
   "row_width_mismatch_records": 0,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-ef",
-    "asset_name": "oria-st_lukes_hospital_upper_bucks_campus-d1372__efada6d7b6e545d6.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-ef/oria-st_lukes_hospital_upper_bucks_campus-d1372__efada6d7b6e545d6.jsonl.gz",
-    "asset_sha256": "efada6d7b6e545d6b5ded988059e3114820a2066441a06f216f5d3abfaf8dd79",
-    "published_at": "2026-11-16T20:52:23Z"
+    "release": "data-norm-39",
+    "asset_name": "oria-st_lukes_hospital_upper_bucks_campus-d1372__3993def76b1d1d62.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-39/oria-st_lukes_hospital_upper_bucks_campus-d1372__3993def76b1d1d62.jsonl.gz",
+    "asset_sha256": "3993def76b1d1d62a55670f95bd5acede816e04e430e2b8b1b4bc64cff512b6b",
+    "published_at": "2026-12-16T10:04:12Z"
   }
 }

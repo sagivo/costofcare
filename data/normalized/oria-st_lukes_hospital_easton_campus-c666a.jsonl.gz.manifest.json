@@ -2,10 +2,10 @@
   "parser_version": "row-preserving-1.3",
   "schema_version": "1.0.0",
   "records": 3794,
-  "source_url": "https://www.slhn.org/-/media/sluhn/billing/pdf/standard-charges/84-4475996_stlukeshospitaleastoncampus_standardcharges.ashx",
+  "source_url": "https://www.slhn.org/-/media/sluhn/billing/files/standard-charges/84-4475996_stlukeshospitaleastoncampus_standardcharges.ashx",
   "source_sha256": "286da94b49646f1fbab79674e00a93c068f191c4042a2b89ae4b06443bd3fa83",
   "download_bytes": 242593926,
-  "extracted_at": "2026-11-16T20:44:10Z",
+  "extracted_at": "2026-12-16T09:58:56Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 242593926,
+    "received": 242593926
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -185,10 +190,10 @@
   "row_width_mismatch_records": 0,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-4a",
-    "asset_name": "oria-st_lukes_hospital_easton_campus-c666a__4a7d176da83067a7.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-4a/oria-st_lukes_hospital_easton_campus-c666a__4a7d176da83067a7.jsonl.gz",
-    "asset_sha256": "4a7d176da83067a7a9623210bf487bd712626559a8ec312caba1e9d13a75c1fa",
-    "published_at": "2026-11-16T20:52:15Z"
+    "release": "data-norm-6f",
+    "asset_name": "oria-st_lukes_hospital_easton_campus-c666a__6f28408355e6c0c1.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-6f/oria-st_lukes_hospital_easton_campus-c666a__6f28408355e6c0c1.jsonl.gz",
+    "asset_sha256": "6f28408355e6c0c16b4244d78042a481c7a9d8ea791c875ca8af76f0a9b86f29",
+    "published_at": "2026-12-16T10:03:59Z"
   }
 }
