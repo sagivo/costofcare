@@ -1,0 +1,25 @@
+{
+  "npi": "1659394294",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-16T05:15:00Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1659394294",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "STEVEN",
+      "last_name": "KANE",
+      "primary_taxonomy": "Ophthalmology",
+      "location": {
+        "address_1": "635 W 165TH ST",
+        "city": "NEW YORK",
+        "state": "NY",
+        "postal_code": "100323724"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "npi": "1659488419",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-16T05:15:18Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1659488419",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "MARY",
+      "last_name": "BEEGLE",
+      "primary_taxonomy": "Psychiatry & Neurology, Psychiatry",
+      "location": {
+        "address_1": "119 EAST 4TH STREET",
+        "city": "SEDALIA",
+        "state": "MO",
+        "postal_code": "65301"
+      },
+      "last_updated": "2023-11-29"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "npi": "1649225236",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-16T05:14:12Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1649225236",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "ARTURO",
+      "last_name": "MARRERO-FIGARELLA",
+      "primary_taxonomy": "Psychiatry & Neurology, Psychiatry",
+      "location": {
+        "address_1": "60 2ND ST",
+        "city": "HACKENSACK",
+        "state": "NJ",
+        "postal_code": "076012050"
+      },
+      "last_updated": "2017-02-16"
+    }
+  ]
+}

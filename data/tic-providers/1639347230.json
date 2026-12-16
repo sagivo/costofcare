@@ -1,0 +1,25 @@
+{
+  "npi": "1639347230",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-16T05:13:55Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1639347230",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "SUSAN",
+      "last_name": "GRANT",
+      "primary_taxonomy": "Marriage & Family Therapist",
+      "location": {
+        "address_1": "423 F ST STE 205",
+        "city": "DAVIS",
+        "state": "CA",
+        "postal_code": "956164144"
+      },
+      "last_updated": "2008-02-15"
+    }
+  ]
+}

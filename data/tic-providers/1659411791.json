@@ -1,0 +1,25 @@
+{
+  "npi": "1659411791",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-16T05:15:02Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1659411791",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "ANIA",
+      "last_name": "SMALL",
+      "primary_taxonomy": "Psychologist",
+      "location": {
+        "address_1": "5 RANDAL RD.",
+        "city": "SO FREEPORT",
+        "state": "ME",
+        "postal_code": "04078"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "npi": "1659498202",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-16T05:15:19Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1659498202",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "GERALYN",
+      "last_name": "CLEARY",
+      "primary_taxonomy": "Nurse Practitioner, Pediatrics",
+      "location": {
+        "address_1": "26901 76TH AVE",
+        "city": "NEW HYDE PARK",
+        "state": "NY",
+        "postal_code": "110401433"
+      },
+      "last_updated": "2023-11-09"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "npi": "1639612237",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-16T05:14:05Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1639612237",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "DEBRA",
+      "last_name": "MCCLINTOCK",
+      "primary_taxonomy": "Social Worker, Clinical",
+      "location": {
+        "address_1": "48575 267TH ST",
+        "city": "VALLEY SPRINGS",
+        "state": "SD",
+        "postal_code": "57068"
+      },
+      "last_updated": "2021-06-08"
+    }
+  ]
+}
