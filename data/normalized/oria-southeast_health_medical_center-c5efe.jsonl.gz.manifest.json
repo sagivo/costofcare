@@ -5,7 +5,7 @@
   "source_url": "https://www.southeasthealth.org/wp-content/uploads/636004476_Southeast-Health-Medical-Center-_standardcharges.csv",
   "source_sha256": "fc4d16bceb8ad3cac696ecd06b35980f8146670ae2e3fb1e5d864a1851f5b3b6",
   "download_bytes": 47776240,
-  "extracted_at": "2026-11-16T20:41:30Z",
+  "extracted_at": "2026-12-16T04:53:25Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 47776240,
+    "received": 47776240
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-southeast_health_medical_center-c5efe__8a10964e37cc2c3b.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-8a/oria-southeast_health_medical_center-c5efe__8a10964e37cc2c3b.jsonl.gz",
     "asset_sha256": "8a10964e37cc2c3b5be4e9e490ab1868f522e7d4141a1f7c1e80566a15d9848e",
-    "published_at": "2026-11-16T20:51:11Z"
+    "published_at": "2026-12-16T04:54:07Z"
   }
 }

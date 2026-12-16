@@ -5,7 +5,7 @@
   "source_url": "https://singingriverhealthsystem.com/wp-content/uploads/851538878_Singing-River-Gulfport-_standardcharges.csv",
   "source_sha256": "2d140f8f8c0e582074604e849441429e7a69473278030ae9a76004a57412ac0f",
   "download_bytes": 74551339,
-  "extracted_at": "2026-11-16T20:41:53Z",
+  "extracted_at": "2026-12-16T04:53:34Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 74551339,
+    "received": 74551339
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-singing_river_gulfport-00fdc__0eb8a70088d432b4.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-0e/oria-singing_river_gulfport-00fdc__0eb8a70088d432b4.jsonl.gz",
     "asset_sha256": "0eb8a70088d432b4aa3f89c1b3776a9ed55d0542fa3d6ffd908ef9ef4239a7a4",
-    "published_at": "2026-11-16T20:50:49Z"
+    "published_at": "2026-12-16T04:54:03Z"
   }
 }

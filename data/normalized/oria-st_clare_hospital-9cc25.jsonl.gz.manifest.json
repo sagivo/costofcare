@@ -5,7 +5,7 @@
   "source_url": "https://www.vmfh.org/content/dam/vmfhorg/documents/price-transparency/911487485-1689672693_saint-clare-hospital_standardcharges.json",
   "source_sha256": "4d0732d3f13473b083ed7e49e12278c4056ab6d3668958a3e9a350d371c4228d",
   "download_bytes": 58447839,
-  "extracted_at": "2026-11-16T20:41:38Z",
+  "extracted_at": "2026-12-16T04:53:25Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "chunked-framing",
+    "expected": null,
+    "received": 58447839
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-st_clare_hospital-9cc25__946f986a08303519.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-94/oria-st_clare_hospital-9cc25__946f986a08303519.jsonl.gz",
     "asset_sha256": "946f986a08303519b6941082a5a1f798fd7ce28c1bcc8093c2bf117c0779b7d1",
-    "published_at": "2026-11-16T20:51:34Z"
+    "published_at": "2026-12-16T04:54:22Z"
   }
 }

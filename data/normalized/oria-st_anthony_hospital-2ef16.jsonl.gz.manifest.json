@@ -5,7 +5,7 @@
   "source_url": "https://www.vmfh.org/content/dam/vmfhorg/documents/price-transparency/383769889-1447406699_franciscan-health-system_standardcharges.json",
   "source_sha256": "c901b4a56b5af716ccb6c5a22592caf96db39890bd33c95db657ebb950fbf1d7",
   "download_bytes": 58409146,
-  "extracted_at": "2026-11-16T20:41:27Z",
+  "extracted_at": "2026-12-16T04:53:22Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "chunked-framing",
+    "expected": null,
+    "received": 58409146
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-st_anthony_hospital-2ef16__3e8a82e1d6270581.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-3e/oria-st_anthony_hospital-2ef16__3e8a82e1d6270581.jsonl.gz",
     "asset_sha256": "3e8a82e1d6270581f09376c7ed1f80f2cdf7b3f680d453a48f0654f834b18660",
-    "published_at": "2026-11-16T20:51:28Z"
+    "published_at": "2026-12-16T04:54:19Z"
   }
 }

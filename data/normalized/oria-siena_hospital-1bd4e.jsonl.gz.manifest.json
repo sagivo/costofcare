@@ -5,7 +5,7 @@
   "source_url": "https://www.commonspirit.org/content/dam/commonspiritorg/en/dhnev/celv/finance/price-transparency/941196203-1770626426_dignity-health_standardcharges.json",
   "source_sha256": "315371c1888b51fcaff25c99e75becb5af8b8da581c15a737de3f4f8b11f5500",
   "download_bytes": 56407603,
-  "extracted_at": "2026-11-16T20:41:27Z",
+  "extracted_at": "2026-12-16T04:53:21Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 56407603,
+    "received": 56407603
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-siena_hospital-1bd4e__2e63f0bb57c40c66.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-2e/oria-siena_hospital-1bd4e__2e63f0bb57c40c66.jsonl.gz",
     "asset_sha256": "2e63f0bb57c40c663b98b0054d7eafee0f634cc39a729ada417888dc606ea095",
-    "published_at": "2026-11-16T20:50:44Z"
+    "published_at": "2026-12-16T04:53:58Z"
   }
 }
