@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-16T04:55:06.263524+00:00",
+  "generated_at": "2026-12-16T06:38:00.303325+00:00",
   "definition": "Measured pipeline coverage and structural QA, NOT independently verified price accuracy",
   "counts": {
     "attempted_registry_entries": 4049,
-    "successful_entries": 2786,
-    "distinct_successful_mrf_urls": 2786,
-    "extracted_within_24h": 2581,
-    "sources_over_365_days_old": 193,
+    "successful_entries": 2794,
+    "distinct_successful_mrf_urls": 2794,
+    "extracted_within_24h": 2610,
+    "sources_over_365_days_old": 183,
     "source_date_unparseable": 133,
-    "hospital_code_aggregates": 361250,
+    "hospital_code_aggregates": 362450,
     "row_preserving_records": 24239361
   },
   "quarantined": 8,
   "status_counts": {
-    "ok": 2793,
-    "failed": 792,
+    "ok": 2801,
+    "failed": 784,
     "no_target_codes": 464
   },
   "successful_entries_by_state": {
     "TX": 299,
     "WI": 94,
     "FL": 83,
-    "CA": 207,
+    "CA": 212,
     "IL": 101,
     "SC": 56,
     "PA": 142,
@@ -48,7 +48,7 @@
     "WA": 47,
     "WY": 11,
     "UT": 33,
-    "MO": 50,
+    "MO": 53,
     "DC": 3,
     "AZ": 50,
     "ME": 19,
@@ -75,174 +75,174 @@
     "DE": 6
   },
   "hospital_entries_per_code": {
-    "27130": 1688,
-    "27447": 1718,
-    "29827": 1712,
-    "29848": 1424,
-    "29881": 1785,
-    "30520": 1566,
-    "42820": 1477,
-    "47562": 1868,
-    "49505": 1878,
-    "52353": 1525,
-    "58150": 1291,
-    "59400": 1048,
-    "59410": 1011,
-    "59510": 999,
-    "59515": 1008,
-    "64721": 1839,
-    "66984": 1497,
-    "69436": 1544,
-    "88112": 2316,
-    "88175": 1828,
-    "90471": 2445,
-    "90834": 1678,
-    "90837": 1674,
-    "92004": 1079,
-    "92014": 1054,
-    "92134": 1143,
-    "92557": 1295,
-    "93000": 1151,
-    "93015": 930,
-    "95810": 1954,
-    "97110": 2539,
-    "97161": 2508,
-    "97530": 2528,
-    "99223": 1259,
-    "99232": 1269,
-    "E0601": 450,
-    "19083": 2066,
-    "20610": 2512,
-    "36415": 2536,
-    "62323": 2092,
-    "64483": 2056,
-    "70450": 2559,
-    "70460": 2492,
-    "70486": 2535,
-    "70491": 2536,
-    "70544": 2416,
-    "70551": 2472,
-    "70552": 2342,
-    "70553": 2471,
-    "71250": 2542,
-    "71275": 2526,
-    "72125": 2538,
-    "72131": 2532,
-    "72141": 2462,
-    "72146": 2464,
-    "72148": 2476,
-    "72149": 2317,
-    "72156": 2445,
-    "72158": 2457,
-    "73218": 2349,
-    "73221": 2402,
-    "73222": 2226,
-    "73700": 2482,
-    "73718": 2374,
-    "73721": 2400,
-    "73722": 2185,
-    "73723": 2351,
-    "74150": 2530,
-    "74160": 2509,
-    "74176": 2546,
-    "76536": 2539,
-    "76642": 2332,
-    "76700": 2572,
-    "76805": 2387,
-    "77065": 2136,
-    "77066": 2195,
-    "77067": 2267,
-    "78452": 2267,
-    "78815": 1780,
-    "80069": 2529,
-    "80074": 2496,
-    "82306": 2574,
-    "82947": 2554,
-    "83718": 2391,
-    "83735": 2587,
-    "84132": 2574,
-    "84295": 2560,
-    "84478": 2548,
-    "84520": 2553,
-    "85610": 2606,
-    "86580": 2069,
-    "87491": 2497,
-    "87591": 2480,
-    "87635": 2477,
-    "87804": 2179,
-    "93306": 2492,
-    "93970": 2537,
-    "93971": 2511,
-    "93978": 2130,
-    "94010": 2417,
-    "94640": 2493,
-    "11042": 2437,
-    "12001": 2375,
-    "43235": 2129,
-    "43239": 2144,
-    "43249": 1933,
-    "45378": 2105,
-    "45380": 2100,
-    "45384": 1811,
-    "45385": 2090,
-    "55700": 1645,
-    "59025": 2045,
-    "71045": 2587,
-    "71046": 2588,
-    "71260": 2537,
-    "74177": 2551,
-    "76775": 2431,
-    "76830": 2504,
-    "76856": 2541,
-    "77014": 1225,
-    "77063": 2113,
-    "77080": 2327,
-    "77385": 1196,
-    "80048": 2590,
-    "80053": 2597,
-    "80061": 2587,
-    "80076": 2582,
-    "81001": 2543,
-    "81002": 2165,
-    "82310": 2540,
-    "82565": 2562,
-    "82607": 2570,
-    "82728": 2569,
-    "83036": 2604,
-    "84100": 2574,
-    "84153": 2554,
-    "84439": 2579,
-    "84443": 2599,
-    "84550": 2561,
-    "85025": 2584,
-    "85027": 2525,
-    "85652": 2230,
-    "86140": 2565,
-    "87086": 2500,
-    "88305": 2488,
-    "90686": 1516,
-    "90791": 1639,
-    "93303": 1710,
-    "93880": 2515,
-    "96372": 2532,
-    "96413": 2133,
-    "99202": 1927,
-    "99203": 1933,
-    "99204": 1973,
-    "99205": 1943,
-    "99212": 2031,
-    "99213": 2064,
-    "99214": 2062,
-    "99215": 2008,
-    "99281": 2413,
-    "99282": 2424,
-    "99283": 2432,
-    "99284": 2434,
-    "99285": 2437,
-    "99385": 1161,
-    "99395": 1158,
-    "G0121": 1692,
-    "G0439": 1126
+    "27130": 1691,
+    "27447": 1720,
+    "29827": 1715,
+    "29848": 1428,
+    "29881": 1789,
+    "30520": 1570,
+    "42820": 1479,
+    "47562": 1873,
+    "49505": 1884,
+    "52353": 1529,
+    "58150": 1294,
+    "59400": 1052,
+    "59410": 1015,
+    "59510": 1003,
+    "59515": 1012,
+    "64721": 1845,
+    "66984": 1502,
+    "69436": 1546,
+    "88112": 2325,
+    "88175": 1836,
+    "90471": 2455,
+    "90834": 1687,
+    "90837": 1682,
+    "92004": 1084,
+    "92014": 1059,
+    "92134": 1146,
+    "92557": 1299,
+    "93000": 1155,
+    "93015": 934,
+    "95810": 1959,
+    "97110": 2550,
+    "97161": 2517,
+    "97530": 2538,
+    "99223": 1261,
+    "99232": 1271,
+    "E0601": 451,
+    "19083": 2072,
+    "20610": 2519,
+    "36415": 2548,
+    "62323": 2100,
+    "64483": 2064,
+    "70450": 2567,
+    "70460": 2500,
+    "70486": 2543,
+    "70491": 2544,
+    "70544": 2424,
+    "70551": 2480,
+    "70552": 2349,
+    "70553": 2479,
+    "71250": 2550,
+    "71275": 2534,
+    "72125": 2546,
+    "72131": 2540,
+    "72141": 2470,
+    "72146": 2472,
+    "72148": 2484,
+    "72149": 2324,
+    "72156": 2453,
+    "72158": 2465,
+    "73218": 2357,
+    "73221": 2409,
+    "73222": 2231,
+    "73700": 2490,
+    "73718": 2382,
+    "73721": 2408,
+    "73722": 2190,
+    "73723": 2359,
+    "74150": 2538,
+    "74160": 2517,
+    "74176": 2554,
+    "76536": 2547,
+    "76642": 2340,
+    "76700": 2580,
+    "76805": 2395,
+    "77065": 2144,
+    "77066": 2203,
+    "77067": 2275,
+    "78452": 2275,
+    "78815": 1785,
+    "80069": 2538,
+    "80074": 2505,
+    "82306": 2584,
+    "82947": 2564,
+    "83718": 2401,
+    "83735": 2597,
+    "84132": 2584,
+    "84295": 2570,
+    "84478": 2558,
+    "84520": 2563,
+    "85610": 2616,
+    "86580": 2078,
+    "87491": 2507,
+    "87591": 2490,
+    "87635": 2487,
+    "87804": 2182,
+    "93306": 2500,
+    "93970": 2545,
+    "93971": 2519,
+    "93978": 2138,
+    "94010": 2425,
+    "94640": 2503,
+    "11042": 2444,
+    "12001": 2384,
+    "43235": 2137,
+    "43239": 2152,
+    "43249": 1939,
+    "45378": 2113,
+    "45380": 2108,
+    "45384": 1817,
+    "45385": 2098,
+    "55700": 1642,
+    "59025": 2051,
+    "71045": 2596,
+    "71046": 2597,
+    "71260": 2545,
+    "74177": 2559,
+    "76775": 2439,
+    "76830": 2512,
+    "76856": 2549,
+    "77014": 1228,
+    "77063": 2121,
+    "77080": 2335,
+    "77385": 1190,
+    "80048": 2600,
+    "80053": 2607,
+    "80061": 2597,
+    "80076": 2592,
+    "81001": 2553,
+    "81002": 2173,
+    "82310": 2550,
+    "82565": 2572,
+    "82607": 2580,
+    "82728": 2579,
+    "83036": 2614,
+    "84100": 2584,
+    "84153": 2564,
+    "84439": 2589,
+    "84443": 2609,
+    "84550": 2571,
+    "85025": 2594,
+    "85027": 2535,
+    "85652": 2240,
+    "86140": 2575,
+    "87086": 2507,
+    "88305": 2497,
+    "90686": 1521,
+    "90791": 1647,
+    "93303": 1713,
+    "93880": 2523,
+    "96372": 2542,
+    "96413": 2141,
+    "99202": 1930,
+    "99203": 1939,
+    "99204": 1977,
+    "99205": 1947,
+    "99212": 2035,
+    "99213": 2068,
+    "99214": 2066,
+    "99215": 2011,
+    "99281": 2421,
+    "99282": 2432,
+    "99283": 2441,
+    "99284": 2443,
+    "99285": 2446,
+    "99385": 1166,
+    "99395": 1162,
+    "G0121": 1695,
+    "G0439": 1130
   },
   "qa_flags": [
     {
@@ -876,6 +876,60 @@
       "payer": "BCBS",
       "flag": "wide_payer_range_review",
       "ratio": 21868.0
+    },
+    {
+      "id": "oria-baycare_alliant_hospital-56f41",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
+      "id": "oria-baycare_alliant_hospital-56f41",
+      "code": "84132",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 250.94
+    },
+    {
+      "id": "oria-baycare_alliant_hospital-56f41",
+      "code": "84132",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 250.94
+    },
+    {
+      "id": "oria-baycare_alliant_hospital-56f41",
+      "code": "84132",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 254.26
+    },
+    {
+      "id": "oria-baycare_alliant_hospital-56f41",
+      "code": "84132",
+      "payer": "avmed",
+      "flag": "wide_payer_range_review",
+      "ratio": 262.5
+    },
+    {
+      "id": "oria-baycare_alliant_hospital-56f41",
+      "code": "84132",
+      "payer": "evolutions",
+      "flag": "wide_payer_range_review",
+      "ratio": 334.3
+    },
+    {
+      "id": "oria-baycare_alliant_hospital-56f41",
+      "code": "84132",
+      "payer": "first health",
+      "flag": "wide_payer_range_review",
+      "ratio": 251.22
+    },
+    {
+      "id": "oria-baycare_alliant_hospital-56f41",
+      "code": "84132",
+      "payer": "multiplan",
+      "flag": "wide_payer_range_review",
+      "ratio": 249.38
     },
     {
       "id": "oria-mercyone_centerville_medical_center-739f2",
@@ -2606,6 +2660,307 @@
       "ratio": 369.94
     },
     {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "70450",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 116.05
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "70460",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.96
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "70486",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 151.29
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "70491",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.96
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "70544",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 174.94
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "70551",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.62
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "70552",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 109.04
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "70553",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.32
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "71045",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.9
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "71046",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.9
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "71250",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 150.17
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "71260",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 110.85
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "71275",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 184.25
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "72125",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 150.73
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "72131",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 150.17
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "72141",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 127.39
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "72146",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 130.44
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "72148",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 130.32
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "72149",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 108.71
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "72156",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 138.14
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "72158",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 137.98
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "73218",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 146.33
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "73221",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 137.17
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "73222",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.94
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "73700",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.86
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "73718",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 143.4
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "73721",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.1
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "73722",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.94
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "73723",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 137.73
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "74150",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 141.22
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "74160",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 119.67
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "74176",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.87
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "74177",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.88
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "76536",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 108.12
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "76642",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.9
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "76700",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 108.12
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "76775",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 108.12
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "76805",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 108.12
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "76830",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 108.12
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "76856",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 108.12
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "77080",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 108.12
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "78452",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.93
+    },
+    {
+      "id": "jefferson-einstein-philadelphia-hospital",
+      "code": "78815",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.93
+    },
+    {
       "id": "oria-anderson_hospital-e952f",
       "code": "36415",
       "payer": "UnitedHealthcare",
@@ -4330,10 +4685,99 @@
     },
     {
       "id": "oria-mease_countryside_hospital-1f23b",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
+      "id": "oria-mease_countryside_hospital-1f23b",
       "code": "36415",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
       "ratio": 2880.0
+    },
+    {
+      "id": "oria-mease_countryside_hospital-1f23b",
+      "code": "84132",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 430.92
+    },
+    {
+      "id": "oria-mease_countryside_hospital-1f23b",
+      "code": "84132",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 251.22
+    },
+    {
+      "id": "oria-mease_countryside_hospital-1f23b",
+      "code": "84132",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 441.12
+    },
+    {
+      "id": "oria-mease_countryside_hospital-1f23b",
+      "code": "84132",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 409.46
+    },
+    {
+      "id": "oria-mease_countryside_hospital-1f23b",
+      "code": "84132",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 399.0
+    },
+    {
+      "id": "oria-mease_countryside_hospital-1f23b",
+      "code": "84132",
+      "payer": "Molina",
+      "flag": "wide_payer_range_review",
+      "ratio": 262.0
+    },
+    {
+      "id": "oria-mease_countryside_hospital-1f23b",
+      "code": "84132",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 443.33
+    },
+    {
+      "id": "oria-mease_countryside_hospital-1f23b",
+      "code": "84132",
+      "payer": "avmed",
+      "flag": "wide_payer_range_review",
+      "ratio": 415.62
+    },
+    {
+      "id": "oria-mease_countryside_hospital-1f23b",
+      "code": "84132",
+      "payer": "evolutions",
+      "flag": "wide_payer_range_review",
+      "ratio": 374.82
+    },
+    {
+      "id": "oria-mease_countryside_hospital-1f23b",
+      "code": "84132",
+      "payer": "first health",
+      "flag": "wide_payer_range_review",
+      "ratio": 251.22
+    },
+    {
+      "id": "oria-mease_countryside_hospital-1f23b",
+      "code": "84132",
+      "payer": "multiplan",
+      "flag": "wide_payer_range_review",
+      "ratio": 249.38
+    },
+    {
+      "id": "oria-mease_countryside_hospital-1f23b",
+      "code": "88112",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 171.37
     },
     {
       "id": "intermountain-health-alta-view-hospital",
@@ -12745,10 +13189,120 @@
     },
     {
       "id": "oria-morton_plant_hospital-d6ae3",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
+      "id": "oria-morton_plant_hospital-d6ae3",
+      "code": "12001",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 116.98
+    },
+    {
+      "id": "oria-morton_plant_hospital-d6ae3",
       "code": "36415",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
       "ratio": 2880.0
+    },
+    {
+      "id": "oria-morton_plant_hospital-d6ae3",
+      "code": "83735",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 106.74
+    },
+    {
+      "id": "oria-morton_plant_hospital-d6ae3",
+      "code": "83735",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 114.2
+    },
+    {
+      "id": "oria-morton_plant_hospital-d6ae3",
+      "code": "83735",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 104.67
+    },
+    {
+      "id": "oria-morton_plant_hospital-d6ae3",
+      "code": "83735",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 106.25
+    },
+    {
+      "id": "oria-morton_plant_hospital-d6ae3",
+      "code": "83735",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 110.87
+    },
+    {
+      "id": "oria-morton_plant_hospital-d6ae3",
+      "code": "83735",
+      "payer": "avmed",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.41
+    },
+    {
+      "id": "oria-morton_plant_hospital-d6ae3",
+      "code": "84132",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 106.66
+    },
+    {
+      "id": "oria-morton_plant_hospital-d6ae3",
+      "code": "84132",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.84
+    },
+    {
+      "id": "oria-morton_plant_hospital-d6ae3",
+      "code": "84132",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 104.23
+    },
+    {
+      "id": "oria-morton_plant_hospital-d6ae3",
+      "code": "84132",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.0
+    },
+    {
+      "id": "oria-morton_plant_hospital-d6ae3",
+      "code": "84132",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 110.83
+    },
+    {
+      "id": "oria-morton_plant_hospital-d6ae3",
+      "code": "84132",
+      "payer": "avmed",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.31
+    },
+    {
+      "id": "oria-morton_plant_hospital-d6ae3",
+      "code": "88112",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 171.37
+    },
+    {
+      "id": "oria-morton_plant_hospital-d6ae3",
+      "code": "92557",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 128.46
     },
     {
       "id": "oria-aspirus_wisconsin_rapids_hospital-b7f22",
@@ -20023,10 +20577,141 @@
     },
     {
       "id": "oria-st_joseph_s_hospital_behavioral-36262",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
+      "id": "oria-st_joseph_s_hospital_behavioral-36262",
+      "code": "12001",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 116.98
+    },
+    {
+      "id": "oria-st_joseph_s_hospital_behavioral-36262",
       "code": "36415",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
       "ratio": 2880.0
+    },
+    {
+      "id": "oria-st_joseph_s_hospital_behavioral-36262",
+      "code": "83735",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 106.74
+    },
+    {
+      "id": "oria-st_joseph_s_hospital_behavioral-36262",
+      "code": "83735",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 114.2
+    },
+    {
+      "id": "oria-st_joseph_s_hospital_behavioral-36262",
+      "code": "83735",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 104.67
+    },
+    {
+      "id": "oria-st_joseph_s_hospital_behavioral-36262",
+      "code": "83735",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 106.25
+    },
+    {
+      "id": "oria-st_joseph_s_hospital_behavioral-36262",
+      "code": "83735",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 110.87
+    },
+    {
+      "id": "oria-st_joseph_s_hospital_behavioral-36262",
+      "code": "83735",
+      "payer": "avmed",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.41
+    },
+    {
+      "id": "oria-st_joseph_s_hospital_behavioral-36262",
+      "code": "84132",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 106.66
+    },
+    {
+      "id": "oria-st_joseph_s_hospital_behavioral-36262",
+      "code": "84132",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.84
+    },
+    {
+      "id": "oria-st_joseph_s_hospital_behavioral-36262",
+      "code": "84132",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 104.23
+    },
+    {
+      "id": "oria-st_joseph_s_hospital_behavioral-36262",
+      "code": "84132",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.0
+    },
+    {
+      "id": "oria-st_joseph_s_hospital_behavioral-36262",
+      "code": "84132",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 110.83
+    },
+    {
+      "id": "oria-st_joseph_s_hospital_behavioral-36262",
+      "code": "84132",
+      "payer": "avmed",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.31
+    },
+    {
+      "id": "oria-st_joseph_s_hospital_behavioral-36262",
+      "code": "88112",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 179.48
+    },
+    {
+      "id": "oria-st_joseph_s_hospital_behavioral-36262",
+      "code": "88112",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 355.82
+    },
+    {
+      "id": "oria-st_joseph_s_hospital_behavioral-36262",
+      "code": "88112",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 874.0
+    },
+    {
+      "id": "oria-st_joseph_s_hospital_behavioral-36262",
+      "code": "88112",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.79
+    },
+    {
+      "id": "oria-st_joseph_s_hospital_behavioral-36262",
+      "code": "92557",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 186.04
     },
     {
       "id": "oria-jefferson_memorial_hospital-5e717",
@@ -34803,10 +35488,260 @@
     },
     {
       "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
       "code": "36415",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
       "ratio": 2880.0
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "80048",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 143.57
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "80048",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 153.25
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "80048",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.21
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "80048",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.18
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "80048",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 149.23
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "80048",
+      "payer": "avmed",
+      "flag": "wide_payer_range_review",
+      "ratio": 136.7
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "80048",
+      "payer": "evolutions",
+      "flag": "wide_payer_range_review",
+      "ratio": 127.81
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "83735",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 114.75
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "83735",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 123.59
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "83735",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.6
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "83735",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.33
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "83735",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 119.53
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "83735",
+      "payer": "avmed",
+      "flag": "wide_payer_range_review",
+      "ratio": 110.39
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "83735",
+      "payer": "evolutions",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.66
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "84100",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 482.76
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "84100",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 281.44
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "84100",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 494.19
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "84100",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 458.71
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "84100",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 447.0
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "84100",
+      "payer": "Molina",
+      "flag": "wide_payer_range_review",
+      "ratio": 293.53
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "84100",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 496.67
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "84100",
+      "payer": "avmed",
+      "flag": "wide_payer_range_review",
+      "ratio": 465.62
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "84100",
+      "payer": "evolutions",
+      "flag": "wide_payer_range_review",
+      "ratio": 419.91
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "84100",
+      "payer": "first health",
+      "flag": "wide_payer_range_review",
+      "ratio": 281.44
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "84100",
+      "payer": "multiplan",
+      "flag": "wide_payer_range_review",
+      "ratio": 279.38
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "84132",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 106.66
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "84132",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.84
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "84132",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 104.23
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "84132",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.0
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "84132",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 110.83
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "84132",
+      "payer": "avmed",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.31
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "88112",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 179.48
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "88112",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 355.82
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "88112",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 874.0
+    },
+    {
+      "id": "oria-baycare_hospital_wesley_chapel-5a31d",
+      "code": "88112",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.79
     },
     {
       "id": "oria-pershing_general_hospital-f305f",
@@ -43093,8 +44028,8 @@
     },
     {
       "id": "parkland-health-center",
-      "flag": "source_over_365_days_old",
-      "age_days": 366
+      "flag": "future_source_update_date",
+      "value": "2026-12-31"
     },
     {
       "id": "oria-west_holt_memorial_hospital-4d02b",
@@ -43573,6 +44508,125 @@
       "payer": "medica ubh (a)",
       "flag": "wide_payer_range_review",
       "ratio": 33978.0
+    },
+    {
+      "id": "oria-alameda_hospital-456ad",
+      "code": "12001",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 26505.0
+    },
+    {
+      "id": "oria-alameda_hospital-456ad",
+      "code": "12001",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 31908.0
+    },
+    {
+      "id": "oria-alameda_hospital-456ad",
+      "code": "12001",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 27654.0
+    },
+    {
+      "id": "oria-alameda_hospital-456ad",
+      "code": "20610",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 32395.0
+    },
+    {
+      "id": "oria-alameda_hospital-456ad",
+      "code": "20610",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 33799.0
+    },
+    {
+      "id": "oria-alameda_hospital-456ad",
+      "code": "43235",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 297814.0
+    },
+    {
+      "id": "oria-alameda_hospital-456ad",
+      "code": "43235",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 344183.0
+    },
+    {
+      "id": "oria-alameda_hospital-456ad",
+      "code": "43235",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 310721.0
+    },
+    {
+      "id": "oria-alameda_hospital-456ad",
+      "code": "43239",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 116404.0
+    },
+    {
+      "id": "oria-alameda_hospital-456ad",
+      "code": "43239",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 134528.0
+    },
+    {
+      "id": "oria-alameda_hospital-456ad",
+      "code": "43239",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 121449.0
+    },
+    {
+      "id": "oria-alameda_hospital-456ad",
+      "code": "45380",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 364592.0
+    },
+    {
+      "id": "oria-alameda_hospital-456ad",
+      "code": "45380",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 421358.0
+    },
+    {
+      "id": "oria-alameda_hospital-456ad",
+      "code": "45380",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 380393.0
+    },
+    {
+      "id": "oria-alameda_hospital-456ad",
+      "code": "62323",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 97022.0
+    },
+    {
+      "id": "oria-alameda_hospital-456ad",
+      "code": "62323",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 116800.0
+    },
+    {
+      "id": "oria-alameda_hospital-456ad",
+      "code": "62323",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 101226.0
     },
     {
       "id": "university-of-miami-hospital-clinics-bascom-palmer-eye-institute",
@@ -44787,7 +45841,140 @@
       "code": "36415",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
-      "ratio": 136.36
+      "ratio": 300.0
+    },
+    {
+      "id": "oria-hood_memorial_hospital-0d67d",
+      "code": "80048",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 106.38
+    },
+    {
+      "id": "oria-hood_memorial_hospital-0d67d",
+      "code": "80069",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 103.69
+    },
+    {
+      "id": "oria-hood_memorial_hospital-0d67d",
+      "code": "81001",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 283.91
+    },
+    {
+      "id": "oria-hood_memorial_hospital-0d67d",
+      "code": "82310",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 174.42
+    },
+    {
+      "id": "oria-hood_memorial_hospital-0d67d",
+      "code": "82565",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.78
+    },
+    {
+      "id": "oria-hood_memorial_hospital-0d67d",
+      "code": "82947",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 229.01
+    },
+    {
+      "id": "oria-hood_memorial_hospital-0d67d",
+      "code": "83735",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 134.33
+    },
+    {
+      "id": "oria-hood_memorial_hospital-0d67d",
+      "code": "84100",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 189.87
+    },
+    {
+      "id": "oria-hood_memorial_hospital-0d67d",
+      "code": "84132",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 189.08
+    },
+    {
+      "id": "oria-hood_memorial_hospital-0d67d",
+      "code": "84295",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 187.11
+    },
+    {
+      "id": "oria-hood_memorial_hospital-0d67d",
+      "code": "84478",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 156.79
+    },
+    {
+      "id": "oria-hood_memorial_hospital-0d67d",
+      "code": "84520",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 227.85
+    },
+    {
+      "id": "oria-hood_memorial_hospital-0d67d",
+      "code": "84550",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 199.12
+    },
+    {
+      "id": "oria-hood_memorial_hospital-0d67d",
+      "code": "85025",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 115.83
+    },
+    {
+      "id": "oria-hood_memorial_hospital-0d67d",
+      "code": "85027",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 139.1
+    },
+    {
+      "id": "oria-hood_memorial_hospital-0d67d",
+      "code": "85610",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 209.79
+    },
+    {
+      "id": "oria-hood_memorial_hospital-0d67d",
+      "code": "85652",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 333.33
+    },
+    {
+      "id": "oria-hood_memorial_hospital-0d67d",
+      "code": "86140",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 173.75
+    },
+    {
+      "id": "oria-hood_memorial_hospital-0d67d",
+      "code": "87086",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 111.52
     },
     {
       "id": "oria-brattleboro_memorial_hospital-cd2b6",
@@ -64534,6 +65721,34 @@
       "ratio": 142.27
     },
     {
+      "id": "oria-canonsburg_hospital-aa632",
+      "code": "42820",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 226.72
+    },
+    {
+      "id": "oria-canonsburg_hospital-aa632",
+      "code": "47562",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 100.53
+    },
+    {
+      "id": "oria-canonsburg_hospital-aa632",
+      "code": "49505",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 137.94
+    },
+    {
+      "id": "oria-canonsburg_hospital-aa632",
+      "code": "59025",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.79
+    },
+    {
       "id": "oria-conway_medical_center-9c565",
       "code": "12001",
       "payer": "Aetna",
@@ -66214,6 +67429,328 @@
     {
       "id": "mercy-hospital-perry-rhc-iii",
       "flag": "unresolved_geography"
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "11042",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 79341.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "11042",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 80767.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "11042",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 84267.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "12001",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 26037.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "12001",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 26505.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "12001",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 31908.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "12001",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 27654.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "20610",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 31823.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "20610",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 32395.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "20610",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 37439.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "20610",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 33799.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "30520",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 298757.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "30520",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 304127.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "30520",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 366124.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "30520",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 317307.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "43235",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 278693.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "43235",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 297814.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "43235",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 344183.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "43235",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 310721.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "43239",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 108930.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "43239",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 116404.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "43239",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 134528.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "43239",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 121449.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "45378",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 349796.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "45378",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 373796.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "45378",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 431995.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "45378",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 389995.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "45380",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 341183.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "45380",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 364592.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "45380",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 421358.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "45380",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 380393.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "45385",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 313892.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "45385",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 319534.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "45385",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 384671.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "45385",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 333382.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "62323",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 95309.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "62323",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 97022.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "62323",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 116800.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "62323",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 101226.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "64483",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 127294.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "64483",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 129582.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "64483",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 155998.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "64483",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 135198.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "64721",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 278597.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "64721",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 283605.0
+    },
+    {
+      "id": "oria-highland_hospital-f57a3",
+      "code": "64721",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 295896.0
     },
     {
       "id": "mercy-primary-care-1165-east-cherry",
@@ -73266,6 +74803,314 @@
       "age_days": 714
     },
     {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "70450",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 116.05
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "70460",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.62
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "70486",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 151.29
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "70491",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 106.44
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "70544",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.25
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "70551",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.88
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "70552",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 109.31
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "70553",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.66
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "71045",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.31
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "71046",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.31
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "71250",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 150.17
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "71260",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 111.12
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "71275",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 184.69
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "72125",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 150.73
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "72131",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 150.17
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "72141",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 127.61
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "72146",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 130.67
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "72148",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 130.55
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "72149",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 108.97
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "72156",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 138.48
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "72158",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 138.31
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "73218",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 146.59
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "73221",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 137.41
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "73222",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.52
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "73700",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 144.86
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "73718",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 143.66
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "73721",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.35
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "73722",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.52
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "73723",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 138.06
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "74150",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 141.22
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "74160",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 119.96
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "74176",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.46
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "74177",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.54
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "76536",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.52
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "76642",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.31
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "76700",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.52
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "76775",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.52
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "76805",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.52
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "76830",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.52
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "76856",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.52
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "77080",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.52
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "78452",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.54
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "78815",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.56
+    },
+    {
+      "id": "jefferson-einstein-montgomery-hospital",
+      "code": "99281",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 101.56
+    },
+    {
       "id": "jefferson-torresdale-hospital",
       "code": "36415",
       "payer": "BCBS",
@@ -73541,8 +75386,8 @@
     },
     {
       "id": "barnes-jewish-st-peters-hospital",
-      "flag": "source_over_365_days_old",
-      "age_days": 366
+      "flag": "future_source_update_date",
+      "value": "2026-12-31"
     },
     {
       "id": "oria-university_of_illinois_hospital_clinics-1dd2d",
@@ -73914,6 +75759,146 @@
       "payer": "BCBS",
       "flag": "wide_payer_range_review",
       "ratio": 24027.0
+    },
+    {
+      "id": "oria-san_leandro_hospital-a1597",
+      "code": "11042",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 80767.0
+    },
+    {
+      "id": "oria-san_leandro_hospital-a1597",
+      "code": "11042",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 84267.0
+    },
+    {
+      "id": "oria-san_leandro_hospital-a1597",
+      "code": "12001",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 26505.0
+    },
+    {
+      "id": "oria-san_leandro_hospital-a1597",
+      "code": "12001",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 31908.0
+    },
+    {
+      "id": "oria-san_leandro_hospital-a1597",
+      "code": "12001",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 27654.0
+    },
+    {
+      "id": "oria-san_leandro_hospital-a1597",
+      "code": "20610",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 32395.0
+    },
+    {
+      "id": "oria-san_leandro_hospital-a1597",
+      "code": "20610",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 37439.0
+    },
+    {
+      "id": "oria-san_leandro_hospital-a1597",
+      "code": "20610",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 33799.0
+    },
+    {
+      "id": "oria-san_leandro_hospital-a1597",
+      "code": "43235",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 297814.0
+    },
+    {
+      "id": "oria-san_leandro_hospital-a1597",
+      "code": "43235",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 344183.0
+    },
+    {
+      "id": "oria-san_leandro_hospital-a1597",
+      "code": "43235",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 310721.0
+    },
+    {
+      "id": "oria-san_leandro_hospital-a1597",
+      "code": "43239",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 116404.0
+    },
+    {
+      "id": "oria-san_leandro_hospital-a1597",
+      "code": "43239",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 134528.0
+    },
+    {
+      "id": "oria-san_leandro_hospital-a1597",
+      "code": "43239",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 121449.0
+    },
+    {
+      "id": "oria-san_leandro_hospital-a1597",
+      "code": "45380",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 364592.0
+    },
+    {
+      "id": "oria-san_leandro_hospital-a1597",
+      "code": "45380",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 421358.0
+    },
+    {
+      "id": "oria-san_leandro_hospital-a1597",
+      "code": "45380",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 380393.0
+    },
+    {
+      "id": "oria-san_leandro_hospital-a1597",
+      "code": "62323",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 97022.0
+    },
+    {
+      "id": "oria-san_leandro_hospital-a1597",
+      "code": "62323",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 112128.0
+    },
+    {
+      "id": "oria-san_leandro_hospital-a1597",
+      "code": "62323",
+      "payer": "Kaiser Permanente",
+      "flag": "wide_payer_range_review",
+      "ratio": 101226.0
     },
     {
       "id": "oria-penn_state_health_milton_s_hershey_medical_center-1f063",
@@ -77399,8 +79384,8 @@
     },
     {
       "id": "alton-memorial-hospital",
-      "flag": "source_over_365_days_old",
-      "age_days": 366
+      "flag": "future_source_update_date",
+      "value": "2026-12-31"
     },
     {
       "id": "wellstar-paulding-hospital",
@@ -109368,10 +111353,99 @@
     },
     {
       "id": "oria-mease_dunedin_hospital-ea47c",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
+      "id": "oria-mease_dunedin_hospital-ea47c",
       "code": "36415",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
       "ratio": 2880.0
+    },
+    {
+      "id": "oria-mease_dunedin_hospital-ea47c",
+      "code": "84132",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 430.92
+    },
+    {
+      "id": "oria-mease_dunedin_hospital-ea47c",
+      "code": "84132",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 251.22
+    },
+    {
+      "id": "oria-mease_dunedin_hospital-ea47c",
+      "code": "84132",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 441.12
+    },
+    {
+      "id": "oria-mease_dunedin_hospital-ea47c",
+      "code": "84132",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 409.46
+    },
+    {
+      "id": "oria-mease_dunedin_hospital-ea47c",
+      "code": "84132",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 399.0
+    },
+    {
+      "id": "oria-mease_dunedin_hospital-ea47c",
+      "code": "84132",
+      "payer": "Molina",
+      "flag": "wide_payer_range_review",
+      "ratio": 262.0
+    },
+    {
+      "id": "oria-mease_dunedin_hospital-ea47c",
+      "code": "84132",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 443.33
+    },
+    {
+      "id": "oria-mease_dunedin_hospital-ea47c",
+      "code": "84132",
+      "payer": "avmed",
+      "flag": "wide_payer_range_review",
+      "ratio": 415.62
+    },
+    {
+      "id": "oria-mease_dunedin_hospital-ea47c",
+      "code": "84132",
+      "payer": "evolutions",
+      "flag": "wide_payer_range_review",
+      "ratio": 374.82
+    },
+    {
+      "id": "oria-mease_dunedin_hospital-ea47c",
+      "code": "84132",
+      "payer": "first health",
+      "flag": "wide_payer_range_review",
+      "ratio": 251.22
+    },
+    {
+      "id": "oria-mease_dunedin_hospital-ea47c",
+      "code": "84132",
+      "payer": "multiplan",
+      "flag": "wide_payer_range_review",
+      "ratio": 249.38
+    },
+    {
+      "id": "oria-mease_dunedin_hospital-ea47c",
+      "code": "88112",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 171.37
     },
     {
       "id": "oria-comanche_county_hospital-222ad",
@@ -124632,8 +126706,8 @@
     },
     {
       "id": "progress-west-hospital",
-      "flag": "source_over_365_days_old",
-      "age_days": 366
+      "flag": "future_source_update_date",
+      "value": "2026-12-31"
     },
     {
       "id": "avon-hospital",
@@ -126336,8 +128410,8 @@
     },
     {
       "id": "parkland-health-center-bonne-terre",
-      "flag": "source_over_365_days_old",
-      "age_days": 366
+      "flag": "future_source_update_date",
+      "value": "2026-12-31"
     },
     {
       "id": "oregon-health-and-science-university",
@@ -126394,8 +128468,8 @@
     },
     {
       "id": "memorial-hospital-shiloh",
-      "flag": "source_over_365_days_old",
-      "age_days": 366
+      "flag": "future_source_update_date",
+      "value": "2026-12-31"
     },
     {
       "id": "oria-monterey_park_hospital-8faf5",
@@ -138647,6 +140721,11 @@
       "payer": "Medicaid",
       "flag": "wide_payer_range_review",
       "ratio": 110.3
+    },
+    {
+      "id": "christian-hospital",
+      "flag": "future_source_update_date",
+      "value": "2026-12-31"
     },
     {
       "id": "henry-ford-rochester-hospital",
@@ -157354,6 +159433,11 @@
       "ratio": 9652.0
     },
     {
+      "id": "northwest-healthcare",
+      "flag": "future_source_update_date",
+      "value": "2026-12-31"
+    },
+    {
       "id": "oria-hospital_for_special_surgery_brooklyn-92c09",
       "code": "94640",
       "payer": "BCBS",
@@ -158207,10 +160291,127 @@
     },
     {
       "id": "oria-south_florida_baptist_hospital-eb49e",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
+      "id": "oria-south_florida_baptist_hospital-eb49e",
       "code": "36415",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
       "ratio": 2880.0
+    },
+    {
+      "id": "oria-south_florida_baptist_hospital-eb49e",
+      "code": "83735",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 106.74
+    },
+    {
+      "id": "oria-south_florida_baptist_hospital-eb49e",
+      "code": "83735",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 114.2
+    },
+    {
+      "id": "oria-south_florida_baptist_hospital-eb49e",
+      "code": "83735",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 104.67
+    },
+    {
+      "id": "oria-south_florida_baptist_hospital-eb49e",
+      "code": "83735",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 106.25
+    },
+    {
+      "id": "oria-south_florida_baptist_hospital-eb49e",
+      "code": "83735",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 110.87
+    },
+    {
+      "id": "oria-south_florida_baptist_hospital-eb49e",
+      "code": "83735",
+      "payer": "avmed",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.41
+    },
+    {
+      "id": "oria-south_florida_baptist_hospital-eb49e",
+      "code": "84132",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 106.66
+    },
+    {
+      "id": "oria-south_florida_baptist_hospital-eb49e",
+      "code": "84132",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.84
+    },
+    {
+      "id": "oria-south_florida_baptist_hospital-eb49e",
+      "code": "84132",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 104.23
+    },
+    {
+      "id": "oria-south_florida_baptist_hospital-eb49e",
+      "code": "84132",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.0
+    },
+    {
+      "id": "oria-south_florida_baptist_hospital-eb49e",
+      "code": "84132",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 110.83
+    },
+    {
+      "id": "oria-south_florida_baptist_hospital-eb49e",
+      "code": "84132",
+      "payer": "avmed",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.31
+    },
+    {
+      "id": "oria-south_florida_baptist_hospital-eb49e",
+      "code": "88112",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 179.48
+    },
+    {
+      "id": "oria-south_florida_baptist_hospital-eb49e",
+      "code": "88112",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 355.82
+    },
+    {
+      "id": "oria-south_florida_baptist_hospital-eb49e",
+      "code": "88112",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 874.0
+    },
+    {
+      "id": "oria-south_florida_baptist_hospital-eb49e",
+      "code": "88112",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.79
     },
     {
       "id": "oria-pratt_regional_medical_center-d7e7e",
@@ -159410,7 +161611,7 @@
       "code": "99281",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
-      "ratio": 135.34
+      "ratio": 101.56
     },
     {
       "id": "temple-university-hospital-main-campus",
@@ -164734,10 +166935,127 @@
     },
     {
       "id": "oria-morton_plant_north_bay_hospital-109de",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
+      "id": "oria-morton_plant_north_bay_hospital-109de",
       "code": "36415",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
       "ratio": 2880.0
+    },
+    {
+      "id": "oria-morton_plant_north_bay_hospital-109de",
+      "code": "83735",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 106.74
+    },
+    {
+      "id": "oria-morton_plant_north_bay_hospital-109de",
+      "code": "83735",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 114.2
+    },
+    {
+      "id": "oria-morton_plant_north_bay_hospital-109de",
+      "code": "83735",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 104.67
+    },
+    {
+      "id": "oria-morton_plant_north_bay_hospital-109de",
+      "code": "83735",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 106.25
+    },
+    {
+      "id": "oria-morton_plant_north_bay_hospital-109de",
+      "code": "83735",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 110.87
+    },
+    {
+      "id": "oria-morton_plant_north_bay_hospital-109de",
+      "code": "83735",
+      "payer": "avmed",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.41
+    },
+    {
+      "id": "oria-morton_plant_north_bay_hospital-109de",
+      "code": "84132",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 106.66
+    },
+    {
+      "id": "oria-morton_plant_north_bay_hospital-109de",
+      "code": "84132",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.84
+    },
+    {
+      "id": "oria-morton_plant_north_bay_hospital-109de",
+      "code": "84132",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 104.23
+    },
+    {
+      "id": "oria-morton_plant_north_bay_hospital-109de",
+      "code": "84132",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 105.0
+    },
+    {
+      "id": "oria-morton_plant_north_bay_hospital-109de",
+      "code": "84132",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 110.83
+    },
+    {
+      "id": "oria-morton_plant_north_bay_hospital-109de",
+      "code": "84132",
+      "payer": "avmed",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.31
+    },
+    {
+      "id": "oria-morton_plant_north_bay_hospital-109de",
+      "code": "88112",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 179.48
+    },
+    {
+      "id": "oria-morton_plant_north_bay_hospital-109de",
+      "code": "88112",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 355.82
+    },
+    {
+      "id": "oria-morton_plant_north_bay_hospital-109de",
+      "code": "88112",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 874.0
+    },
+    {
+      "id": "oria-morton_plant_north_bay_hospital-109de",
+      "code": "88112",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.79
     },
     {
       "id": "oria-clarity_child_guidance_center-93dd7",
@@ -167046,10 +169364,246 @@
     },
     {
       "id": "oria-winter_haven_hospital-256c5",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "12001",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 116.98
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
       "code": "36415",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
       "ratio": 2880.0
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "59025",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 171.75
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "80048",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 143.57
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "80048",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 153.25
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "80048",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.21
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "80048",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 140.18
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "80048",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 149.23
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "80048",
+      "payer": "avmed",
+      "flag": "wide_payer_range_review",
+      "ratio": 136.7
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "80048",
+      "payer": "evolutions",
+      "flag": "wide_payer_range_review",
+      "ratio": 127.81
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "83735",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 114.75
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "83735",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 123.59
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "83735",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.6
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "83735",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 113.33
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "83735",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 119.53
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "83735",
+      "payer": "avmed",
+      "flag": "wide_payer_range_review",
+      "ratio": 110.39
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "83735",
+      "payer": "evolutions",
+      "flag": "wide_payer_range_review",
+      "ratio": 102.66
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "84100",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 482.76
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "84100",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 281.44
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "84100",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 494.19
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "84100",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 458.71
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "84100",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 447.0
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "84100",
+      "payer": "Molina",
+      "flag": "wide_payer_range_review",
+      "ratio": 293.53
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "84100",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 496.67
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "84100",
+      "payer": "avmed",
+      "flag": "wide_payer_range_review",
+      "ratio": 465.62
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "84100",
+      "payer": "evolutions",
+      "flag": "wide_payer_range_review",
+      "ratio": 419.91
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "84100",
+      "payer": "first health",
+      "flag": "wide_payer_range_review",
+      "ratio": 281.44
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "84100",
+      "payer": "florida hospital",
+      "flag": "wide_payer_range_review",
+      "ratio": 285.58
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "84100",
+      "payer": "multiplan",
+      "flag": "wide_payer_range_review",
+      "ratio": 283.81
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "88112",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 179.48
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "88112",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 355.82
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "88112",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 761.9
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "88112",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 175.79
+    },
+    {
+      "id": "oria-winter_haven_hospital-256c5",
+      "code": "99281",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 108.57
     },
     {
       "id": "oria-hunt_regional_healthcare-91af1",
@@ -175481,8 +178035,8 @@
     },
     {
       "id": "barnes-jewish-west-county-hospital",
-      "flag": "source_over_365_days_old",
-      "age_days": 366
+      "flag": "future_source_update_date",
+      "value": "2026-12-31"
     },
     {
       "id": "prisma-health-baptist-parkridge-hospital",
@@ -177374,8 +179928,8 @@
     },
     {
       "id": "memorial-hospital",
-      "flag": "source_over_365_days_old",
-      "age_days": 366
+      "flag": "future_source_update_date",
+      "value": "2026-12-31"
     },
     {
       "id": "oria-marshfield_medical_center_minocqua-b9f75",
@@ -181760,6 +184314,11 @@
       "ratio": 399.04
     },
     {
+      "id": "missouri-baptist-medical-center",
+      "flag": "future_source_update_date",
+      "value": "2026-12-31"
+    },
+    {
       "id": "oria-driscoll_children_s_hospital-03143",
       "flag": "source_over_365_days_old",
       "age_days": 436
@@ -181780,8 +184339,8 @@
     },
     {
       "id": "st-louis-childrens-hospital",
-      "flag": "source_over_365_days_old",
-      "age_days": 366
+      "flag": "future_source_update_date",
+      "value": "2026-12-31"
     },
     {
       "id": "mercy-pediatrics-sikeston",
@@ -187789,10 +190348,99 @@
     },
     {
       "id": "oria-bartow_regional_medical_center-4ce3b",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
+      "id": "oria-bartow_regional_medical_center-4ce3b",
       "code": "36415",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
       "ratio": 2880.0
+    },
+    {
+      "id": "oria-bartow_regional_medical_center-4ce3b",
+      "code": "84132",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 430.92
+    },
+    {
+      "id": "oria-bartow_regional_medical_center-4ce3b",
+      "code": "84132",
+      "payer": "Ambetter/Centene",
+      "flag": "wide_payer_range_review",
+      "ratio": 251.22
+    },
+    {
+      "id": "oria-bartow_regional_medical_center-4ce3b",
+      "code": "84132",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 441.12
+    },
+    {
+      "id": "oria-bartow_regional_medical_center-4ce3b",
+      "code": "84132",
+      "payer": "Cigna",
+      "flag": "wide_payer_range_review",
+      "ratio": 409.46
+    },
+    {
+      "id": "oria-bartow_regional_medical_center-4ce3b",
+      "code": "84132",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 399.0
+    },
+    {
+      "id": "oria-bartow_regional_medical_center-4ce3b",
+      "code": "84132",
+      "payer": "Molina",
+      "flag": "wide_payer_range_review",
+      "ratio": 262.0
+    },
+    {
+      "id": "oria-bartow_regional_medical_center-4ce3b",
+      "code": "84132",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 443.33
+    },
+    {
+      "id": "oria-bartow_regional_medical_center-4ce3b",
+      "code": "84132",
+      "payer": "avmed",
+      "flag": "wide_payer_range_review",
+      "ratio": 415.62
+    },
+    {
+      "id": "oria-bartow_regional_medical_center-4ce3b",
+      "code": "84132",
+      "payer": "evolutions",
+      "flag": "wide_payer_range_review",
+      "ratio": 374.82
+    },
+    {
+      "id": "oria-bartow_regional_medical_center-4ce3b",
+      "code": "84132",
+      "payer": "first health",
+      "flag": "wide_payer_range_review",
+      "ratio": 251.22
+    },
+    {
+      "id": "oria-bartow_regional_medical_center-4ce3b",
+      "code": "84132",
+      "payer": "multiplan",
+      "flag": "wide_payer_range_review",
+      "ratio": 249.38
+    },
+    {
+      "id": "oria-bartow_regional_medical_center-4ce3b",
+      "code": "88112",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 171.37
     },
     {
       "id": "oria-northern_inyo_healthcare_district_hospital-1f816",
@@ -189402,8 +192050,8 @@
     },
     {
       "id": "missouri-baptist-sullivan-hospital",
-      "flag": "source_over_365_days_old",
-      "age_days": 366
+      "flag": "future_source_update_date",
+      "value": "2026-12-31"
     },
     {
       "id": "scripps-memorial-hospital-la-jolla",
