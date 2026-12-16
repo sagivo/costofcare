@@ -5,7 +5,7 @@
   "source_url": "https://www.vmfh.org/content/dam/vmfhorg/documents/price-transparency/910565546-1518912609_commonspirit-washington-community-care_standardcharges.json",
   "source_sha256": "f9535de2c1690fc4966172675bdbf6e03b570d4d95c3c73c9b9e2c24afba0444",
   "download_bytes": 86478421,
-  "extracted_at": "2026-11-17T04:40:42Z",
+  "extracted_at": "2026-12-16T20:03:33Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "chunked-framing",
+    "expected": null,
+    "received": 86478421
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-st_michael_medical_center-c84f6__15fea49e32e84698.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-15/oria-st_michael_medical_center-c84f6__15fea49e32e84698.jsonl.gz",
     "asset_sha256": "15fea49e32e846988f2768fe2631394c7dac9c90e17862562fa2296dfc232613",
-    "published_at": "2026-11-17T04:52:35Z"
+    "published_at": "2026-12-16T20:04:39Z"
   }
 }

@@ -5,7 +5,7 @@
   "source_url": "https://res.cloudinary.com/dpmykpsih/raw/upload/unity-health-2024-site-471/media/r/e095f26cd5034d22b9124fc30dcecb5a/86-1835149_unity-health-newport_standardcharges.json",
   "source_sha256": "668ec14b2c662989699bf27cd4cbf49ccdcf171033de74d95cb18e0f0d72a21b",
   "download_bytes": 4061190,
-  "extracted_at": "2026-11-17T04:42:25Z",
+  "extracted_at": "2026-12-16T20:03:38Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 4061190,
+    "received": 4061190
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-unity_health_newport-0f331__6e7db0920a4899fa.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-6e/oria-unity_health_newport-0f331__6e7db0920a4899fa.jsonl.gz",
     "asset_sha256": "6e7db0920a4899fae63bad643561a6f94fdbaa71e8e8c2445526a315f7541fd4",
-    "published_at": "2026-11-17T04:54:08Z"
+    "published_at": "2026-12-16T20:05:14Z"
   }
 }

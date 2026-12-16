@@ -5,7 +5,7 @@
   "source_url": "https://hpt.trinity-health.org/150532254_st-josephs-hospital-health-center_standardcharges.zip",
   "source_sha256": "c421bd96e52ff44e2ca3f46fc20ef553b02134b5fc692bc03c9e3ca3ddec26b2",
   "download_bytes": 249256332,
-  "extracted_at": "2026-11-16T20:49:27Z",
+  "extracted_at": "2026-12-16T20:04:05Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 249256332,
+    "received": 249256332
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-st_josephs_hospital_health_center-058b2__4fa8bf71a37c5192.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-4f/oria-st_josephs_hospital_health_center-058b2__4fa8bf71a37c5192.jsonl.gz",
     "asset_sha256": "4fa8bf71a37c519290ffc346910156b929a4995a46fb674ca2b200e7422265b7",
-    "published_at": "2026-11-16T20:52:04Z"
+    "published_at": "2026-12-16T20:04:37Z"
   }
 }

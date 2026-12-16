@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:05:18.111527+00:00",
+  "generated_at": "2026-12-16T20:06:07.831281+00:00",
   "normalized_files": 2785,
   "quarantined": 8,
   "parser_versions": {
@@ -8,12 +8,12 @@
     "row-preserving-1.1": 1
   },
   "extraction_age_buckets": {
-    "1_to_7_days": 416,
-    "over_7_days": 2259,
-    "within_24h": 110
+    "1_to_7_days": 453,
+    "over_7_days": 2224,
+    "within_24h": 108
   },
   "failed_attempt_classes": {
-    "other": 86,
+    "other": 87,
     "strict_encoding": 6,
     "http_429": 1
   },
@@ -429,7 +429,7 @@
       "source_url": "https://clariti-health.com/csp/clariti/machinereadable/v2/352194353_United-Surgeons-LLC-DBA-Unity-Physicians-Hospital_standardcharges.csv",
       "normalized_sha256": "744adb36e5d978616e806a38b904f615eadfee20fb39103fa2e29d50f4f23c02",
       "summary_sha256": "b48310947eb0f2c5b8b0e17fd4505c2b5bf0fbe241add30233531b4980cc8d00",
-      "normalized_extracted_at": "2026-11-17T04:42:22Z",
+      "normalized_extracted_at": "2026-12-16T20:03:35Z",
       "summary_extracted_at": "2026-12-16T06:09:46Z"
     },
     {
@@ -695,7 +695,7 @@
       "source_url": "https://www.vmfh.org/content/dam/vmfhorg/documents/price-transparency/910565546-1518912609_commonspirit-washington-community-care_standardcharges.json",
       "normalized_sha256": "f9535de2c1690fc4966172675bdbf6e03b570d4d95c3c73c9b9e2c24afba0444",
       "summary_sha256": "b84acd78e6ab6cb2c53dfca1ea02aef731a7bd7faf67ecc43470a2a8f2468895",
-      "normalized_extracted_at": "2026-11-17T04:40:42Z",
+      "normalized_extracted_at": "2026-12-16T20:03:33Z",
       "summary_extracted_at": "2026-11-10T19:11:11Z"
     },
     {

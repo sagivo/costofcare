@@ -5,7 +5,7 @@
   "source_url": "https://www.uphealthsystem.com/docs/ahuphealthsystemlibraries/hcl/mrf2q26/800818718_marquette-general-hospital_standardcharges.csv.zip",
   "source_sha256": "72b1c9de29bd1bd573a99c3ed4eb795fa59614911db53d01c29540769661dd5a",
   "download_bytes": 577606,
-  "extracted_at": "2026-11-17T04:42:21Z",
+  "extracted_at": "2026-12-16T20:03:34Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 577606,
+    "received": 577606
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-up_health_system_marquette-8a894__ecdeeba7a530cea5.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-ec/oria-up_health_system_marquette-8a894__ecdeeba7a530cea5.jsonl.gz",
     "asset_sha256": "ecdeeba7a530cea5a2cf514500116b18c06f64908d05e5dcfca730a4079c3af9",
-    "published_at": "2026-11-17T04:54:22Z"
+    "published_at": "2026-12-16T20:05:23Z"
   }
 }

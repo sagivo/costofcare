@@ -5,7 +5,7 @@
   "source_url": "https://res.cloudinary.com/dpmykpsih/raw/upload/truman-site-261/media/r/471b029825b64d489708b1b753dd75ed/440661018_university-health-truman-medical-center_standardcharges.csv",
   "source_sha256": "b4b5655343b194eb93bbfd2a26f3738cb76e525ada54b5bbef4e1d8f64da3f8d",
   "download_bytes": 8999676,
-  "extracted_at": "2026-11-17T04:42:45Z",
+  "extracted_at": "2026-12-16T20:04:06Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 8999676,
+    "received": 8999676
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-university_health_truman_medical_center-2fb10__45b5768fe3370fae.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-45/oria-university_health_truman_medical_center-2fb10__45b5768fe3370fae.jsonl.gz",
     "asset_sha256": "45b5768fe3370fae18e0176711eac9e8a8cf821fc3869611de97442a03730e12",
-    "published_at": "2026-11-17T04:54:14Z"
+    "published_at": "2026-12-16T20:05:19Z"
   }
 }

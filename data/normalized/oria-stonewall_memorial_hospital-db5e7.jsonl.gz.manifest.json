@@ -5,7 +5,7 @@
   "source_url": "https://stonewallhospital.slicedhealth.io/pricer/20-5091203-1083612121_StonewallMemorialHospital_standardcharges.CSV",
   "source_sha256": "ccb851c88f9916c8c12d79f59d2f18aad0e72d6653f92330f2f46e5274239f77",
   "download_bytes": 7584476,
-  "extracted_at": "2026-11-17T04:42:40Z",
+  "extracted_at": "2026-12-16T20:04:02Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 7584476,
+    "received": 7584476
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-stonewall_memorial_hospital-db5e7__250197524a181853.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-25/oria-stonewall_memorial_hospital-db5e7__250197524a181853.jsonl.gz",
     "asset_sha256": "250197524a181853b00942e3d606008f88c174167c5cfe2061cbf648b4862ec5",
-    "published_at": "2026-11-17T04:52:42Z"
+    "published_at": "2026-12-16T20:04:45Z"
   }
 }
