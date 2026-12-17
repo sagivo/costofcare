@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-17T17:04:19.018657+00:00",
+  "generated_at": "2026-12-17T17:38:31.547431+00:00",
   "definition": "Measured pipeline coverage and structural QA, NOT independently verified price accuracy",
   "counts": {
     "attempted_registry_entries": 4049,
-    "successful_entries": 2795,
-    "distinct_successful_mrf_urls": 2795,
-    "extracted_within_24h": 2432,
-    "sources_over_365_days_old": 182,
+    "successful_entries": 2797,
+    "distinct_successful_mrf_urls": 2797,
+    "extracted_within_24h": 2629,
+    "sources_over_365_days_old": 181,
     "source_date_unparseable": 133,
-    "hospital_code_aggregates": 363084,
+    "hospital_code_aggregates": 363421,
     "row_preserving_records": 24290161
   },
   "quarantined": 8,
   "status_counts": {
-    "ok": 2802,
-    "failed": 810,
-    "no_target_codes": 437
+    "ok": 2804,
+    "failed": 784,
+    "no_target_codes": 461
   },
   "successful_entries_by_state": {
     "unresolved": 139,
@@ -24,7 +24,7 @@
     "OK": 45,
     "OR": 40,
     "SD": 16,
-    "TN": 65,
+    "TN": 66,
     "IN": 74,
     "AL": 53,
     "CA": 212,
@@ -47,7 +47,7 @@
     "MO": 53,
     "CO": 59,
     "ND": 22,
-    "MD": 36,
+    "MD": 37,
     "RI": 7,
     "DE": 6,
     "UT": 33,
@@ -75,173 +75,173 @@
     "AK": 8
   },
   "hospital_entries_per_code": {
-    "11042": 2445,
-    "12001": 2385,
-    "19083": 2073,
-    "20610": 2520,
-    "27130": 1693,
-    "27447": 1723,
-    "29827": 1718,
-    "29848": 1431,
-    "29881": 1792,
-    "30520": 1573,
-    "36415": 2552,
-    "42820": 1483,
-    "43235": 2141,
-    "43239": 2156,
-    "43249": 1943,
-    "45378": 2117,
-    "45380": 2112,
-    "45384": 1821,
-    "45385": 2102,
-    "47562": 1877,
-    "49505": 1888,
-    "52353": 1533,
-    "55700": 1637,
-    "58150": 1298,
-    "59025": 2055,
-    "59400": 1056,
-    "59410": 1019,
-    "59510": 1007,
-    "59515": 1016,
-    "62323": 2104,
-    "64483": 2068,
-    "64721": 1849,
-    "66984": 1506,
-    "69436": 1550,
-    "70450": 2571,
-    "70460": 2504,
-    "70486": 2547,
-    "70491": 2548,
-    "70544": 2428,
-    "70551": 2484,
-    "70552": 2353,
-    "70553": 2483,
-    "71045": 2600,
-    "71046": 2601,
-    "71250": 2554,
-    "71260": 2549,
-    "71275": 2538,
-    "72125": 2550,
-    "72131": 2544,
-    "72141": 2474,
-    "72146": 2476,
-    "72148": 2488,
-    "72149": 2328,
-    "72156": 2457,
-    "72158": 2469,
-    "73218": 2361,
-    "73221": 2413,
-    "73222": 2235,
-    "73700": 2494,
-    "73718": 2386,
-    "73721": 2412,
-    "73722": 2194,
-    "73723": 2363,
-    "74150": 2542,
-    "74160": 2521,
-    "74176": 2558,
-    "74177": 2563,
-    "76536": 2551,
-    "76642": 2344,
-    "76700": 2584,
-    "76775": 2443,
-    "76805": 2399,
-    "76830": 2516,
-    "76856": 2553,
+    "11042": 2448,
+    "12001": 2387,
+    "19083": 2081,
+    "20610": 2522,
+    "27130": 1694,
+    "27447": 1724,
+    "29827": 1720,
+    "29848": 1433,
+    "29881": 1794,
+    "30520": 1575,
+    "36415": 2553,
+    "42820": 1485,
+    "43235": 2142,
+    "43239": 2158,
+    "43249": 1946,
+    "45378": 2119,
+    "45380": 2115,
+    "45384": 1823,
+    "45385": 2105,
+    "47562": 1878,
+    "49505": 1890,
+    "52353": 1535,
+    "55700": 1638,
+    "58150": 1299,
+    "59025": 2057,
+    "59400": 1059,
+    "59410": 1020,
+    "59510": 1008,
+    "59515": 1017,
+    "62323": 2105,
+    "64483": 2069,
+    "64721": 1851,
+    "66984": 1508,
+    "69436": 1552,
+    "70450": 2574,
+    "70460": 2507,
+    "70486": 2550,
+    "70491": 2551,
+    "70544": 2430,
+    "70551": 2486,
+    "70552": 2355,
+    "70553": 2485,
+    "71045": 2603,
+    "71046": 2604,
+    "71250": 2557,
+    "71260": 2552,
+    "71275": 2541,
+    "72125": 2553,
+    "72131": 2547,
+    "72141": 2476,
+    "72146": 2478,
+    "72148": 2490,
+    "72149": 2330,
+    "72156": 2459,
+    "72158": 2471,
+    "73218": 2363,
+    "73221": 2415,
+    "73222": 2237,
+    "73700": 2497,
+    "73718": 2388,
+    "73721": 2414,
+    "73722": 2196,
+    "73723": 2365,
+    "74150": 2545,
+    "74160": 2524,
+    "74176": 2561,
+    "74177": 2566,
+    "76536": 2554,
+    "76642": 2346,
+    "76700": 2587,
+    "76775": 2446,
+    "76805": 2402,
+    "76830": 2519,
+    "76856": 2556,
     "77014": 1228,
-    "77063": 2125,
-    "77065": 2148,
-    "77066": 2207,
-    "77067": 2279,
-    "77080": 2339,
-    "77385": 1190,
-    "78452": 2279,
-    "78815": 1789,
-    "80048": 2604,
-    "80053": 2611,
-    "80061": 2601,
-    "80069": 2542,
-    "80074": 2509,
-    "80076": 2596,
-    "81001": 2557,
-    "81002": 2177,
-    "82306": 2588,
-    "82310": 2554,
-    "82565": 2576,
-    "82607": 2584,
-    "82728": 2583,
-    "82947": 2568,
-    "83036": 2618,
-    "83718": 2405,
-    "83735": 2601,
-    "84100": 2588,
-    "84132": 2588,
-    "84153": 2568,
-    "84295": 2574,
-    "84439": 2593,
-    "84443": 2613,
-    "84478": 2562,
-    "84520": 2567,
-    "84550": 2575,
-    "85025": 2598,
-    "85027": 2539,
-    "85610": 2620,
-    "85652": 2244,
-    "86140": 2579,
-    "86580": 2082,
-    "87086": 2511,
-    "87491": 2511,
-    "87591": 2494,
-    "87635": 2491,
-    "87804": 2186,
-    "88112": 2329,
-    "88175": 1840,
-    "88305": 2501,
-    "90471": 2459,
-    "90686": 1524,
-    "90791": 1651,
-    "90834": 1691,
-    "90837": 1686,
-    "92004": 1088,
-    "92014": 1063,
-    "92134": 1150,
-    "92557": 1303,
-    "93000": 1159,
-    "93015": 938,
-    "93303": 1717,
-    "93306": 2504,
-    "93880": 2527,
-    "93970": 2549,
-    "93971": 2523,
-    "93978": 2142,
-    "94010": 2429,
-    "94640": 2507,
-    "95810": 1963,
-    "96372": 2546,
-    "96413": 2145,
-    "97110": 2554,
-    "97161": 2521,
-    "97530": 2542,
-    "99202": 1934,
+    "77063": 2126,
+    "77065": 2150,
+    "77066": 2209,
+    "77067": 2281,
+    "77080": 2342,
+    "77385": 1189,
+    "78452": 2281,
+    "78815": 1791,
+    "80048": 2606,
+    "80053": 2613,
+    "80061": 2603,
+    "80069": 2544,
+    "80074": 2511,
+    "80076": 2598,
+    "81001": 2559,
+    "81002": 2178,
+    "82306": 2590,
+    "82310": 2556,
+    "82565": 2578,
+    "82607": 2586,
+    "82728": 2585,
+    "82947": 2571,
+    "83036": 2620,
+    "83718": 2407,
+    "83735": 2603,
+    "84100": 2590,
+    "84132": 2590,
+    "84153": 2570,
+    "84295": 2576,
+    "84439": 2595,
+    "84443": 2615,
+    "84478": 2564,
+    "84520": 2569,
+    "84550": 2577,
+    "85025": 2601,
+    "85027": 2542,
+    "85610": 2623,
+    "85652": 2247,
+    "86140": 2581,
+    "86580": 2083,
+    "87086": 2513,
+    "87491": 2513,
+    "87591": 2496,
+    "87635": 2493,
+    "87804": 2189,
+    "88112": 2332,
+    "88175": 1841,
+    "88305": 2504,
+    "90471": 2461,
+    "90686": 1525,
+    "90791": 1652,
+    "90834": 1692,
+    "90837": 1687,
+    "92004": 1089,
+    "92014": 1064,
+    "92134": 1151,
+    "92557": 1305,
+    "93000": 1160,
+    "93015": 939,
+    "93303": 1718,
+    "93306": 2506,
+    "93880": 2529,
+    "93970": 2551,
+    "93971": 2525,
+    "93978": 2144,
+    "94010": 2432,
+    "94640": 2510,
+    "95810": 1966,
+    "96372": 2549,
+    "96413": 2146,
+    "97110": 2556,
+    "97161": 2523,
+    "97530": 2544,
+    "99202": 1935,
     "99203": 1943,
     "99204": 1981,
-    "99205": 1951,
+    "99205": 1952,
     "99212": 2039,
     "99213": 2072,
     "99214": 2070,
     "99215": 2015,
     "99223": 1265,
     "99232": 1275,
-    "99281": 2425,
-    "99282": 2436,
-    "99283": 2445,
-    "99284": 2447,
-    "99285": 2450,
-    "99385": 1170,
-    "99395": 1166,
-    "G0121": 1699,
-    "G0439": 1134,
+    "99281": 2428,
+    "99282": 2439,
+    "99283": 2448,
+    "99284": 2450,
+    "99285": 2453,
+    "99385": 1172,
+    "99395": 1168,
+    "G0121": 1703,
+    "G0439": 1136,
     "E0601": 454
   },
   "qa_flags": [
@@ -542,6 +542,11 @@
       "payer": "BCBS",
       "flag": "wide_payer_range_review",
       "ratio": 151.39
+    },
+    {
+      "id": "oria-ascension_st_vincent_clay-747df",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
     },
     {
       "id": "mercy-hospital-columbus",
@@ -25704,2055 +25709,6 @@
       "age_days": 1058
     },
     {
-      "id": "oria-franklin_hospital_district-25570",
-      "flag": "source_over_365_days_old",
-      "age_days": 381
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "11042",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 127513.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "12001",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 43667.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "20610",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 23484.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "43235",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 113940.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "43235",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 94064.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "43235",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 94950.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "43235",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 44310.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "43235",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 106344.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "43235",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 101280.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "43235",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 101280.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "43235",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 113940.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "43239",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 153765.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "43239",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 126942.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "43239",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 128138.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "43239",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 59798.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "43239",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 143514.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "43239",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 136680.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "43239",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 136680.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "43239",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 153765.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "43249",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 359759.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "45378",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 451915.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "45380",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 171855.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "45380",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 141876.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "45380",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 143212.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "45380",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 66832.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "45380",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 160398.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "45380",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 152760.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "45380",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 152760.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "45380",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 171855.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "45385",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 456120.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "45385",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 376552.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "45385",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 225000.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "45385",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 177380.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "45385",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 425712.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "45385",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 405440.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "45385",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 405440.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "45385",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 456120.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "47562",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 246150.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "47562",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 203210.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "47562",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 205125.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "47562",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 95725.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "47562",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 229740.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "47562",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 218800.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "47562",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 218800.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "47562",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 246150.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "49505",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 229455.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "49505",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 189428.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "49505",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 191212.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "49505",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 89232.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "49505",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 214158.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "49505",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 203960.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "49505",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 203960.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "49505",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 229455.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "71275",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 193410.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "71275",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 159671.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "71275",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 161175.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "71275",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 75215.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "71275",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 159456.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "71275",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 180516.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "71275",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 171920.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "71275",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 171920.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "71275",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 193410.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "76642",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 61785.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "76642",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 51007.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "76642",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 51488.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "76642",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 24028.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "76642",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 50938.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "76642",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 57666.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "76642",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 54920.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "76642",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 54920.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "76642",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 61785.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "80061",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 23715.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "80061",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 19578.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "80061",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 19762.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "80061",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 9222.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "80061",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 19552.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "80061",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 22134.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "80061",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 21080.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "80061",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 21080.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "80061",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 23715.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "80074",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 22815.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "80074",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 18835.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "80074",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 19012.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "80074",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 8872.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "80074",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 18810.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "80074",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 21294.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "80074",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 20280.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "80074",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 20280.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "80074",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 22815.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82306",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 47025.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82306",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 38822.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82306",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 39188.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82306",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 18288.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82306",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 38770.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82306",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 43890.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82306",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 41800.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82306",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 41800.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82306",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 47025.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82310",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 11430.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82310",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 9436.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82310",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 9525.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82310",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 4445.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82310",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 9423.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82310",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 10668.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82310",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 10160.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82310",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 10160.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82310",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 11430.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82565",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 7785.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82565",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 6427.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82565",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 6488.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82565",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 3028.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82565",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 6418.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82565",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 7266.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82565",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 6920.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82565",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 6920.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82565",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 7785.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82607",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 110835.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82607",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 91500.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82607",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 92362.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82607",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 43102.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82607",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 91377.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82607",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 103446.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82607",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 98520.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82607",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 98520.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82607",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 110835.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82728",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 16470.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82728",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 13597.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82728",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 13725.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82728",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 6405.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82728",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 13579.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82728",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 15372.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82728",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 14640.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82728",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 14640.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82728",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 16470.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82947",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 10035.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82947",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 8284.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82947",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 8362.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82947",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 3902.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82947",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 8273.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82947",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 9366.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82947",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 8920.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82947",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 8920.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "82947",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 10035.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "83036",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 11925.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "83036",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 9845.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "83036",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 9938.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "83036",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 4638.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "83036",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 9832.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "83036",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 11130.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "83036",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 10600.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "83036",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 10600.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "83036",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 11925.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "83735",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 15255.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "83735",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 12594.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "83735",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 12712.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "83735",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 5932.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "83735",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 12577.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "83735",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 14238.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "83735",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 13560.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "83735",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 13560.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "83735",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 15255.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84153",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 117675.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84153",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 97147.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84153",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 98062.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84153",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 45762.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84153",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 97016.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84153",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 109830.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84153",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 104600.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84153",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 104600.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84153",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 117675.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84443",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 23625.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84443",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 19504.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84443",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 19688.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84443",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 9188.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84443",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 19478.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84443",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 22050.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84443",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 21000.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84443",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 21000.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84443",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 23625.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84478",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 9900.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84478",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 8173.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84478",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 8250.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84478",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 3850.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84478",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 8162.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84478",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 9240.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84478",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 8800.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84478",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 8800.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "84478",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 9900.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "85610",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 12150.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "85610",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 10030.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "85610",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 10125.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "85610",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 4725.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "85610",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 10017.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "85610",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 11340.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "85610",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 10800.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "85610",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 10800.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "85610",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 12150.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "86140",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 8820.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "86140",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 7281.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "86140",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 7350.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "86140",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 3430.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "86140",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 7272.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "86140",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 8232.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "86140",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 7840.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "86140",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 7840.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "86140",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 8820.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87086",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 14265.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87086",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 11777.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87086",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 11888.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87086",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 5548.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87086",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 11761.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87086",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 13314.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87086",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 12680.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87086",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 12680.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87086",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 14265.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87491",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 29880.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87491",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 24668.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87491",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 24900.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87491",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 11620.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87491",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 24634.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87491",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 27888.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87491",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 26560.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87491",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 26560.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87491",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 29880.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87591",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 23400.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87591",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 19318.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87591",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 19500.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87591",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 9100.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87591",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 19292.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87591",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 21840.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87591",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 20800.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87591",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 20800.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87591",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 23400.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87635",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 33390.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87635",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 27565.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87635",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 27825.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87635",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 12985.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87635",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 27528.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87635",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 31164.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87635",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 29680.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87635",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 29680.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87635",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 33390.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87804",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 15480.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87804",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 12780.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87804",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 12900.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87804",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 19763.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87804",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 12762.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87804",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 14448.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87804",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 13760.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87804",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 13760.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "87804",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 15480.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "88305",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 56295.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "88305",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 46475.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "88305",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 46912.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "88305",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 21892.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "88305",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 46412.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "88305",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 52542.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "88305",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 50040.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "88305",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 50040.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "88305",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 56295.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "90791",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 44594.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "90834",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 25525.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "90837",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 37694.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "93306",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 84365.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "94010",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 31410.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "94010",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 25931.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "94010",
-      "payer": "Humana",
-      "flag": "wide_payer_range_review",
-      "ratio": 26175.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "94010",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 12215.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "94010",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 25896.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "94010",
-      "payer": "great west healthcare il",
-      "flag": "wide_payer_range_review",
-      "ratio": 29316.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "94010",
-      "payer": "health alliance medical plans",
-      "flag": "wide_payer_range_review",
-      "ratio": 27920.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "94010",
-      "payer": "healthlink hmo dos gt 06302021",
-      "flag": "wide_payer_range_review",
-      "ratio": 27920.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "94010",
-      "payer": "meritain",
-      "flag": "wide_payer_range_review",
-      "ratio": 31410.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "94640",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 19811.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "96372",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 5565.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "99202",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 28864.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "99203",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 28864.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "99204",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 28864.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "99205",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 30570.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "99212",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 28864.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "99213",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 28864.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "99214",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 28864.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "99215",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 43667.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "99281",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 25042.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "99282",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 33835.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "99283",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 51087.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "99284",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 76129.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "99285",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 113563.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "99385",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 19763.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "99395",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 19763.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "99395",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 20665.0
-    },
-    {
-      "id": "oria-franklin_hospital_district-25570",
-      "code": "G0439",
-      "payer": "UnitedHealthcare",
-      "flag": "wide_payer_range_review",
-      "ratio": 16547.0
-    },
-    {
       "id": "mercy-family-medicine-900-e-cherry",
       "flag": "unresolved_geography"
     },
@@ -30029,10 +27985,15 @@
     },
     {
       "id": "oria-ascension_saint_thomas_dekalb-41a81",
-      "code": "12001",
-      "payer": "Cigna",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
+      "id": "oria-ascension_saint_thomas_dekalb-41a81",
+      "code": "59025",
+      "payer": "BCBS",
       "flag": "wide_payer_range_review",
-      "ratio": 124.44
+      "ratio": 169.06
     },
     {
       "id": "nyu-langone-hospital-brooklyn",
@@ -35132,6 +33093,11 @@
       "ratio": 2250.0
     },
     {
+      "id": "oria-ascension_via_christi_rehabilitation_hospital-090aa",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
       "id": "oria-arkansas_surgical_hospital_llc-8ade1",
       "code": "11042",
       "payer": "UnitedHealthcare",
@@ -35591,6 +33557,11 @@
       "id": "oria-carilion_medical_center_doing_business_as_carilion_roanoke_community_hospital-8ab08",
       "flag": "source_over_365_days_old",
       "age_days": 367
+    },
+    {
+      "id": "oria-ascension_via_christi_hospital_st_teresa_inc-f77f7",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
     },
     {
       "id": "mercy-hospital-perry",
@@ -38125,10 +36096,15 @@
     },
     {
       "id": "oria-ascension_saint_thomas_river_park-a05b9",
-      "code": "12001",
-      "payer": "Cigna",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
+      "id": "oria-ascension_saint_thomas_river_park-a05b9",
+      "code": "59025",
+      "payer": "BCBS",
       "flag": "wide_payer_range_review",
-      "ratio": 124.44
+      "ratio": 113.12
     },
     {
       "id": "oria-massena_hospital-642dd",
@@ -39743,6 +37719,11 @@
       "ratio": 106.44
     },
     {
+      "id": "oria-ascension_saint_agnes_hospital-250f9",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
       "id": "oria-yavapai_regional_medical_center-f671b",
       "code": "73723",
       "payer": "Cigna",
@@ -40331,6 +38312,11 @@
       "payer": "United",
       "flag": "wide_payer_range_review",
       "ratio": 144.02
+    },
+    {
+      "id": "oria-ascension_st_vincent_warrick-d1bde",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
     },
     {
       "id": "oria-the_women_s_hospital-bd244",
@@ -45199,10 +43185,8 @@
     },
     {
       "id": "oria-ascension_saint_thomas_hickman-7c321",
-      "code": "12001",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 124.44
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
     },
     {
       "id": "oria-circles_of_care_inc-f46c4",
@@ -46026,10 +44010,8 @@
     },
     {
       "id": "oria-ascension_saint_thomas_west-b1ca4",
-      "code": "12001",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 137.0
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
     },
     {
       "id": "oria-camden_campus-8d41d",
@@ -48625,6 +46607,11 @@
       "payer": "Aetna",
       "flag": "wide_payer_range_review",
       "ratio": 128.12
+    },
+    {
+      "id": "oria-ascension_st_vincent_carmel_ambulatory_surgery_center-a3a7e",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
     },
     {
       "id": "missouri-baptist-sullivan-hospital",
@@ -55418,6 +53405,11 @@
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
       "ratio": 102.92
+    },
+    {
+      "id": "oria-ascension_st_vincent_endoscopy-44eaa",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
     },
     {
       "id": "oria-dell_children_s_medical_center_ascension_seton-99408",
@@ -65140,10 +63132,15 @@
     },
     {
       "id": "oria-ascension_saint_thomas_rutherford-6e90f",
-      "code": "12001",
-      "payer": "Cigna",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
+      "id": "oria-ascension_saint_thomas_rutherford-6e90f",
+      "code": "97110",
+      "payer": "CDM DEFAULT - NON-NEGOTIATED RATE",
       "flag": "wide_payer_range_review",
-      "ratio": 135.67
+      "ratio": 338.43
     },
     {
       "id": "oria-baptist_memorial_hospital_nea-c715b",
@@ -70362,6 +68359,11 @@
       "ratio": 184.61
     },
     {
+      "id": "oria-ascension_st_vincent_s_st_johns_county-e3830",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
       "id": "oria-piedmont_athens_regional-8361b",
       "code": "80053",
       "payer": "BCBS",
@@ -70459,6 +68461,11 @@
       "id": "oria-north_alabama_medical_center-9c1e0",
       "flag": "source_over_365_days_old",
       "age_days": 534
+    },
+    {
+      "id": "oria-ascension_st_vincent_randolph-32a37",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
     },
     {
       "id": "oria-ascension_st_vincent_randolph-32a37",
@@ -77412,6 +75419,11 @@
       "ratio": 34176.4
     },
     {
+      "id": "oria-ascension_saint_joseph_chicago-5e5c2",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
       "id": "oria-banner_north_colorado_medical_center-5b914",
       "code": "12001",
       "payer": "Cigna",
@@ -79406,10 +77418,15 @@
     },
     {
       "id": "oria-ascension_saint_thomas_highlands-bcc7c",
-      "code": "12001",
-      "payer": "Cigna",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
+      "id": "oria-ascension_saint_thomas_highlands-bcc7c",
+      "code": "59025",
+      "payer": "BCBS",
       "flag": "wide_payer_range_review",
-      "ratio": 124.44
+      "ratio": 169.06
     },
     {
       "id": "oria-community_medical_center-fa51a",
@@ -82539,6 +80556,11 @@
       "ratio": 431.23
     },
     {
+      "id": "oria-ascension_st_john_nowata-7ac9c",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
       "id": "oria-corona_regional_medical_center-87e2c",
       "code": "80053",
       "payer": "Cigna",
@@ -84731,6 +82753,11 @@
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
       "ratio": 137.64
+    },
+    {
+      "id": "oria-ascension_saint_thomas_three_rivers-b4dd9",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
     },
     {
       "id": "oria-hills_and_dales_general_both-9a6d9",
@@ -88634,6 +86661,11 @@
       "payer": "TRICARE",
       "flag": "wide_payer_range_review",
       "ratio": 136.59
+    },
+    {
+      "id": "oria-ascension_sacred_heart_emerald_coast-3565a",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
     },
     {
       "id": "mercy-hospital",
@@ -93955,6 +91987,11 @@
       "ratio": 130.92
     },
     {
+      "id": "oria-ascension_sacred_heart_pensacola-3cd8e",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
       "id": "allina-health-faribault-medical-center",
       "code": "90791",
       "payer": "medica health system",
@@ -96960,6 +94997,11 @@
       "ratio": 28708.0
     },
     {
+      "id": "oria-ascension_saint_alexius_ascension_st_alexius_medical_center-6a3a0",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
       "id": "oria-st_charles_hospital-570fc",
       "code": "82947",
       "payer": "Medicare",
@@ -96991,6 +95033,11 @@
       "payer": "Medicare",
       "flag": "wide_payer_range_review",
       "ratio": 491.0
+    },
+    {
+      "id": "oria-ascension_st_vincent_naab_surgery_center-c4fd2",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
     },
     {
       "id": "oria-holy_cross_hospital-512a5",
@@ -102185,6 +100232,11 @@
       "payer": "WORKERS COMP [600]",
       "flag": "wide_payer_range_review",
       "ratio": 1260.0
+    },
+    {
+      "id": "oria-wamego_health_center-445cc",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
     },
     {
       "id": "oria-merit_health_central-7945f",
@@ -112749,6 +110801,11 @@
       "ratio": 106.44
     },
     {
+      "id": "oria-ascension_st_john_sapulpa-046bc",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
       "id": "baylor-scott-white-mclane-children-s-medical-center",
       "code": "29827",
       "payer": "BCBS",
@@ -113380,6 +111437,11 @@
       "id": "oria-brown_county_hospital-25cbb",
       "flag": "source_update_date_unparseable",
       "value": null
+    },
+    {
+      "id": "oria-ascension_st_john_jane_phillips-76f65",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
     },
     {
       "id": "oria-methodist_women_s_hospital-673d4",
@@ -140765,6 +138827,11 @@
       "ratio": 116.82
     },
     {
+      "id": "oria-ascension_sacred_heart_bay-987c9",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
       "id": "river-falls-area-hospital",
       "code": "96413",
       "payer": "Aetna",
@@ -140987,6 +139054,11 @@
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
       "ratio": 133.36
+    },
+    {
+      "id": "oria-ascension_st_vincent_seton_st_vincent_seton_specialty_hospital_inc-380b2",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
     },
     {
       "id": "oria-jennie_stuart_medical_center-2ae8a",
@@ -150010,6 +148082,11 @@
       "ratio": 104.86
     },
     {
+      "id": "oria-ascension_st_vincent_williamsport-ba0ea",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
       "id": "oria-coral_gables_hospital-d3ef4",
       "flag": "source_over_365_days_old",
       "age_days": 664
@@ -152131,6 +150208,11 @@
       "ratio": 109.32
     },
     {
+      "id": "oria-ascension_sacred_heart_gulf-4729f",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
       "id": "oria-prisma_health_blount_memorial_hospital-96a60",
       "code": "90686",
       "payer": "APS HEALTHCARE SYSTEM [2981]",
@@ -152245,6 +150327,11 @@
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
       "ratio": 116.56
+    },
+    {
+      "id": "oria-ascension_alexian_brothers-12c9d",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
     },
     {
       "id": "henry-ford-madison-heights-hospital",
@@ -152744,6 +150831,11 @@
       "payer": "Emblem",
       "flag": "wide_payer_range_review",
       "ratio": 104.48
+    },
+    {
+      "id": "oria-ascension_st_john_broken_arrow_st_john_broken_arrow_inc-cee3e",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
     },
     {
       "id": "oria-inspira_medical_center_elmer-1a1aa",
@@ -155972,6 +154064,11 @@
       "id": "oria-frio_regional_hospital-b8ffc",
       "flag": "source_update_date_unparseable",
       "value": null
+    },
+    {
+      "id": "oria-ascension_alexian_brothers_behavioral_health_hospital-e38e7",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
     },
     {
       "id": "oria-glenwood_regional_medical_center-520fd",
@@ -163464,6 +161561,11 @@
       "payer": "BCBS",
       "flag": "wide_payer_range_review",
       "ratio": 112.69
+    },
+    {
+      "id": "oria-ascension_st_vincent_s_clay_county-c5134",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
     },
     {
       "id": "oria-troy_regional_medical_center-789a0",
@@ -180917,6 +179019,11 @@
       "ratio": 32362.0
     },
     {
+      "id": "oria-ascension_st_vincent_heart_center_st_vincent_heart_center_of_indiana_llc-4cdbe",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
       "id": "barnes-jewish-st-peters-hospital",
       "flag": "future_source_update_date",
       "value": "2026-12-31"
@@ -184601,6 +182708,18 @@
       "payer": "Medicare",
       "flag": "wide_payer_range_review",
       "ratio": 571.83
+    },
+    {
+      "id": "oria-ascension_via_christi_hospital_manhattan_inc-f861d",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
+    },
+    {
+      "id": "oria-ascension_via_christi_hospital_manhattan_inc-f861d",
+      "code": "99213",
+      "payer": "CDM DEFAULT - NON-NEGOTIATED RATE",
+      "flag": "wide_payer_range_review",
+      "ratio": 106.69
     },
     {
       "id": "oria-livingston_hospital-f5cf8",
@@ -190580,6 +188699,11 @@
     {
       "id": "mercy-hospital-perry-rhc-ii",
       "flag": "unresolved_geography"
+    },
+    {
+      "id": "oria-ascension_st_vincent_jennings-70d1f",
+      "flag": "future_source_update_date",
+      "value": "2027-01-01"
     },
     {
       "id": "oria-hospital_for_special_surgery_west_side-bdc3b",
