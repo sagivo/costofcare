@@ -5,7 +5,7 @@
   "source_url": "https://secure.claraprice.net/price-transparency/NBIF-1745956795903/machine-readable/470544098_west-holt-memorial-hospital_standardcharges.json",
   "source_sha256": "29ec8bb8dc2a21378c003bc917e11a67111134f87b5560abe88810a612ad7c88",
   "download_bytes": 5914186,
-  "extracted_at": "2026-11-17T19:19:29Z",
+  "extracted_at": "2026-12-17T16:57:17Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 5914186,
+    "received": 5914186
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-west_holt_memorial_hospital-4d02b__83df82fa311a3422.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-83/oria-west_holt_memorial_hospital-4d02b__83df82fa311a3422.jsonl.gz",
     "asset_sha256": "83df82fa311a3422b4be2d65b965b66cdfe712d4235b4742658d62bf1f5c0ddf",
-    "published_at": "2026-11-17T19:26:32Z"
+    "published_at": "2026-12-17T17:03:22Z"
   }
 }
