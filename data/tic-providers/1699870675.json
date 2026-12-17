@@ -1,0 +1,25 @@
+{
+  "npi": "1699870675",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-17T17:21:48Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1699870675",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "ANDREW",
+      "last_name": "GOLDSTEIN",
+      "primary_taxonomy": "Ophthalmology",
+      "location": {
+        "address_1": "39 HUNTER DRIVE",
+        "city": "EASTCHESTER",
+        "state": "NY",
+        "postal_code": "107095205"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

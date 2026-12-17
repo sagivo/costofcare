@@ -1,0 +1,25 @@
+{
+  "npi": "1699881938",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-17T17:21:52Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1699881938",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "ANN MARIE",
+      "last_name": "DONNELLY",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "310 JAMES WAY STE 110",
+        "city": "PISMO BEACH",
+        "state": "CA",
+        "postal_code": "934492877"
+      },
+      "last_updated": "2019-03-28"
+    }
+  ]
+}

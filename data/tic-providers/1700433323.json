@@ -1,0 +1,25 @@
+{
+  "npi": "1700433323",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-17T17:22:18Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1700433323",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "TRINA",
+      "last_name": "WINTERS",
+      "primary_taxonomy": "Counselor, Professional",
+      "location": {
+        "address_1": "1113 MURFREESBORO RD STE 202",
+        "city": "FRANKLIN",
+        "state": "TN",
+        "postal_code": "370641318"
+      },
+      "last_updated": "2019-08-19"
+    }
+  ]
+}
