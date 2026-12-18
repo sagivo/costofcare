@@ -1,11 +1,11 @@
 {
   "parser_version": "row-preserving-1.3",
   "schema_version": "1.0.0",
-  "records": 1748,
+  "records": 1602,
   "source_url": "https://baycare.org/-/media/project/baycare/consumer-portal/billing-and-insurance/pricing-files-compressed/590724462_WinterHavenHospital_standardcharges.zip",
-  "source_sha256": "72b6fea3287787ce926d6866a150ba4a28e627f973831f004a93ddc232c9c70b",
-  "download_bytes": 7767997,
-  "extracted_at": "2026-11-17T19:21:18Z",
+  "source_sha256": "0c1ad275a08817e13619024563c77fb2d4258dbc607005cafc3030e964702bc0",
+  "download_bytes": 5223853,
+  "extracted_at": "2026-12-18T16:30:15Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 5223853,
+    "received": 5223853
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -185,10 +190,10 @@
   "row_width_mismatch_records": 0,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-64",
-    "asset_name": "oria-winter_haven_hospital-256c5__64690999fff113a8.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-64/oria-winter_haven_hospital-256c5__64690999fff113a8.jsonl.gz",
-    "asset_sha256": "64690999fff113a822ff6a675cdee2706b3e4d3c1ad08643015fde6318c48602",
-    "published_at": "2026-11-17T19:27:18Z"
+    "release": "data-norm-b1",
+    "asset_name": "oria-winter_haven_hospital-256c5__b153cbd4abfe9c4b.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-b1/oria-winter_haven_hospital-256c5__b153cbd4abfe9c4b.jsonl.gz",
+    "asset_sha256": "b153cbd4abfe9c4bd18a5317856f5bd086c32abcccf7c33b469be9609393986d",
+    "published_at": "2026-12-18T16:33:32Z"
   }
 }
