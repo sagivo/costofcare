@@ -1,0 +1,25 @@
+{
+  "npi": "1700992047",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-18T16:56:40Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1700992047",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "BONNIE",
+      "last_name": "JACOBS",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "3415 S. SEPULVEDA BLVD.",
+        "city": "LOS ANGELES",
+        "state": "CA",
+        "postal_code": "90034"
+      },
+      "last_updated": "2026-02-24"
+    }
+  ]
+}

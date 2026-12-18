@@ -1,0 +1,25 @@
+{
+  "npi": "1710121017",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-18T16:57:03Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1710121017",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "JENNIFER",
+      "last_name": "GLUNT",
+      "primary_taxonomy": "Social Worker, Clinical",
+      "location": {
+        "address_1": "1 NORTHGATE SQ STE 218",
+        "city": "GREENSBURG",
+        "state": "PA",
+        "postal_code": "156011341"
+      },
+      "last_updated": "2020-02-07"
+    }
+  ]
+}

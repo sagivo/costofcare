@@ -1,0 +1,25 @@
+{
+  "npi": "1730220047",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-18T16:58:12Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1730220047",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "DAVE",
+      "last_name": "LUND",
+      "primary_taxonomy": "Counselor, Mental Health",
+      "location": {
+        "address_1": "108 E 2ND ST",
+        "city": "NORTH PLATTE",
+        "state": "NE",
+        "postal_code": "691015430"
+      },
+      "last_updated": "2014-04-11"
+    }
+  ]
+}

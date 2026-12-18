@@ -1,0 +1,25 @@
+{
+  "npi": "1710909502",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-18T16:57:21Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1710909502",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "MARK",
+      "last_name": "BERNSTEIN",
+      "primary_taxonomy": "Internal Medicine, Rheumatology",
+      "location": {
+        "address_1": "2500 ROUTE 347",
+        "city": "STONY BROOK",
+        "state": "NY",
+        "postal_code": "11790"
+      },
+      "last_updated": "2010-06-29"
+    }
+  ]
+}

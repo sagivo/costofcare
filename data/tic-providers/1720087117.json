@@ -1,0 +1,25 @@
+{
+  "npi": "1720087117",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-18T16:57:37Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1720087117",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "GEOFFREY",
+      "last_name": "OCONNELL",
+      "primary_taxonomy": "Social Worker, Clinical",
+      "location": {
+        "address_1": "96 RING CIRCLE",
+        "city": "PORT JEFFERSON STATION",
+        "state": "NY",
+        "postal_code": "117763450"
+      },
+      "last_updated": "2023-03-29"
+    }
+  ]
+}

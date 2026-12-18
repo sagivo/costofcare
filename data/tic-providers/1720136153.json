@@ -1,0 +1,25 @@
+{
+  "npi": "1720136153",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-18T16:57:42Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1720136153",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "STEPHEN",
+      "last_name": "CRONIN",
+      "primary_taxonomy": "Internal Medicine",
+      "location": {
+        "address_1": "625 BROADWAY",
+        "city": "PATERSON",
+        "state": "NJ",
+        "postal_code": "075141977"
+      },
+      "last_updated": "2007-07-09"
+    }
+  ]
+}
