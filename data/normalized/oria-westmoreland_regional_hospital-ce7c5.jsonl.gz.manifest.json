@@ -2,10 +2,10 @@
   "parser_version": "row-preserving-1.3",
   "schema_version": "1.0.0",
   "records": 716,
-  "source_url": "https://www.independence.health/documents/content/250965612_WestmorelandRegionalHospital_StandardCharges.csv",
+  "source_url": "https://wvumedicine.org/wp-content/uploads/2026/09/250965612_WestmorelandRegionalHospital_StandardCharges.csv",
   "source_sha256": "80ce3557300662377aeb22dec1fdb769405ad7461b30005c389b5fd8a1b914a5",
   "download_bytes": 17904153,
-  "extracted_at": "2026-11-17T19:20:37Z",
+  "extracted_at": "2026-12-18T01:38:32Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 17904153,
+    "received": 17904153
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -185,10 +190,10 @@
   "row_width_mismatch_records": 0,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-c7",
-    "asset_name": "oria-westmoreland_regional_hospital-ce7c5__c7c1f6443ca711c8.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-c7/oria-westmoreland_regional_hospital-ce7c5__c7c1f6443ca711c8.jsonl.gz",
-    "asset_sha256": "c7c1f6443ca711c8e6121f695a88b32018cfbd496586cb9ef63d2a94f6c0a167",
-    "published_at": "2026-11-17T19:26:52Z"
+    "release": "data-norm-6e",
+    "asset_name": "oria-westmoreland_regional_hospital-ce7c5__6e1d420d4eb2412e.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-6e/oria-westmoreland_regional_hospital-ce7c5__6e1d420d4eb2412e.jsonl.gz",
+    "asset_sha256": "6e1d420d4eb2412e91d10d52156ddcc84e343a200d7d5e0427575b91bf729344",
+    "published_at": "2026-12-18T01:39:54Z"
   }
 }

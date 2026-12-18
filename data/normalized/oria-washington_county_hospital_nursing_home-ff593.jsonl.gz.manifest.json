@@ -5,7 +5,7 @@
   "source_url": "https://www.wchnh.org/docs/636003514_washington-county-healthcare-authority,-inc_standardcharges.json",
   "source_sha256": "eeacc4813d933f9e6a3699f309c912776c654751d9427393bf215fbf5d510618",
   "download_bytes": 25791489,
-  "extracted_at": "2026-11-17T19:20:49Z",
+  "extracted_at": "2026-12-18T01:38:39Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 25791489,
+    "received": 25791489
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-washington_county_hospital_nursing_home-ff593__888abfddb1ca1eca.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-88/oria-washington_county_hospital_nursing_home-ff593__888abfddb1ca1eca.jsonl.gz",
     "asset_sha256": "888abfddb1ca1eca33c3c0dcecd14df2234a831a7a189c57d91529dfaf098fd3",
-    "published_at": "2026-11-17T19:26:05Z"
+    "published_at": "2026-12-18T01:39:32Z"
   }
 }

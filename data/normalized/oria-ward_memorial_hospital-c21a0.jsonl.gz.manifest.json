@@ -5,7 +5,7 @@
   "source_url": "https://secure.claraprice.net/price-transparency/VQPK-1746646727450/machine-readable/756001193_ward-memorial-hospital_standardcharges.json",
   "source_sha256": "4b76813dda4ed51638284463dd0636d184e2dff43688c5b75d50c23daf6b17ab",
   "download_bytes": 9934330,
-  "extracted_at": "2026-11-17T19:20:15Z",
+  "extracted_at": "2026-12-18T01:38:26Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 9934330,
+    "received": 9934330
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-ward_memorial_hospital-c21a0__75ff83c24759589a.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-75/oria-ward_memorial_hospital-c21a0__75ff83c24759589a.jsonl.gz",
     "asset_sha256": "75ff83c24759589ae4479ae6d82bf1ff86e84e6e2ffd673a73940bea87fd8c95",
-    "published_at": "2026-11-17T19:25:53Z"
+    "published_at": "2026-12-18T01:39:28Z"
   }
 }
