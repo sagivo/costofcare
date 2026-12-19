@@ -1,181 +1,19 @@
 {
-  "generated_at": "2026-12-19T01:33:31.448850+00:00",
-  "records_scanned": 331683,
-  "quarantined": 8,
-  "flag_counts": {
-    "large_published_amount_review": 35646
-  },
-  "review_examples": [
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-webster_county_memorial_hospital-2f50a",
-      "source_record_ordinal": 102,
-      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
-      "field": "standard_charge|gross",
-      "raw_value": "1000070.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-webster_county_memorial_hospital-2f50a",
-      "source_record_ordinal": 103,
-      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
-      "field": "standard_charge|gross",
-      "raw_value": "1000071.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-webster_county_memorial_hospital-2f50a",
-      "source_record_ordinal": 104,
-      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
-      "field": "standard_charge|gross",
-      "raw_value": "1000072.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-webster_county_memorial_hospital-2f50a",
-      "source_record_ordinal": 105,
-      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
-      "field": "standard_charge|gross",
-      "raw_value": "1000073.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-webster_county_memorial_hospital-2f50a",
-      "source_record_ordinal": 106,
-      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
-      "field": "standard_charge|gross",
-      "raw_value": "1000471.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-webster_county_memorial_hospital-2f50a",
-      "source_record_ordinal": 110,
-      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
-      "field": "standard_charge|gross",
-      "raw_value": "1000782.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-webster_county_memorial_hospital-2f50a",
-      "source_record_ordinal": 112,
-      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
-      "field": "standard_charge|gross",
-      "raw_value": "1000788.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-webster_county_memorial_hospital-2f50a",
-      "source_record_ordinal": 124,
-      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
-      "field": "standard_charge|gross",
-      "raw_value": "1002001.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-webster_county_memorial_hospital-2f50a",
-      "source_record_ordinal": 151,
-      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
-      "field": "standard_charge|gross",
-      "raw_value": "1004036.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-webster_county_memorial_hospital-2f50a",
-      "source_record_ordinal": 177,
-      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
-      "field": "standard_charge|gross",
-      "raw_value": "1009283.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-webster_county_memorial_hospital-2f50a",
-      "source_record_ordinal": 187,
-      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
-      "field": "standard_charge|gross",
-      "raw_value": "1210471.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-webster_county_memorial_hospital-2f50a",
-      "source_record_ordinal": 187,
-      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
-      "field": "standard_charge|min",
-      "raw_value": "1028900.35"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-webster_county_memorial_hospital-2f50a",
-      "source_record_ordinal": 187,
-      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
-      "field": "standard_charge|max",
-      "raw_value": "1125738.03"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-webster_county_memorial_hospital-2f50a",
-      "source_record_ordinal": 194,
-      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
-      "field": "standard_charge|gross",
-      "raw_value": "1216372.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-webster_county_memorial_hospital-2f50a",
-      "source_record_ordinal": 194,
-      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
-      "field": "standard_charge|min",
-      "raw_value": "1033916.20"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-webster_county_memorial_hospital-2f50a",
-      "source_record_ordinal": 194,
-      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
-      "field": "standard_charge|max",
-      "raw_value": "1131225.96"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-webster_county_memorial_hospital-2f50a",
-      "source_record_ordinal": 235,
-      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
-      "field": "standard_charge|gross",
-      "raw_value": "4000049.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-webster_county_memorial_hospital-2f50a",
-      "source_record_ordinal": 235,
-      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
-      "field": "standard_charge|discounted_cash",
-      "raw_value": "2800034.30"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-webster_county_memorial_hospital-2f50a",
-      "source_record_ordinal": 235,
-      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
-      "field": "standard_charge|min",
-      "raw_value": "3400041.65"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "oria-webster_county_memorial_hospital-2f50a",
-      "source_record_ordinal": 235,
-      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
-      "field": "standard_charge|max",
-      "raw_value": "3720045.57"
-    }
-  ],
+  "generated_at": "2026-12-19T15:43:16.866223+00:00",
+  "records_scanned": 512986,
+  "quarantined": 6,
+  "flag_counts": {},
+  "review_examples": [],
   "populated_qualifier_counts": {
-    "setting": 331486,
-    "modifiers": 106875,
-    "payer_name": 328342,
-    "plan_name": 328342,
-    "billing_class": 188777
+    "setting": 470761,
+    "payer_name": 467499,
+    "plan_name": 467499,
+    "modifiers": 244834,
+    "billing_class": 51042,
+    "row_width_mismatch_records_skipped": 38008
   },
   "coverage_note": {
-    "local_blob_files": 31,
+    "local_blob_files": 33,
     "remote_only_files": 2758,
     "note": "Only locally present .jsonl.gz blobs are scanned; remote_only_files are manifests whose blob is a published release asset and not present locally."
   },

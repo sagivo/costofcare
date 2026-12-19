@@ -1,11 +1,11 @@
 {
   "parser_version": "row-preserving-1.3",
   "schema_version": "1.0.0",
-  "records": 3056,
+  "records": 38254,
   "source_url": "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/hospital-charges/251875178_alle-kiski-medical-center_standardcharges.csv",
-  "source_sha256": "ce41ae22688fe9ac9ab57be91614a9214e0454e4e4161de6ec1198ccd024a594",
-  "download_bytes": 101698225,
-  "extracted_at": "2026-11-06T17:41:29Z",
+  "source_sha256": "bf0bee8172b768384fcba3fe02660d6b10064fe8e54918a7fcab86d24d4fdca4",
+  "download_bytes": 337310113,
+  "extracted_at": "2026-12-19T15:35:59Z",
   "code_filter": [
     "11042",
     "12001",
@@ -176,37 +176,24 @@
     "G0121",
     "G0439"
   ],
-  "complete_source_download": false,
-  "complete_target_code_scan": false,
+  "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 337310113,
+    "received": 337310113
+  },
+  "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
-  "source_encoding": "utf-8-sig",
-  "source_encoding_inferred": false,
-  "strict_utf8_failure": null,
+  "source_encoding": "cp1252",
+  "source_encoding_inferred": true,
+  "strict_utf8_failure": "invalid start byte at byte 7980",
   "row_width_mismatch_records": 0,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-be",
-    "asset_name": "oria-allegheny_valley_hospital-cfacb__be964dadc7534439.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-be/oria-allegheny_valley_hospital-cfacb__be964dadc7534439.jsonl.gz",
-    "asset_sha256": "be964dadc7534439c44147848de4eb1398f1b81d858f76e727c8bac9b02dabc6",
-    "published_at": "2026-11-06T17:56:07Z"
-  },
-  "quarantine": {
-    "prior_release_asset": {
-      "release": "data-norm-be",
-      "asset_name": "oria-allegheny_valley_hospital-cfacb__be964dadc7534439.jsonl.gz",
-      "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-be/oria-allegheny_valley_hospital-cfacb__be964dadc7534439.jsonl.gz",
-      "asset_sha256": "be964dadc7534439c44147848de4eb1398f1b81d858f76e727c8bac9b02dabc6",
-      "published_at": "2026-11-06T17:56:07Z"
-    },
-    "quarantined_at": "2026-11-23T20:21:42Z",
-    "reason": "silent download truncation published as complete (false-complete); identified by Nov 23 monitoring via download-completeness enforcement",
-    "evidence": {
-      "audit_date": "2026-11-23",
-      "observed_download_bytes": 101698225,
-      "live_content_length": 337310113,
-      "prior_records": 3056,
-      "note": "AHN DAM truncates plain GET (61,088,689 of 337,310,113 bytes received Nov 23; ranged resume refused with status=200); same AHN DAM host family as quarantined AHN sources; Nov 6 pre-enforcement download 101,698,225 bytes published as complete"
-    }
+    "release": "data-norm-9f",
+    "asset_name": "oria-allegheny_valley_hospital-cfacb__9fcaf06a42cbfc58.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-9f/oria-allegheny_valley_hospital-cfacb__9fcaf06a42cbfc58.jsonl.gz",
+    "asset_sha256": "9fcaf06a42cbfc586a39f8d6ad88cd853cfe3823c07cf50b2e15eddf40c4288f",
+    "published_at": "2026-12-19T15:42:19Z"
   }
 }
