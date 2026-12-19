@@ -1,0 +1,25 @@
+{
+  "npi": "1740212166",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-19T16:04:07Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1740212166",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "JOSEPH",
+      "last_name": "AMENT",
+      "primary_taxonomy": "Internal Medicine, Hematology & Oncology",
+      "location": {
+        "address_1": "920 PARK AVE",
+        "city": "NEW YORK",
+        "state": "NY",
+        "postal_code": "100280208"
+      },
+      "last_updated": "2014-10-21"
+    }
+  ]
+}

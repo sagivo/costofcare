@@ -1,0 +1,25 @@
+{
+  "npi": "1750408183",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-19T16:05:07Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1750408183",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "MAYA",
+      "last_name": "ELYASHKEVICH",
+      "primary_taxonomy": "Psychologist, Adult Development & Aging",
+      "location": {
+        "address_1": "1722 S LEWIS RD",
+        "city": "CAMARILLO",
+        "state": "CA",
+        "postal_code": "930128520"
+      },
+      "last_updated": "2025-09-11"
+    }
+  ]
+}

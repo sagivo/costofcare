@@ -1,0 +1,25 @@
+{
+  "npi": "1740865278",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-19T16:04:50Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1740865278",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "VIRGINIA",
+      "last_name": "SANCHEZ",
+      "primary_taxonomy": "Marriage & Family Therapist",
+      "location": {
+        "address_1": "3780 KILROY AIRPORT WAY STE 200",
+        "city": "LONG BEACH",
+        "state": "CA",
+        "postal_code": "908062458"
+      },
+      "last_updated": "2021-08-27"
+    }
+  ]
+}

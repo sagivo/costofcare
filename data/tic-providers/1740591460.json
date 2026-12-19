@@ -1,0 +1,25 @@
+{
+  "npi": "1740591460",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-19T16:04:45Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1740591460",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "JODY",
+      "last_name": "ADEWALE",
+      "primary_taxonomy": "Counselor, Mental Health",
+      "location": {
+        "address_1": "1055 E COLORADO BLVD FL 5FLOOR",
+        "city": "PASADENA",
+        "state": "CA",
+        "postal_code": "911062327"
+      },
+      "last_updated": "2020-05-21"
+    }
+  ]
+}

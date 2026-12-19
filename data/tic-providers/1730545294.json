@@ -1,0 +1,25 @@
+{
+  "npi": "1730545294",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-19T16:04:02Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1730545294",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "JILL",
+      "last_name": "SERGEANT",
+      "primary_taxonomy": "Social Worker, Clinical",
+      "location": {
+        "address_1": "204 ANDOVER ST STE 403",
+        "city": "ANDOVER",
+        "state": "MA",
+        "postal_code": "018105702"
+      },
+      "last_updated": "2022-12-12"
+    }
+  ]
+}

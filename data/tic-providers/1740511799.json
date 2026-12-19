@@ -1,0 +1,25 @@
+{
+  "npi": "1740511799",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-19T16:04:40Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1740511799",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "ALANE",
+      "last_name": "GAHAGAN",
+      "primary_taxonomy": "Social Worker, Clinical",
+      "location": {
+        "address_1": "34 ROUTE 403",
+        "city": "GARRISON",
+        "state": "NY",
+        "postal_code": "105243323"
+      },
+      "last_updated": "2010-01-14"
+    }
+  ]
+}

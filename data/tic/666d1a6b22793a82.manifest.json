@@ -1,0 +1,6114 @@
+{
+  "source_url": "https://transparency-in-coverage.uhc.com/api/v1/uhc/blobs/download/2026-12-01/2026-12-01_UMR--Inc-_Third-Party-Administrator_STATE-OF-OKLAHOMA-REVIVE-HEALTH-DCI_HEALTHCHOICE---STATE-OF-OKLAHOMA_-STO_MHCO_in-network-rates.json.gz",
+  "locator_name": "2026-12-01_UMR--Inc-_Third-Party-Administrator_STATE-OF-OKLAHOMA-REVIVE-HEALTH-DCI_HEALTHCHOICE---STATE-OF-OKLAHOMA_-STO_MHCO_in-network-rates.json.gz",
+  "locator_bytes": 3816034,
+  "rows": 2064,
+  "complete_file_scan": true,
+  "code_filter": [
+    "11042",
+    "12001",
+    "19083",
+    "20610",
+    "27130",
+    "27447",
+    "29827",
+    "29848",
+    "29881",
+    "30520",
+    "36415",
+    "42820",
+    "43235",
+    "43239",
+    "43249",
+    "45378",
+    "45380",
+    "45384",
+    "45385",
+    "47562",
+    "49505",
+    "52353",
+    "55700",
+    "58150",
+    "59025",
+    "59400",
+    "59410",
+    "59510",
+    "59515",
+    "62323",
+    "64483",
+    "64721",
+    "66984",
+    "69436",
+    "70450",
+    "70460",
+    "70486",
+    "70491",
+    "70544",
+    "70551",
+    "70552",
+    "70553",
+    "71045",
+    "71046",
+    "71250",
+    "71260",
+    "71275",
+    "72125",
+    "72131",
+    "72141",
+    "72146",
+    "72148",
+    "72149",
+    "72156",
+    "72158",
+    "73218",
+    "73221",
+    "73222",
+    "73700",
+    "73718",
+    "73721",
+    "73722",
+    "73723",
+    "74150",
+    "74160",
+    "74176",
+    "74177",
+    "76536",
+    "76642",
+    "76700",
+    "76775",
+    "76805",
+    "76830",
+    "76856",
+    "77014",
+    "77063",
+    "77065",
+    "77066",
+    "77067",
+    "77080",
+    "77385",
+    "78452",
+    "78815",
+    "80048",
+    "80053",
+    "80061",
+    "80069",
+    "80074",
+    "80076",
+    "81001",
+    "81002",
+    "82306",
+    "82310",
+    "82565",
+    "82607",
+    "82728",
+    "82947",
+    "83036",
+    "83718",
+    "83735",
+    "84100",
+    "84132",
+    "84153",
+    "84295",
+    "84439",
+    "84443",
+    "84478",
+    "84520",
+    "84550",
+    "85025",
+    "85027",
+    "85610",
+    "85652",
+    "86140",
+    "86580",
+    "87086",
+    "87491",
+    "87591",
+    "87635",
+    "87804",
+    "88112",
+    "88175",
+    "88305",
+    "90471",
+    "90686",
+    "90791",
+    "90834",
+    "90837",
+    "92004",
+    "92014",
+    "92134",
+    "92557",
+    "93000",
+    "93015",
+    "93303",
+    "93306",
+    "93880",
+    "93970",
+    "93971",
+    "93978",
+    "94010",
+    "94640",
+    "95810",
+    "96372",
+    "96413",
+    "97110",
+    "97161",
+    "97530",
+    "99202",
+    "99203",
+    "99204",
+    "99205",
+    "99212",
+    "99213",
+    "99214",
+    "99215",
+    "99223",
+    "99232",
+    "99281",
+    "99282",
+    "99283",
+    "99284",
+    "99285",
+    "99385",
+    "99395",
+    "E0601",
+    "G0121",
+    "G0439"
+  ],
+  "extracted_at": "2026-12-19T16:03:20Z",
+  "layer": "insurer-tic-in-network",
+  "patient_price_ready": false,
+  "caveats": [
+    "Provider references unresolved; no verified provider-directory join.",
+    "Plan identity from the locator file name only.",
+    "Capitation/bundle rows carry their negotiation_arrangement qualifier and are not per-service prices.",
+    "Truncated outputs are marked incomplete."
+  ],
+  "provider_references": [
+    {
+      "provider_group_count": 154,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "571001052"
+        },
+        {
+          "type": "ein",
+          "value": "113672127"
+        },
+        {
+          "type": "ein",
+          "value": "582091280"
+        },
+        {
+          "type": "ein",
+          "value": "730786966"
+        },
+        {
+          "type": "ein",
+          "value": "430687806"
+        },
+        {
+          "type": "ein",
+          "value": "510404210"
+        },
+        {
+          "type": "ein",
+          "value": "731029082"
+        },
+        {
+          "type": "ein",
+          "value": "481251885"
+        },
+        {
+          "type": "ein",
+          "value": "850105497"
+        },
+        {
+          "type": "ein",
+          "value": "541746723"
+        },
+        {
+          "type": "ein",
+          "value": "365004579"
+        },
+        {
+          "type": "ein",
+          "value": "770404430"
+        },
+        {
+          "type": "ein",
+          "value": "820581686"
+        },
+        {
+          "type": "ein",
+          "value": "593267519"
+        },
+        {
+          "type": "ein",
+          "value": "630288981"
+        },
+        {
+          "type": "ein",
+          "value": "742112082"
+        },
+        {
+          "type": "ein",
+          "value": "820581689"
+        },
+        {
+          "type": "ein",
+          "value": "931127631"
+        },
+        {
+          "type": "ein",
+          "value": "270999834"
+        },
+        {
+          "type": "ein",
+          "value": "810233746"
+        },
+        {
+          "type": "ein",
+          "value": "730717979"
+        },
+        {
+          "type": "ein",
+          "value": "161447141"
+        },
+        {
+          "type": "ein",
+          "value": "760418077"
+        },
+        {
+          "type": "ein",
+          "value": "593364698"
+        },
+        {
+          "type": "ein",
+          "value": "541765393"
+        },
+        {
+          "type": "ein",
+          "value": "910565166"
+        },
+        {
+          "type": "ein",
+          "value": "941179505"
+        },
+        {
+          "type": "ein",
+          "value": "580586008"
+        },
+        {
+          "type": "ein",
+          "value": "752510465"
+        },
+        {
+          "type": "ein",
+          "value": "472573132"
+        },
+        {
+          "type": "ein",
+          "value": "730579648"
+        },
+        {
+          "type": "ein",
+          "value": "521120584"
+        },
+        {
+          "type": "ein",
+          "value": "582044408"
+        },
+        {
+          "type": "ein",
+          "value": "640836318"
+        },
+        {
+          "type": "ein",
+          "value": "593209933"
+        },
+        {
+          "type": "ein",
+          "value": "275346290"
+        },
+        {
+          "type": "ein",
+          "value": "883331074"
+        },
+        {
+          "type": "ein",
+          "value": "061439001"
+        },
+        {
+          "type": "ein",
+          "value": "310540155"
+        },
+        {
+          "type": "ein",
+          "value": "742452845"
+        },
+        {
+          "type": "ein",
+          "value": "931191708"
+        },
+        {
+          "type": "ein",
+          "value": "562304427"
+        },
+        {
+          "type": "ein",
+          "value": "840832294"
+        },
+        {
+          "type": "ein",
+          "value": "640836707"
+        },
+        {
+          "type": "ein",
+          "value": "741282653"
+        },
+        {
+          "type": "ein",
+          "value": "521929894"
+        },
+        {
+          "type": "ein",
+          "value": "731097102"
+        },
+        {
+          "type": "ein",
+          "value": "460227571"
+        },
+        {
+          "type": "ein",
+          "value": "860096757"
+        },
+        {
+          "type": "ein",
+          "value": "620484828"
+        },
+        {
+          "type": "ein",
+          "value": "742934770"
+        },
+        {
+          "type": "ein",
+          "value": "870372919"
+        },
+        {
+          "type": "ein",
+          "value": "730930652"
+        },
+        {
+          "type": "ein",
+          "value": "132972977"
+        },
+        {
+          "type": "ein",
+          "value": "980410068"
+        },
+        {
+          "type": "ein",
+          "value": "330579034"
+        },
+        {
+          "type": "ein",
+          "value": "820581675"
+        },
+        {
+          "type": "ein",
+          "value": "820581670"
+        },
+        {
+          "type": "ein",
+          "value": "731184157"
+        },
+        {
+          "type": "ein",
+          "value": "470376487"
+        },
+        {
+          "type": "ein",
+          "value": "820581676"
+        },
+        {
+          "type": "ein",
+          "value": "751616212"
+        },
+        {
+          "type": "ein",
+          "value": "891123717"
+        },
+        {
+          "type": "ein",
+          "value": "731583221"
+        },
+        {
+          "type": "ein",
+          "value": "570473956"
+        },
+        {
+          "type": "ein",
+          "value": "383146294"
+        },
+        {
+          "type": "ein",
+          "value": "460429218"
+        },
+        {
+          "type": "ein",
+          "value": "750823429"
+        },
+        {
+          "type": "ein",
+          "value": "272466786"
+        },
+        {
+          "type": "ein",
+          "value": "820581681"
+        },
+        {
+          "type": "ein",
+          "value": "620478102"
+        },
+        {
+          "type": "ein",
+          "value": "390817515"
+        },
+        {
+          "type": "ein",
+          "value": "521856279"
+        },
+        {
+          "type": "ein",
+          "value": "311432715"
+        },
+        {
+          "type": "ein",
+          "value": "340715726"
+        },
+        {
+          "type": "ein",
+          "value": "731588323"
+        },
+        {
+          "type": "ein",
+          "value": "371354841"
+        },
+        {
+          "type": "ein",
+          "value": "911636568"
+        },
+        {
+          "type": "ein",
+          "value": "251799096"
+        },
+        {
+          "type": "ein",
+          "value": "521855761"
+        },
+        {
+          "type": "ein",
+          "value": "953625072"
+        },
+        {
+          "type": "ein",
+          "value": "412223518"
+        },
+        {
+          "type": "ein",
+          "value": "593496473"
+        },
+        {
+          "type": "ein",
+          "value": "883011074"
+        },
+        {
+          "type": "ein",
+          "value": "841247130"
+        },
+        {
+          "type": "ein",
+          "value": "521876016"
+        },
+        {
+          "type": "ein",
+          "value": "436173947"
+        },
+        {
+          "type": "ein",
+          "value": "593214855"
+        },
+        {
+          "type": "ein",
+          "value": "450437633"
+        },
+        {
+          "type": "ein",
+          "value": "830168494"
+        },
+        {
+          "type": "ein",
+          "value": "411768149"
+        },
+        {
+          "type": "ein",
+          "value": "332142594"
+        },
+        {
+          "type": "ein",
+          "value": "756108647"
+        },
+        {
+          "type": "ein",
+          "value": "223410427"
+        },
+        {
+          "type": "ein",
+          "value": "860096758"
+        },
+        {
+          "type": "ein",
+          "value": "481164803"
+        },
+        {
+          "type": "ein",
+          "value": "352286445"
+        },
+        {
+          "type": "ein",
+          "value": "731357965"
+        },
+        {
+          "type": "ein",
+          "value": "820581674"
+        },
+        {
+          "type": "ein",
+          "value": "710744870"
+        },
+        {
+          "type": "ein",
+          "value": "720411414"
+        },
+        {
+          "type": "ein",
+          "value": "941160824"
+        },
+        {
+          "type": "ein",
+          "value": "680316535"
+        },
+        {
+          "type": "ein",
+          "value": "830337099"
+        },
+        {
+          "type": "ein",
+          "value": "810533920"
+        },
+        {
+          "type": "ein",
+          "value": "870212712"
+        },
+        {
+          "type": "ein",
+          "value": "820581682"
+        },
+        {
+          "type": "ein",
+          "value": "880059762"
+        },
+        {
+          "type": "ein",
+          "value": "237262137"
+        },
+        {
+          "type": "ein",
+          "value": "570963451"
+        },
+        {
+          "type": "ein",
+          "value": "311278085"
+        },
+        {
+          "type": "ein",
+          "value": "951645403"
+        },
+        {
+          "type": "ein",
+          "value": "061781260"
+        },
+        {
+          "type": "ein",
+          "value": "710548518"
+        },
+        {
+          "type": "ein",
+          "value": "680558374"
+        },
+        {
+          "type": "ein",
+          "value": "730766778"
+        },
+        {
+          "type": "ein",
+          "value": "731374986"
+        },
+        {
+          "type": "ein",
+          "value": "541738443"
+        },
+        {
+          "type": "ein",
+          "value": "730757033"
+        },
+        {
+          "type": "ein",
+          "value": "850434150"
+        },
+        {
+          "type": "ein",
+          "value": "043446288"
+        },
+        {
+          "type": "ein",
+          "value": "251715951"
+        },
+        {
+          "type": "ein",
+          "value": "860101019"
+        },
+        {
+          "type": "ein",
+          "value": "581991696"
+        },
+        {
+          "type": "ein",
+          "value": "850416296"
+        },
+        {
+          "type": "ein",
+          "value": "016001944"
+        },
+        {
+          "type": "ein",
+          "value": "300507027"
+        },
+        {
+          "type": "ein",
+          "value": "820581684"
+        },
+        {
+          "type": "ein",
+          "value": "236014856"
+        },
+        {
+          "type": "ein",
+          "value": "900129379"
+        },
+        {
+          "type": "ein",
+          "value": "731553050"
+        },
+        {
+          "type": "ein",
+          "value": "820465077"
+        },
+        {
+          "type": "ein",
+          "value": "384058642"
+        },
+        {
+          "type": "ein",
+          "value": "720423660"
+        },
+        {
+          "type": "ein",
+          "value": "630810292"
+        },
+        {
+          "type": "ein",
+          "value": "741146946"
+        },
+        {
+          "type": "ein",
+          "value": "320034801"
+        },
+        {
+          "type": "ein",
+          "value": "610990338"
+        },
+        {
+          "type": "ein",
+          "value": "860719852"
+        },
+        {
+          "type": "ein",
+          "value": "730945447"
+        },
+        {
+          "type": "ein",
+          "value": "742791419"
+        },
+        {
+          "type": "ein",
+          "value": "840467291"
+        },
+        {
+          "type": "ein",
+          "value": "850434679"
+        },
+        {
+          "type": "ein",
+          "value": "412100162"
+        },
+        {
+          "type": "ein",
+          "value": "911814157"
+        },
+        {
+          "type": "ein",
+          "value": "561303855"
+        },
+        {
+          "type": "ein",
+          "value": "223858277"
+        },
+        {
+          "type": "ein",
+          "value": "820581677"
+        },
+        {
+          "type": "ein",
+          "value": "363957782"
+        },
+        {
+          "type": "ein",
+          "value": "721599805"
+        },
+        {
+          "type": "ein",
+          "value": "020598857"
+        },
+        {
+          "type": "ein",
+          "value": "521989393"
+        },
+        {
+          "type": "ein",
+          "value": "920153820"
+        },
+        {
+          "type": "ein",
+          "value": "593206683"
+        }
+      ],
+      "npi_count": 365
+    },
+    {
+      "provider_group_count": 1,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "731575187"
+        }
+      ],
+      "npi_count": 1
+    },
+    {
+      "provider_group_count": 17,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "834295134"
+        },
+        {
+          "type": "ein",
+          "value": "201047631"
+        },
+        {
+          "type": "ein",
+          "value": "823970937"
+        },
+        {
+          "type": "ein",
+          "value": "273650138"
+        },
+        {
+          "type": "ein",
+          "value": "881257336"
+        },
+        {
+          "type": "ein",
+          "value": "462632812"
+        },
+        {
+          "type": "ein",
+          "value": "200226432"
+        },
+        {
+          "type": "ein",
+          "value": "650366469"
+        },
+        {
+          "type": "ein",
+          "value": "204099493"
+        },
+        {
+          "type": "ein",
+          "value": "331202676"
+        },
+        {
+          "type": "ein",
+          "value": "821999959"
+        },
+        {
+          "type": "ein",
+          "value": "251813118"
+        },
+        {
+          "type": "ein",
+          "value": "822269786"
+        },
+        {
+          "type": "ein",
+          "value": "812471465"
+        },
+        {
+          "type": "ein",
+          "value": "471646382"
+        },
+        {
+          "type": "ein",
+          "value": "261286647"
+        },
+        {
+          "type": "ein",
+          "value": "842743487"
+        }
+      ],
+      "npi_count": 18
+    },
+    {
+      "provider_group_count": 18,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "455055149"
+        },
+        {
+          "type": "ein",
+          "value": "710236856"
+        },
+        {
+          "type": "ein",
+          "value": "736060815"
+        },
+        {
+          "type": "ein",
+          "value": "581725656"
+        },
+        {
+          "type": "ein",
+          "value": "463085950"
+        },
+        {
+          "type": "ein",
+          "value": "431704371"
+        },
+        {
+          "type": "ein",
+          "value": "736069650"
+        },
+        {
+          "type": "ein",
+          "value": "820651263"
+        },
+        {
+          "type": "ein",
+          "value": "824019349"
+        },
+        {
+          "type": "ein",
+          "value": "813747248"
+        },
+        {
+          "type": "ein",
+          "value": "814322087"
+        },
+        {
+          "type": "ein",
+          "value": "201024792"
+        },
+        {
+          "type": "ein",
+          "value": "884062444"
+        },
+        {
+          "type": "ein",
+          "value": "486099245"
+        },
+        {
+          "type": "ein",
+          "value": "730745473"
+        },
+        {
+          "type": "ein",
+          "value": "730977997"
+        },
+        {
+          "type": "ein",
+          "value": "823934511"
+        },
+        {
+          "type": "ein",
+          "value": "611570855"
+        }
+      ],
+      "npi_count": 30
+    },
+    {
+      "provider_group_count": 464,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "562625651"
+        },
+        {
+          "type": "ein",
+          "value": "352176144"
+        },
+        {
+          "type": "ein",
+          "value": "750808798"
+        },
+        {
+          "type": "ein",
+          "value": "480640918"
+        },
+        {
+          "type": "ein",
+          "value": "751228349"
+        },
+        {
+          "type": "ein",
+          "value": "331073948"
+        },
+        {
+          "type": "ein",
+          "value": "731462653"
+        },
+        {
+          "type": "ein",
+          "value": "731538589"
+        },
+        {
+          "type": "ein",
+          "value": "300691448"
+        },
+        {
+          "type": "ein",
+          "value": "943484297"
+        },
+        {
+          "type": "ein",
+          "value": "208207270"
+        },
+        {
+          "type": "ein",
+          "value": "474897030"
+        },
+        {
+          "type": "ein",
+          "value": "752403687"
+        },
+        {
+          "type": "ein",
+          "value": "370792770"
+        },
+        {
+          "type": "ein",
+          "value": "731587613"
+        },
+        {
+          "type": "ein",
+          "value": "852940097"
+        },
+        {
+          "type": "ein",
+          "value": "731066229"
+        },
+        {
+          "type": "ein",
+          "value": "481226831"
+        },
+        {
+          "type": "ein",
+          "value": "550419191"
+        },
+        {
+          "type": "ein",
+          "value": "480543721"
+        },
+        {
+          "type": "ein",
+          "value": "731307865"
+        },
+        {
+          "type": "ein",
+          "value": "812256099"
+        },
+        {
+          "type": "ein",
+          "value": "480796548"
+        },
+        {
+          "type": "ein",
+          "value": "381303843"
+        },
+        {
+          "type": "ein",
+          "value": "731562950"
+        },
+        {
+          "type": "ein",
+          "value": "900873530"
+        },
+        {
+          "type": "ein",
+          "value": "431656689"
+        },
+        {
+          "type": "ein",
+          "value": "800759489"
+        },
+        {
+          "type": "ein",
+          "value": "851899732"
+        },
+        {
+          "type": "ein",
+          "value": "860732836"
+        },
+        {
+          "type": "ein",
+          "value": "731177858"
+        },
+        {
+          "type": "ein",
+          "value": "736060835"
+        },
+        {
+          "type": "ein",
+          "value": "460239781"
+        },
+        {
+          "type": "ein",
+          "value": "845019043"
+        },
+        {
+          "type": "ein",
+          "value": "561889125"
+        },
+        {
+          "type": "ein",
+          "value": "756002888"
+        },
+        {
+          "type": "ein",
+          "value": "791441836"
+        },
+        {
+          "type": "ein",
+          "value": "486099245"
+        },
+        {
+          "type": "ein",
+          "value": "812821077"
+        },
+        {
+          "type": "ein",
+          "value": "841276376"
+        },
+        {
+          "type": "ein",
+          "value": "440602511"
+        },
+        {
+          "type": "ein",
+          "value": "581666179"
+        },
+        {
+          "type": "ein",
+          "value": "746075588"
+        },
+        {
+          "type": "ein",
+          "value": "756004585"
+        },
+        {
+          "type": "ein",
+          "value": "300078435"
+        },
+        {
+          "type": "ein",
+          "value": "730584411"
+        },
+        {
+          "type": "ein",
+          "value": "850458844"
+        },
+        {
+          "type": "ein",
+          "value": "464379200"
+        },
+        {
+          "type": "ein",
+          "value": "824019349"
+        },
+        {
+          "type": "ein",
+          "value": "431333488"
+        },
+        {
+          "type": "ein",
+          "value": "731019104"
+        },
+        {
+          "type": "ein",
+          "value": "262577400"
+        },
+        {
+          "type": "ein",
+          "value": "810378200"
+        },
+        {
+          "type": "ein",
+          "value": "731321032"
+        },
+        {
+          "type": "ein",
+          "value": "204605254"
+        },
+        {
+          "type": "ein",
+          "value": "742961196"
+        },
+        {
+          "type": "ein",
+          "value": "942988520"
+        },
+        {
+          "type": "ein",
+          "value": "464707258"
+        },
+        {
+          "type": "ein",
+          "value": "871082346"
+        },
+        {
+          "type": "ein",
+          "value": "452750258"
+        },
+        {
+          "type": "ein",
+          "value": "810548866"
+        },
+        {
+          "type": "ein",
+          "value": "932826081"
+        },
+        {
+          "type": "ein",
+          "value": "462706071"
+        },
+        {
+          "type": "ein",
+          "value": "752735077"
+        },
+        {
+          "type": "ein",
+          "value": "462609460"
+        },
+        {
+          "type": "ein",
+          "value": "800164702"
+        },
+        {
+          "type": "ein",
+          "value": "263059442"
+        },
+        {
+          "type": "ein",
+          "value": "383927098"
+        },
+        {
+          "type": "ein",
+          "value": "736064928"
+        },
+        {
+          "type": "ein",
+          "value": "237246265"
+        },
+        {
+          "type": "ein",
+          "value": "730568956"
+        },
+        {
+          "type": "ein",
+          "value": "456013474"
+        },
+        {
+          "type": "ein",
+          "value": "611686618"
+        },
+        {
+          "type": "ein",
+          "value": "842586944"
+        },
+        {
+          "type": "ein",
+          "value": "362852553"
+        },
+        {
+          "type": "ein",
+          "value": "204018753"
+        },
+        {
+          "type": "ein",
+          "value": "010797251"
+        },
+        {
+          "type": "ein",
+          "value": "341753919"
+        },
+        {
+          "type": "ein",
+          "value": "476007158"
+        },
+        {
+          "type": "ein",
+          "value": "260060750"
+        },
+        {
+          "type": "ein",
+          "value": "463851119"
+        },
+        {
+          "type": "ein",
+          "value": "752743883"
+        },
+        {
+          "type": "ein",
+          "value": "330057155"
+        },
+        {
+          "type": "ein",
+          "value": "440584290"
+        },
+        {
+          "type": "ein",
+          "value": "480734011"
+        },
+        {
+          "type": "ein",
+          "value": "043358048"
+        },
+        {
+          "type": "ein",
+          "value": "480764456"
+        },
+        {
+          "type": "ein",
+          "value": "825187448"
+        },
+        {
+          "type": "ein",
+          "value": "830326307"
+        },
+        {
+          "type": "ein",
+          "value": "431657905"
+        },
+        {
+          "type": "ein",
+          "value": "371659366"
+        },
+        {
+          "type": "ein",
+          "value": "462288155"
+        },
+        {
+          "type": "ein",
+          "value": "470468078"
+        },
+        {
+          "type": "ein",
+          "value": "431741457"
+        },
+        {
+          "type": "ein",
+          "value": "201950947"
+        },
+        {
+          "type": "ein",
+          "value": "273383688"
+        },
+        {
+          "type": "ein",
+          "value": "882705232"
+        },
+        {
+          "type": "ein",
+          "value": "481178846"
+        },
+        {
+          "type": "ein",
+          "value": "731088577"
+        },
+        {
+          "type": "ein",
+          "value": "562446296"
+        },
+        {
+          "type": "ein",
+          "value": "731441836"
+        },
+        {
+          "type": "ein",
+          "value": "030538912"
+        },
+        {
+          "type": "ein",
+          "value": "201304188"
+        },
+        {
+          "type": "ein",
+          "value": "237297190"
+        },
+        {
+          "type": "ein",
+          "value": "201516116"
+        },
+        {
+          "type": "ein",
+          "value": "311155352"
+        },
+        {
+          "type": "ein",
+          "value": "844432730"
+        },
+        {
+          "type": "ein",
+          "value": "756001297"
+        },
+        {
+          "type": "ein",
+          "value": "370925318"
+        },
+        {
+          "type": "ein",
+          "value": "626002623"
+        },
+        {
+          "type": "ein",
+          "value": "736082829"
+        },
+        {
+          "type": "ein",
+          "value": "620811691"
+        },
+        {
+          "type": "ein",
+          "value": "731008550"
+        },
+        {
+          "type": "ein",
+          "value": "731223304"
+        },
+        {
+          "type": "ein",
+          "value": "203850058"
+        },
+        {
+          "type": "ein",
+          "value": "204880514"
+        },
+        {
+          "type": "ein",
+          "value": "263054638"
+        },
+        {
+          "type": "ein",
+          "value": "813747248"
+        },
+        {
+          "type": "ein",
+          "value": "480966086"
+        },
+        {
+          "type": "ein",
+          "value": "941049467"
+        },
+        {
+          "type": "ein",
+          "value": "201024250"
+        },
+        {
+          "type": "ein",
+          "value": "486091484"
+        },
+        {
+          "type": "ein",
+          "value": "721479692"
+        },
+        {
+          "type": "ein",
+          "value": "730927647"
+        },
+        {
+          "type": "ein",
+          "value": "260250533"
+        },
+        {
+          "type": "ein",
+          "value": "450463188"
+        },
+        {
+          "type": "ein",
+          "value": "741394418"
+        },
+        {
+          "type": "ein",
+          "value": "471743325"
+        },
+        {
+          "type": "ein",
+          "value": "731500629"
+        },
+        {
+          "type": "ein",
+          "value": "200645316"
+        },
+        {
+          "type": "ein",
+          "value": "730930123"
+        },
+        {
+          "type": "ein",
+          "value": "480908355"
+        },
+        {
+          "type": "ein",
+          "value": "731491045"
+        },
+        {
+          "type": "ein",
+          "value": "731621294"
+        },
+        {
+          "type": "ein",
+          "value": "753056651"
+        },
+        {
+          "type": "ein",
+          "value": "391908462"
+        },
+        {
+          "type": "ein",
+          "value": "820651263"
+        },
+        {
+          "type": "ein",
+          "value": "742570068"
+        },
+        {
+          "type": "ein",
+          "value": "381359517"
+        },
+        {
+          "type": "ein",
+          "value": "831683025"
+        },
+        {
+          "type": "ein",
+          "value": "832048759"
+        },
+        {
+          "type": "ein",
+          "value": "463172251"
+        },
+        {
+          "type": "ein",
+          "value": "730731338"
+        },
+        {
+          "type": "ein",
+          "value": "731482725"
+        },
+        {
+          "type": "ein",
+          "value": "850224409"
+        },
+        {
+          "type": "ein",
+          "value": "452652006"
+        },
+        {
+          "type": "ein",
+          "value": "843945620"
+        },
+        {
+          "type": "ein",
+          "value": "872889222"
+        },
+        {
+          "type": "ein",
+          "value": "736061037"
+        },
+        {
+          "type": "ein",
+          "value": "810255832"
+        },
+        {
+          "type": "ein",
+          "value": "742958277"
+        },
+        {
+          "type": "ein",
+          "value": "731622831"
+        },
+        {
+          "type": "ein",
+          "value": "464696647"
+        },
+        {
+          "type": "ein",
+          "value": "470965163"
+        },
+        {
+          "type": "ein",
+          "value": "646000515"
+        },
+        {
+          "type": "ein",
+          "value": "861082670"
+        },
+        {
+          "type": "ein",
+          "value": "430639459"
+        },
+        {
+          "type": "ein",
+          "value": "201455092"
+        },
+        {
+          "type": "ein",
+          "value": "331917029"
+        },
+        {
+          "type": "ein",
+          "value": "542078370"
+        },
+        {
+          "type": "ein",
+          "value": "460219795"
+        },
+        {
+          "type": "ein",
+          "value": "426037706"
+        },
+        {
+          "type": "ein",
+          "value": "731176126"
+        },
+        {
+          "type": "ein",
+          "value": "431775217"
+        },
+        {
+          "type": "ein",
+          "value": "271757642"
+        },
+        {
+          "type": "ein",
+          "value": "756001193"
+        },
+        {
+          "type": "ein",
+          "value": "823817196"
+        },
+        {
+          "type": "ein",
+          "value": "910856279"
+        },
+        {
+          "type": "ein",
+          "value": "030383113"
+        },
+        {
+          "type": "ein",
+          "value": "431758586"
+        },
+        {
+          "type": "ein",
+          "value": "731388879"
+        },
+        {
+          "type": "ein",
+          "value": "752426010"
+        },
+        {
+          "type": "ein",
+          "value": "474739702"
+        },
+        {
+          "type": "ein",
+          "value": "481082458"
+        },
+        {
+          "type": "ein",
+          "value": "826001208"
+        },
+        {
+          "type": "ein",
+          "value": "320518698"
+        },
+        {
+          "type": "ein",
+          "value": "756001212"
+        },
+        {
+          "type": "ein",
+          "value": "710655753"
+        },
+        {
+          "type": "ein",
+          "value": "410307617"
+        },
+        {
+          "type": "ein",
+          "value": "481154210"
+        },
+        {
+          "type": "ein",
+          "value": "421487967"
+        },
+        {
+          "type": "ein",
+          "value": "431592082"
+        },
+        {
+          "type": "ein",
+          "value": "824037220"
+        },
+        {
+          "type": "ein",
+          "value": "941294954"
+        },
+        {
+          "type": "ein",
+          "value": "470780857"
+        },
+        {
+          "type": "ein",
+          "value": "752616977"
+        },
+        {
+          "type": "ein",
+          "value": "870788731"
+        },
+        {
+          "type": "ein",
+          "value": "840584583"
+        },
+        {
+          "type": "ein",
+          "value": "731556707"
+        },
+        {
+          "type": "ein",
+          "value": "386020434"
+        },
+        {
+          "type": "ein",
+          "value": "480917047"
+        },
+        {
+          "type": "ein",
+          "value": "203440038"
+        },
+        {
+          "type": "ein",
+          "value": "741625013"
+        },
+        {
+          "type": "ein",
+          "value": "743088726"
+        },
+        {
+          "type": "ein",
+          "value": "263427428"
+        },
+        {
+          "type": "ein",
+          "value": "910568304"
+        },
+        {
+          "type": "ein",
+          "value": "731079255"
+        },
+        {
+          "type": "ein",
+          "value": "731509801"
+        },
+        {
+          "type": "ein",
+          "value": "852985806"
+        },
+        {
+          "type": "ein",
+          "value": "010667694"
+        }
+      ],
+      "npi_count": 358,
+      "provider_groups_truncated": true
+    },
+    {
+      "provider_group_count": 3,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "863284696"
+        },
+        {
+          "type": "ein",
+          "value": "357004117"
+        },
+        {
+          "type": "ein",
+          "value": "731527538"
+        }
+      ],
+      "npi_count": 3
+    },
+    {
+      "provider_group_count": 22,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "823878395"
+        },
+        {
+          "type": "ein",
+          "value": "232984342"
+        },
+        {
+          "type": "ein",
+          "value": "481172106"
+        },
+        {
+          "type": "ein",
+          "value": "730579285"
+        },
+        {
+          "type": "ein",
+          "value": "731034824"
+        },
+        {
+          "type": "ein",
+          "value": "710240352"
+        },
+        {
+          "type": "ein",
+          "value": "770633896"
+        },
+        {
+          "type": "ein",
+          "value": "821883948"
+        },
+        {
+          "type": "ein",
+          "value": "415226928"
+        },
+        {
+          "type": "ein",
+          "value": "825426152"
+        },
+        {
+          "type": "ein",
+          "value": "710236856"
+        },
+        {
+          "type": "ein",
+          "value": "730700090"
+        },
+        {
+          "type": "ein",
+          "value": "205908627"
+        },
+        {
+          "type": "ein",
+          "value": "300754305"
+        },
+        {
+          "type": "ein",
+          "value": "730657693"
+        },
+        {
+          "type": "ein",
+          "value": "730579286"
+        },
+        {
+          "type": "ein",
+          "value": "232238976"
+        },
+        {
+          "type": "ein",
+          "value": "621682198"
+        },
+        {
+          "type": "ein",
+          "value": "741180155"
+        },
+        {
+          "type": "ein",
+          "value": "736048282"
+        },
+        {
+          "type": "ein",
+          "value": "710664687"
+        },
+        {
+          "type": "ein",
+          "value": "431704371"
+        }
+      ],
+      "npi_count": 55
+    },
+    {
+      "provider_group_count": 4,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "473646676"
+        },
+        {
+          "type": "ein",
+          "value": "883859715"
+        },
+        {
+          "type": "ein",
+          "value": "474160033"
+        },
+        {
+          "type": "ein",
+          "value": "611906834"
+        }
+      ],
+      "npi_count": 13
+    },
+    {
+      "provider_group_count": 1,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "650495671"
+        }
+      ],
+      "npi_count": 1
+    },
+    {
+      "provider_group_count": 2,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "710457078"
+        },
+        {
+          "type": "ein",
+          "value": "736005264"
+        }
+      ],
+      "npi_count": 9
+    },
+    {
+      "provider_group_count": 1,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "863284696"
+        }
+      ],
+      "npi_count": 1749
+    },
+    {
+      "provider_group_count": 20,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "233041933"
+        },
+        {
+          "type": "ein",
+          "value": "863131904"
+        },
+        {
+          "type": "ein",
+          "value": "815077105"
+        },
+        {
+          "type": "ein",
+          "value": "631105919"
+        },
+        {
+          "type": "ein",
+          "value": "271965272"
+        },
+        {
+          "type": "ein",
+          "value": "736017987"
+        },
+        {
+          "type": "ein",
+          "value": "710236856"
+        },
+        {
+          "type": "ein",
+          "value": "736061037"
+        },
+        {
+          "type": "ein",
+          "value": "800513381"
+        },
+        {
+          "type": "ein",
+          "value": "474332576"
+        },
+        {
+          "type": "ein",
+          "value": "752796815"
+        },
+        {
+          "type": "ein",
+          "value": "473895137"
+        },
+        {
+          "type": "ein",
+          "value": "301200418"
+        },
+        {
+          "type": "ein",
+          "value": "202639546"
+        },
+        {
+          "type": "ein",
+          "value": "451027361"
+        },
+        {
+          "type": "ein",
+          "value": "205908627"
+        },
+        {
+          "type": "ein",
+          "value": "274736089"
+        },
+        {
+          "type": "ein",
+          "value": "823913174"
+        },
+        {
+          "type": "ein",
+          "value": "844708341"
+        },
+        {
+          "type": "ein",
+          "value": "994578503"
+        }
+      ],
+      "npi_count": 21
+    },
+    {
+      "provider_group_count": 1,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "205908627"
+        }
+      ],
+      "npi_count": 1
+    },
+    {
+      "provider_group_count": 1,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "261306606"
+        }
+      ],
+      "npi_count": 1
+    },
+    {
+      "provider_group_count": 1,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "141981193"
+        }
+      ],
+      "npi_count": 1
+    },
+    {
+      "provider_group_count": 4,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "263635210"
+        },
+        {
+          "type": "ein",
+          "value": "270826862"
+        },
+        {
+          "type": "ein",
+          "value": "201547519"
+        },
+        {
+          "type": "ein",
+          "value": "611762781"
+        }
+      ],
+      "npi_count": 4
+    },
+    {
+      "provider_group_count": 4,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "471022656"
+        },
+        {
+          "type": "ein",
+          "value": "272409240"
+        },
+        {
+          "type": "ein",
+          "value": "273969969"
+        },
+        {
+          "type": "ein",
+          "value": "272449807"
+        }
+      ],
+      "npi_count": 1010
+    },
+    {
+      "provider_group_count": 55,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "271595826"
+        },
+        {
+          "type": "ein",
+          "value": "200438790"
+        },
+        {
+          "type": "ein",
+          "value": "320370029"
+        },
+        {
+          "type": "ein",
+          "value": "871657745"
+        },
+        {
+          "type": "ein",
+          "value": "472690666"
+        },
+        {
+          "type": "ein",
+          "value": "203079697"
+        },
+        {
+          "type": "ein",
+          "value": "731594032"
+        },
+        {
+          "type": "ein",
+          "value": "205629197"
+        },
+        {
+          "type": "ein",
+          "value": "205860826"
+        },
+        {
+          "type": "ein",
+          "value": "736111618"
+        },
+        {
+          "type": "ein",
+          "value": "736111618"
+        },
+        {
+          "type": "ein",
+          "value": "831130398"
+        },
+        {
+          "type": "ein",
+          "value": "880908830"
+        },
+        {
+          "type": "ein",
+          "value": "834188451"
+        },
+        {
+          "type": "ein",
+          "value": "731280067"
+        },
+        {
+          "type": "ein",
+          "value": "480728186"
+        },
+        {
+          "type": "ein",
+          "value": "352351651"
+        },
+        {
+          "type": "ein",
+          "value": "825044616"
+        },
+        {
+          "type": "ein",
+          "value": "731308273"
+        },
+        {
+          "type": "ein",
+          "value": "842170645"
+        },
+        {
+          "type": "ein",
+          "value": "475231054"
+        },
+        {
+          "type": "ein",
+          "value": "995032797"
+        },
+        {
+          "type": "ein",
+          "value": "201749709"
+        },
+        {
+          "type": "ein",
+          "value": "710391252"
+        },
+        {
+          "type": "ein",
+          "value": "730580264"
+        },
+        {
+          "type": "ein",
+          "value": "752195214"
+        },
+        {
+          "type": "ein",
+          "value": "832124054"
+        },
+        {
+          "type": "ein",
+          "value": "334488873"
+        },
+        {
+          "type": "ein",
+          "value": "851924742"
+        },
+        {
+          "type": "ein",
+          "value": "473637142"
+        },
+        {
+          "type": "ein",
+          "value": "730968383"
+        },
+        {
+          "type": "ein",
+          "value": "113834103"
+        },
+        {
+          "type": "ein",
+          "value": "741655289"
+        },
+        {
+          "type": "ein",
+          "value": "752665811"
+        },
+        {
+          "type": "ein",
+          "value": "203078922"
+        },
+        {
+          "type": "ein",
+          "value": "261240810"
+        },
+        {
+          "type": "ein",
+          "value": "736017987"
+        },
+        {
+          "type": "ein",
+          "value": "352602200"
+        },
+        {
+          "type": "ein",
+          "value": "475386175"
+        },
+        {
+          "type": "ein",
+          "value": "352341619"
+        },
+        {
+          "type": "ein",
+          "value": "460938342"
+        },
+        {
+          "type": "ein",
+          "value": "821096110"
+        },
+        {
+          "type": "ein",
+          "value": "452488557"
+        },
+        {
+          "type": "ein",
+          "value": "200368759"
+        },
+        {
+          "type": "ein",
+          "value": "352517261"
+        },
+        {
+          "type": "ein",
+          "value": "731137650"
+        },
+        {
+          "type": "ein",
+          "value": "270352131"
+        },
+        {
+          "type": "ein",
+          "value": "823470979"
+        },
+        {
+          "type": "ein",
+          "value": "872004064"
+        },
+        {
+          "type": "ein",
+          "value": "992848731"
+        },
+        {
+          "type": "ein",
+          "value": "731215510"
+        },
+        {
+          "type": "ein",
+          "value": "202901605"
+        },
+        {
+          "type": "ein",
+          "value": "824507514"
+        },
+        {
+          "type": "ein",
+          "value": "721383645"
+        },
+        {
+          "type": "ein",
+          "value": "751571205"
+        }
+      ],
+      "npi_count": 105
+    },
+    {
+      "provider_group_count": 1,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "863284696"
+        }
+      ],
+      "npi_count": 2
+    },
+    {
+      "provider_group_count": 58,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "352635546"
+        },
+        {
+          "type": "ein",
+          "value": "264572436"
+        },
+        {
+          "type": "ein",
+          "value": "362193608"
+        },
+        {
+          "type": "ein",
+          "value": "272025690"
+        },
+        {
+          "type": "ein",
+          "value": "362510771"
+        },
+        {
+          "type": "ein",
+          "value": "621757662"
+        },
+        {
+          "type": "ein",
+          "value": "710236856"
+        },
+        {
+          "type": "ein",
+          "value": "736061037"
+        },
+        {
+          "type": "ein",
+          "value": "730657693"
+        },
+        {
+          "type": "ein",
+          "value": "203700131"
+        },
+        {
+          "type": "ein",
+          "value": "731521890"
+        },
+        {
+          "type": "ein",
+          "value": "415226928"
+        },
+        {
+          "type": "ein",
+          "value": "731573733"
+        },
+        {
+          "type": "ein",
+          "value": "270826862"
+        },
+        {
+          "type": "ein",
+          "value": "320197974"
+        },
+        {
+          "type": "ein",
+          "value": "752890358"
+        },
+        {
+          "type": "ein",
+          "value": "731538478"
+        },
+        {
+          "type": "ein",
+          "value": "201853760"
+        },
+        {
+          "type": "ein",
+          "value": "731600601"
+        },
+        {
+          "type": "ein",
+          "value": "736048282"
+        },
+        {
+          "type": "ein",
+          "value": "200561474"
+        },
+        {
+          "type": "ein",
+          "value": "731575187"
+        },
+        {
+          "type": "ein",
+          "value": "731493662"
+        },
+        {
+          "type": "ein",
+          "value": "825426152"
+        },
+        {
+          "type": "ein",
+          "value": "264331175"
+        },
+        {
+          "type": "ein",
+          "value": "731612939"
+        },
+        {
+          "type": "ein",
+          "value": "202501360"
+        },
+        {
+          "type": "ein",
+          "value": "270814858"
+        },
+        {
+          "type": "ein",
+          "value": "620646012"
+        },
+        {
+          "type": "ein",
+          "value": "730612674"
+        },
+        {
+          "type": "ein",
+          "value": "201026264"
+        },
+        {
+          "type": "ein",
+          "value": "730790960"
+        },
+        {
+          "type": "ein",
+          "value": "731495968"
+        },
+        {
+          "type": "ein",
+          "value": "611762781"
+        },
+        {
+          "type": "ein",
+          "value": "731623669"
+        },
+        {
+          "type": "ein",
+          "value": "352276246"
+        },
+        {
+          "type": "ein",
+          "value": "756001354"
+        },
+        {
+          "type": "ein",
+          "value": "272017965"
+        },
+        {
+          "type": "ein",
+          "value": "752756307"
+        },
+        {
+          "type": "ein",
+          "value": "452711804"
+        },
+        {
+          "type": "ein",
+          "value": "731089149"
+        },
+        {
+          "type": "ein",
+          "value": "731605613"
+        },
+        {
+          "type": "ein",
+          "value": "452652006"
+        },
+        {
+          "type": "ein",
+          "value": "731620274"
+        },
+        {
+          "type": "ein",
+          "value": "461629800"
+        },
+        {
+          "type": "ein",
+          "value": "271965272"
+        },
+        {
+          "type": "ein",
+          "value": "621682207"
+        },
+        {
+          "type": "ein",
+          "value": "261131647"
+        },
+        {
+          "type": "ein",
+          "value": "233041933"
+        },
+        {
+          "type": "ein",
+          "value": "731066229"
+        },
+        {
+          "type": "ein",
+          "value": "030442535"
+        },
+        {
+          "type": "ein",
+          "value": "752796815"
+        },
+        {
+          "type": "ein",
+          "value": "843730625"
+        },
+        {
+          "type": "ein",
+          "value": "451027361"
+        },
+        {
+          "type": "ein",
+          "value": "010603214"
+        },
+        {
+          "type": "ein",
+          "value": "751250450"
+        },
+        {
+          "type": "ein",
+          "value": "383833117"
+        },
+        {
+          "type": "ein",
+          "value": "264178850"
+        }
+      ],
+      "npi_count": 92
+    },
+    {
+      "provider_group_count": 1,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "561303855"
+        }
+      ],
+      "npi_count": 2424
+    },
+    {
+      "provider_group_count": 4,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "201425596"
+        },
+        {
+          "type": "ein",
+          "value": "464823987"
+        },
+        {
+          "type": "ein",
+          "value": "731369586"
+        },
+        {
+          "type": "ein",
+          "value": "208549254"
+        }
+      ],
+      "npi_count": 5
+    },
+    {
+      "provider_group_count": 1,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "730717979"
+        }
+      ],
+      "npi_count": 1
+    },
+    {
+      "provider_group_count": 2,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "205908627"
+        },
+        {
+          "type": "ein",
+          "value": "731034824"
+        }
+      ],
+      "npi_count": 2
+    },
+    {
+      "provider_group_count": 20,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "831872200"
+        },
+        {
+          "type": "ein",
+          "value": "831886473"
+        },
+        {
+          "type": "ein",
+          "value": "844288037"
+        },
+        {
+          "type": "ein",
+          "value": "811988087"
+        },
+        {
+          "type": "ein",
+          "value": "831886652"
+        },
+        {
+          "type": "ein",
+          "value": "474292179"
+        },
+        {
+          "type": "ein",
+          "value": "813460167"
+        },
+        {
+          "type": "ein",
+          "value": "812004389"
+        },
+        {
+          "type": "ein",
+          "value": "463497111"
+        },
+        {
+          "type": "ein",
+          "value": "831871919"
+        },
+        {
+          "type": "ein",
+          "value": "812004022"
+        },
+        {
+          "type": "ein",
+          "value": "854234048"
+        },
+        {
+          "type": "ein",
+          "value": "824314476"
+        },
+        {
+          "type": "ein",
+          "value": "811988395"
+        },
+        {
+          "type": "ein",
+          "value": "845186465"
+        },
+        {
+          "type": "ein",
+          "value": "473488271"
+        },
+        {
+          "type": "ein",
+          "value": "851993985"
+        },
+        {
+          "type": "ein",
+          "value": "831872318"
+        },
+        {
+          "type": "ein",
+          "value": "831886165"
+        },
+        {
+          "type": "ein",
+          "value": "820714069"
+        }
+      ],
+      "npi_count": 20
+    },
+    {
+      "provider_group_count": 3,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "882946447"
+        },
+        {
+          "type": "ein",
+          "value": "731324163"
+        },
+        {
+          "type": "ein",
+          "value": "262522083"
+        }
+      ],
+      "npi_count": 3
+    },
+    {
+      "provider_group_count": 46,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "270083546"
+        },
+        {
+          "type": "ein",
+          "value": "208050913"
+        },
+        {
+          "type": "ein",
+          "value": "020600022"
+        },
+        {
+          "type": "ein",
+          "value": "851226515"
+        },
+        {
+          "type": "ein",
+          "value": "471682075"
+        },
+        {
+          "type": "ein",
+          "value": "204647944"
+        },
+        {
+          "type": "ein",
+          "value": "710906732"
+        },
+        {
+          "type": "ein",
+          "value": "871119481"
+        },
+        {
+          "type": "ein",
+          "value": "731617259"
+        },
+        {
+          "type": "ein",
+          "value": "731534836"
+        },
+        {
+          "type": "ein",
+          "value": "201591624"
+        },
+        {
+          "type": "ein",
+          "value": "731506639"
+        },
+        {
+          "type": "ein",
+          "value": "263559775"
+        },
+        {
+          "type": "ein",
+          "value": "464690432"
+        },
+        {
+          "type": "ein",
+          "value": "462627141"
+        },
+        {
+          "type": "ein",
+          "value": "760765509"
+        },
+        {
+          "type": "ein",
+          "value": "730992978"
+        },
+        {
+          "type": "ein",
+          "value": "731531714"
+        },
+        {
+          "type": "ein",
+          "value": "731148215"
+        },
+        {
+          "type": "ein",
+          "value": "852172338"
+        },
+        {
+          "type": "ein",
+          "value": "341788398"
+        },
+        {
+          "type": "ein",
+          "value": "923412795"
+        },
+        {
+          "type": "ein",
+          "value": "933123638"
+        },
+        {
+          "type": "ein",
+          "value": "731530234"
+        },
+        {
+          "type": "ein",
+          "value": "273251506"
+        },
+        {
+          "type": "ein",
+          "value": "922490215"
+        },
+        {
+          "type": "ein",
+          "value": "730568956"
+        },
+        {
+          "type": "ein",
+          "value": "851215423"
+        },
+        {
+          "type": "ein",
+          "value": "432115645"
+        },
+        {
+          "type": "ein",
+          "value": "260749995"
+        },
+        {
+          "type": "ein",
+          "value": "260749995"
+        },
+        {
+          "type": "ein",
+          "value": "721584635"
+        },
+        {
+          "type": "ein",
+          "value": "881165307"
+        },
+        {
+          "type": "ein",
+          "value": "731483633"
+        },
+        {
+          "type": "ein",
+          "value": "431333488"
+        },
+        {
+          "type": "ein",
+          "value": "812438582"
+        },
+        {
+          "type": "ein",
+          "value": "731615811"
+        },
+        {
+          "type": "ein",
+          "value": "851193794"
+        },
+        {
+          "type": "ein",
+          "value": "721546867"
+        },
+        {
+          "type": "ein",
+          "value": "731567657"
+        },
+        {
+          "type": "ein",
+          "value": "833228368"
+        },
+        {
+          "type": "ein",
+          "value": "731333173"
+        },
+        {
+          "type": "ein",
+          "value": "731619474"
+        },
+        {
+          "type": "ein",
+          "value": "731008550"
+        },
+        {
+          "type": "ein",
+          "value": "730927647"
+        },
+        {
+          "type": "ein",
+          "value": "736061037"
+        }
+      ],
+      "npi_count": 52
+    },
+    {
+      "provider_group_count": 1,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "731097102"
+        }
+      ],
+      "npi_count": 1
+    },
+    {
+      "provider_group_count": 1,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "651292990"
+        }
+      ],
+      "npi_count": 1
+    },
+    {
+      "provider_group_count": 1,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "710240352"
+        }
+      ],
+      "npi_count": 1
+    },
+    {
+      "provider_group_count": 8801,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "331689604"
+        },
+        {
+          "type": "ein",
+          "value": "464379200"
+        },
+        {
+          "type": "ein",
+          "value": "465036679"
+        },
+        {
+          "type": "ein",
+          "value": "470848038"
+        },
+        {
+          "type": "ein",
+          "value": "472312814"
+        },
+        {
+          "type": "ein",
+          "value": "731498332"
+        },
+        {
+          "type": "ein",
+          "value": "750867304"
+        },
+        {
+          "type": "ein",
+          "value": "751825132"
+        },
+        {
+          "type": "ein",
+          "value": "800825201"
+        },
+        {
+          "type": "ein",
+          "value": "824019349"
+        },
+        {
+          "type": "ein",
+          "value": "842262173"
+        },
+        {
+          "type": "ein",
+          "value": "842471023"
+        },
+        {
+          "type": "ein",
+          "value": "880862704"
+        },
+        {
+          "type": "ein",
+          "value": "990631695"
+        },
+        {
+          "type": "ein",
+          "value": "993141896"
+        },
+        {
+          "type": "ein",
+          "value": "208489894"
+        },
+        {
+          "type": "ein",
+          "value": "333018995"
+        },
+        {
+          "type": "ein",
+          "value": "363771769"
+        },
+        {
+          "type": "ein",
+          "value": "413786979"
+        },
+        {
+          "type": "ein",
+          "value": "431333488"
+        },
+        {
+          "type": "ein",
+          "value": "464839466"
+        },
+        {
+          "type": "ein",
+          "value": "465073507"
+        },
+        {
+          "type": "ein",
+          "value": "465235657"
+        },
+        {
+          "type": "ein",
+          "value": "593271823"
+        },
+        {
+          "type": "ein",
+          "value": "731019104"
+        },
+        {
+          "type": "ein",
+          "value": "731488884"
+        },
+        {
+          "type": "ein",
+          "value": "752775798"
+        },
+        {
+          "type": "ein",
+          "value": "752926146"
+        },
+        {
+          "type": "ein",
+          "value": "810854461"
+        },
+        {
+          "type": "ein",
+          "value": "810867033"
+        },
+        {
+          "type": "ein",
+          "value": "812438582"
+        },
+        {
+          "type": "ein",
+          "value": "812711921"
+        },
+        {
+          "type": "ein",
+          "value": "813803783"
+        },
+        {
+          "type": "ein",
+          "value": "813890837"
+        },
+        {
+          "type": "ein",
+          "value": "823312066"
+        },
+        {
+          "type": "ein",
+          "value": "832856533"
+        },
+        {
+          "type": "ein",
+          "value": "853372272"
+        },
+        {
+          "type": "ein",
+          "value": "902379913"
+        },
+        {
+          "type": "ein",
+          "value": "198443864"
+        },
+        {
+          "type": "ein",
+          "value": "262577400"
+        },
+        {
+          "type": "ein",
+          "value": "264065540"
+        },
+        {
+          "type": "ein",
+          "value": "412617711"
+        },
+        {
+          "type": "ein",
+          "value": "454990391"
+        },
+        {
+          "type": "ein",
+          "value": "464504901"
+        },
+        {
+          "type": "ein",
+          "value": "471240559"
+        },
+        {
+          "type": "ein",
+          "value": "486010360"
+        },
+        {
+          "type": "ein",
+          "value": "500802267"
+        },
+        {
+          "type": "ein",
+          "value": "810378200"
+        },
+        {
+          "type": "ein",
+          "value": "834393883"
+        },
+        {
+          "type": "ein",
+          "value": "201747306"
+        },
+        {
+          "type": "ein",
+          "value": "263464797"
+        },
+        {
+          "type": "ein",
+          "value": "274524143"
+        },
+        {
+          "type": "ein",
+          "value": "300543430"
+        },
+        {
+          "type": "ein",
+          "value": "334169218"
+        },
+        {
+          "type": "ein",
+          "value": "433049323"
+        },
+        {
+          "type": "ein",
+          "value": "447045730"
+        },
+        {
+          "type": "ein",
+          "value": "453116270"
+        },
+        {
+          "type": "ein",
+          "value": "455579111"
+        },
+        {
+          "type": "ein",
+          "value": "460546638"
+        },
+        {
+          "type": "ein",
+          "value": "465419514"
+        },
+        {
+          "type": "ein",
+          "value": "471578986"
+        },
+        {
+          "type": "ein",
+          "value": "520989282"
+        },
+        {
+          "type": "ein",
+          "value": "520989282"
+        },
+        {
+          "type": "ein",
+          "value": "604096797"
+        },
+        {
+          "type": "ein",
+          "value": "634017243"
+        },
+        {
+          "type": "ein",
+          "value": "731193626"
+        },
+        {
+          "type": "ein",
+          "value": "731321032"
+        },
+        {
+          "type": "ein",
+          "value": "752863888"
+        },
+        {
+          "type": "ein",
+          "value": "812549031"
+        },
+        {
+          "type": "ein",
+          "value": "813127970"
+        },
+        {
+          "type": "ein",
+          "value": "813502486"
+        },
+        {
+          "type": "ein",
+          "value": "852089365"
+        },
+        {
+          "type": "ein",
+          "value": "923818310"
+        },
+        {
+          "type": "ein",
+          "value": "993592559"
+        },
+        {
+          "type": "ein",
+          "value": "208114583"
+        },
+        {
+          "type": "ein",
+          "value": "333245949"
+        },
+        {
+          "type": "ein",
+          "value": "453792437"
+        },
+        {
+          "type": "ein",
+          "value": "453952572"
+        },
+        {
+          "type": "ein",
+          "value": "471606016"
+        },
+        {
+          "type": "ein",
+          "value": "731582432"
+        },
+        {
+          "type": "ein",
+          "value": "813249663"
+        },
+        {
+          "type": "ein",
+          "value": "871638750"
+        },
+        {
+          "type": "ein",
+          "value": "873025573"
+        },
+        {
+          "type": "ein",
+          "value": "900638314"
+        },
+        {
+          "type": "ein",
+          "value": "208210278"
+        },
+        {
+          "type": "ein",
+          "value": "414357157"
+        },
+        {
+          "type": "ein",
+          "value": "461915169"
+        },
+        {
+          "type": "ein",
+          "value": "731528728"
+        },
+        {
+          "type": "ein",
+          "value": "812133741"
+        },
+        {
+          "type": "ein",
+          "value": "825069308"
+        },
+        {
+          "type": "ein",
+          "value": "873318370"
+        },
+        {
+          "type": "ein",
+          "value": "010823557"
+        },
+        {
+          "type": "ein",
+          "value": "157406069"
+        },
+        {
+          "type": "ein",
+          "value": "334592738"
+        },
+        {
+          "type": "ein",
+          "value": "394981144"
+        },
+        {
+          "type": "ein",
+          "value": "412007905"
+        },
+        {
+          "type": "ein",
+          "value": "442627003"
+        },
+        {
+          "type": "ein",
+          "value": "445544575"
+        },
+        {
+          "type": "ein",
+          "value": "447065620"
+        },
+        {
+          "type": "ein",
+          "value": "454322274"
+        },
+        {
+          "type": "ein",
+          "value": "462803967"
+        },
+        {
+          "type": "ein",
+          "value": "465208971"
+        },
+        {
+          "type": "ein",
+          "value": "474303216"
+        },
+        {
+          "type": "ein",
+          "value": "730476561"
+        },
+        {
+          "type": "ein",
+          "value": "730801389"
+        },
+        {
+          "type": "ein",
+          "value": "731297664"
+        },
+        {
+          "type": "ein",
+          "value": "731579994"
+        },
+        {
+          "type": "ein",
+          "value": "752613493"
+        },
+        {
+          "type": "ein",
+          "value": "871082346"
+        },
+        {
+          "type": "ein",
+          "value": "881858450"
+        },
+        {
+          "type": "ein",
+          "value": "933271036"
+        },
+        {
+          "type": "ein",
+          "value": "203093675"
+        },
+        {
+          "type": "ein",
+          "value": "263966062"
+        },
+        {
+          "type": "ein",
+          "value": "411346366"
+        },
+        {
+          "type": "ein",
+          "value": "454406785"
+        },
+        {
+          "type": "ein",
+          "value": "475469636"
+        },
+        {
+          "type": "ein",
+          "value": "731048272"
+        },
+        {
+          "type": "ein",
+          "value": "731597186"
+        },
+        {
+          "type": "ein",
+          "value": "752608036"
+        },
+        {
+          "type": "ein",
+          "value": "810940547"
+        },
+        {
+          "type": "ein",
+          "value": "824457730"
+        },
+        {
+          "type": "ein",
+          "value": "863598873"
+        },
+        {
+          "type": "ein",
+          "value": "882986574"
+        },
+        {
+          "type": "ein",
+          "value": "883573263"
+        },
+        {
+          "type": "ein",
+          "value": "208986980"
+        },
+        {
+          "type": "ein",
+          "value": "270556554"
+        },
+        {
+          "type": "ein",
+          "value": "352523383"
+        },
+        {
+          "type": "ein",
+          "value": "392613051"
+        },
+        {
+          "type": "ein",
+          "value": "412982714"
+        },
+        {
+          "type": "ein",
+          "value": "453446096"
+        },
+        {
+          "type": "ein",
+          "value": "464108711"
+        },
+        {
+          "type": "ein",
+          "value": "621637129"
+        },
+        {
+          "type": "ein",
+          "value": "731241314"
+        },
+        {
+          "type": "ein",
+          "value": "731521735"
+        },
+        {
+          "type": "ein",
+          "value": "843749978"
+        },
+        {
+          "type": "ein",
+          "value": "854395207"
+        },
+        {
+          "type": "ein",
+          "value": "863111817"
+        },
+        {
+          "type": "ein",
+          "value": "882158097"
+        },
+        {
+          "type": "ein",
+          "value": "921451253"
+        },
+        {
+          "type": "ein",
+          "value": "933748735"
+        },
+        {
+          "type": "ein",
+          "value": "200982083"
+        },
+        {
+          "type": "ein",
+          "value": "260499023"
+        },
+        {
+          "type": "ein",
+          "value": "260799572"
+        },
+        {
+          "type": "ein",
+          "value": "447084457"
+        },
+        {
+          "type": "ein",
+          "value": "452096400"
+        },
+        {
+          "type": "ein",
+          "value": "452750258"
+        },
+        {
+          "type": "ein",
+          "value": "452799971"
+        },
+        {
+          "type": "ein",
+          "value": "591773262"
+        },
+        {
+          "type": "ein",
+          "value": "743071230"
+        },
+        {
+          "type": "ein",
+          "value": "815254937"
+        },
+        {
+          "type": "ein",
+          "value": "880547083"
+        },
+        {
+          "type": "ein",
+          "value": "932010877"
+        },
+        {
+          "type": "ein",
+          "value": "261747996"
+        },
+        {
+          "type": "ein",
+          "value": "301038252"
+        },
+        {
+          "type": "ein",
+          "value": "320202264"
+        },
+        {
+          "type": "ein",
+          "value": "383702009"
+        },
+        {
+          "type": "ein",
+          "value": "430926975"
+        },
+        {
+          "type": "ein",
+          "value": "472912503"
+        },
+        {
+          "type": "ein",
+          "value": "474090125"
+        },
+        {
+          "type": "ein",
+          "value": "562638508"
+        },
+        {
+          "type": "ein",
+          "value": "592091713"
+        },
+        {
+          "type": "ein",
+          "value": "731507624"
+        },
+        {
+          "type": "ein",
+          "value": "752888880"
+        },
+        {
+          "type": "ein",
+          "value": "810548866"
+        },
+        {
+          "type": "ein",
+          "value": "822407025"
+        },
+        {
+          "type": "ein",
+          "value": "830639774"
+        },
+        {
+          "type": "ein",
+          "value": "843286973"
+        },
+        {
+          "type": "ein",
+          "value": "863175323"
+        },
+        {
+          "type": "ein",
+          "value": "863748010"
+        },
+        {
+          "type": "ein",
+          "value": "884154285"
+        },
+        {
+          "type": "ein",
+          "value": "932826081"
+        },
+        {
+          "type": "ein",
+          "value": "933089573"
+        },
+        {
+          "type": "ein",
+          "value": "991324646"
+        },
+        {
+          "type": "ein",
+          "value": "202003029"
+        },
+        {
+          "type": "ein",
+          "value": "442725880"
+        },
+        {
+          "type": "ein",
+          "value": "442725880"
+        },
+        {
+          "type": "ein",
+          "value": "455350362"
+        },
+        {
+          "type": "ein",
+          "value": "461412128"
+        },
+        {
+          "type": "ein",
+          "value": "461848035"
+        },
+        {
+          "type": "ein",
+          "value": "473646676"
+        },
+        {
+          "type": "ein",
+          "value": "710799125"
+        },
+        {
+          "type": "ein",
+          "value": "730725208"
+        },
+        {
+          "type": "ein",
+          "value": "731448363"
+        },
+        {
+          "type": "ein",
+          "value": "731564717"
+        },
+        {
+          "type": "ein",
+          "value": "731602133"
+        },
+        {
+          "type": "ein",
+          "value": "883005006"
+        },
+        {
+          "type": "ein",
+          "value": "932288203"
+        },
+        {
+          "type": "ein",
+          "value": "990895419"
+        },
+        {
+          "type": "ein",
+          "value": "061700992"
+        },
+        {
+          "type": "ein",
+          "value": "263436292"
+        },
+        {
+          "type": "ein",
+          "value": "364530794"
+        },
+        {
+          "type": "ein",
+          "value": "394827717"
+        },
+        {
+          "type": "ein",
+          "value": "454100911"
+        },
+        {
+          "type": "ein",
+          "value": "462103258"
+        },
+        {
+          "type": "ein",
+          "value": "472546734"
+        },
+        {
+          "type": "ein",
+          "value": "731452498"
+        },
+        {
+          "type": "ein",
+          "value": "736005281"
+        },
+        {
+          "type": "ein",
+          "value": "814743176"
+        },
+        {
+          "type": "ein",
+          "value": "833934290"
+        },
+        {
+          "type": "ein",
+          "value": "872248285"
+        }
+      ],
+      "npi_count": 3536,
+      "provider_groups_truncated": true
+    },
+    {
+      "provider_group_count": 83,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "736005264"
+        },
+        {
+          "type": "ein",
+          "value": "452349042"
+        },
+        {
+          "type": "ein",
+          "value": "731420807"
+        },
+        {
+          "type": "ein",
+          "value": "923945003"
+        },
+        {
+          "type": "ein",
+          "value": "730752089"
+        },
+        {
+          "type": "ein",
+          "value": "811555861"
+        },
+        {
+          "type": "ein",
+          "value": "274097152"
+        },
+        {
+          "type": "ein",
+          "value": "731414435"
+        },
+        {
+          "type": "ein",
+          "value": "756004221"
+        },
+        {
+          "type": "ein",
+          "value": "473895600"
+        },
+        {
+          "type": "ein",
+          "value": "452652907"
+        },
+        {
+          "type": "ein",
+          "value": "452562334"
+        },
+        {
+          "type": "ein",
+          "value": "811171854"
+        },
+        {
+          "type": "ein",
+          "value": "736108891"
+        },
+        {
+          "type": "ein",
+          "value": "510558662"
+        },
+        {
+          "type": "ein",
+          "value": "843392339"
+        },
+        {
+          "type": "ein",
+          "value": "811505136"
+        },
+        {
+          "type": "ein",
+          "value": "741603120"
+        },
+        {
+          "type": "ein",
+          "value": "760153629"
+        },
+        {
+          "type": "ein",
+          "value": "753127855"
+        },
+        {
+          "type": "ein",
+          "value": "756000602"
+        },
+        {
+          "type": "ein",
+          "value": "843969225"
+        },
+        {
+          "type": "ein",
+          "value": "730724546"
+        },
+        {
+          "type": "ein",
+          "value": "680632560"
+        },
+        {
+          "type": "ein",
+          "value": "731405905"
+        },
+        {
+          "type": "ein",
+          "value": "474105120"
+        },
+        {
+          "type": "ein",
+          "value": "412048192"
+        },
+        {
+          "type": "ein",
+          "value": "861120644"
+        },
+        {
+          "type": "ein",
+          "value": "461353294"
+        },
+        {
+          "type": "ein",
+          "value": "472454941"
+        },
+        {
+          "type": "ein",
+          "value": "751250450"
+        },
+        {
+          "type": "ein",
+          "value": "300375287"
+        },
+        {
+          "type": "ein",
+          "value": "472238140"
+        },
+        {
+          "type": "ein",
+          "value": "800398095"
+        },
+        {
+          "type": "ein",
+          "value": "260355620"
+        },
+        {
+          "type": "ein",
+          "value": "204768916"
+        },
+        {
+          "type": "ein",
+          "value": "510558665"
+        },
+        {
+          "type": "ein",
+          "value": "800398085"
+        },
+        {
+          "type": "ein",
+          "value": "223928951"
+        },
+        {
+          "type": "ein",
+          "value": "731420836"
+        },
+        {
+          "type": "ein",
+          "value": "730720109"
+        },
+        {
+          "type": "ein",
+          "value": "731420810"
+        },
+        {
+          "type": "ein",
+          "value": "571236368"
+        },
+        {
+          "type": "ein",
+          "value": "861122898"
+        },
+        {
+          "type": "ein",
+          "value": "931668523"
+        },
+        {
+          "type": "ein",
+          "value": "274012595"
+        },
+        {
+          "type": "ein",
+          "value": "731516222"
+        },
+        {
+          "type": "ein",
+          "value": "562509014"
+        },
+        {
+          "type": "ein",
+          "value": "731478465"
+        },
+        {
+          "type": "ein",
+          "value": "263251025"
+        },
+        {
+          "type": "ein",
+          "value": "731559842"
+        },
+        {
+          "type": "ein",
+          "value": "731354510"
+        },
+        {
+          "type": "ein",
+          "value": "814266447"
+        },
+        {
+          "type": "ein",
+          "value": "731100165"
+        },
+        {
+          "type": "ein",
+          "value": "274012648"
+        },
+        {
+          "type": "ein",
+          "value": "202797853"
+        },
+        {
+          "type": "ein",
+          "value": "731420808"
+        },
+        {
+          "type": "ein",
+          "value": "731021682"
+        },
+        {
+          "type": "ein",
+          "value": "731478463"
+        },
+        {
+          "type": "ein",
+          "value": "833324861"
+        },
+        {
+          "type": "ein",
+          "value": "830756737"
+        },
+        {
+          "type": "ein",
+          "value": "861120641"
+        },
+        {
+          "type": "ein",
+          "value": "731418363"
+        },
+        {
+          "type": "ein",
+          "value": "223928955"
+        },
+        {
+          "type": "ein",
+          "value": "208765235"
+        },
+        {
+          "type": "ein",
+          "value": "461194403"
+        },
+        {
+          "type": "ein",
+          "value": "510558669"
+        },
+        {
+          "type": "ein",
+          "value": "510558660"
+        },
+        {
+          "type": "ein",
+          "value": "320357141"
+        },
+        {
+          "type": "ein",
+          "value": "923902205"
+        },
+        {
+          "type": "ein",
+          "value": "874514045"
+        },
+        {
+          "type": "ein",
+          "value": "203697211"
+        },
+        {
+          "type": "ein",
+          "value": "833234825"
+        },
+        {
+          "type": "ein",
+          "value": "461654925"
+        },
+        {
+          "type": "ein",
+          "value": "223928953"
+        },
+        {
+          "type": "ein",
+          "value": "830407489"
+        },
+        {
+          "type": "ein",
+          "value": "731420811"
+        },
+        {
+          "type": "ein",
+          "value": "736005370"
+        },
+        {
+          "type": "ein",
+          "value": "843405547"
+        },
+        {
+          "type": "ein",
+          "value": "861120643"
+        },
+        {
+          "type": "ein",
+          "value": "223928956"
+        },
+        {
+          "type": "ein",
+          "value": "461212407"
+        },
+        {
+          "type": "ein",
+          "value": "731429454"
+        }
+      ],
+      "npi_count": 101
+    },
+    {
+      "provider_group_count": 8,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "480698644"
+        },
+        {
+          "type": "ein",
+          "value": "731622831"
+        },
+        {
+          "type": "ein",
+          "value": "860296211"
+        },
+        {
+          "type": "ein",
+          "value": "710655753"
+        },
+        {
+          "type": "ein",
+          "value": "474897030"
+        },
+        {
+          "type": "ein",
+          "value": "731223304"
+        },
+        {
+          "type": "ein",
+          "value": "450463188"
+        },
+        {
+          "type": "ein",
+          "value": "736061037"
+        }
+      ],
+      "npi_count": 8
+    },
+    {
+      "provider_group_count": 38,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "831422749"
+        },
+        {
+          "type": "ein",
+          "value": "452958889"
+        },
+        {
+          "type": "ein",
+          "value": "462288155"
+        },
+        {
+          "type": "ein",
+          "value": "453829448"
+        },
+        {
+          "type": "ein",
+          "value": "843945620"
+        },
+        {
+          "type": "ein",
+          "value": "473577156"
+        },
+        {
+          "type": "ein",
+          "value": "853332345"
+        },
+        {
+          "type": "ein",
+          "value": "274381678"
+        },
+        {
+          "type": "ein",
+          "value": "810872673"
+        },
+        {
+          "type": "ein",
+          "value": "731008550"
+        },
+        {
+          "type": "ein",
+          "value": "814214921"
+        },
+        {
+          "type": "ein",
+          "value": "460891332"
+        },
+        {
+          "type": "ein",
+          "value": "730927647"
+        },
+        {
+          "type": "ein",
+          "value": "620850498"
+        },
+        {
+          "type": "ein",
+          "value": "273163429"
+        },
+        {
+          "type": "ein",
+          "value": "273314976"
+        },
+        {
+          "type": "ein",
+          "value": "263778478"
+        },
+        {
+          "type": "ein",
+          "value": "710804127"
+        },
+        {
+          "type": "ein",
+          "value": "043412519"
+        },
+        {
+          "type": "ein",
+          "value": "273735404"
+        },
+        {
+          "type": "ein",
+          "value": "731538589"
+        },
+        {
+          "type": "ein",
+          "value": "852199568"
+        },
+        {
+          "type": "ein",
+          "value": "203035983"
+        },
+        {
+          "type": "ein",
+          "value": "432074310"
+        },
+        {
+          "type": "ein",
+          "value": "203918366"
+        },
+        {
+          "type": "ein",
+          "value": "383862800"
+        },
+        {
+          "type": "ein",
+          "value": "272561015"
+        },
+        {
+          "type": "ein",
+          "value": "271243752"
+        },
+        {
+          "type": "ein",
+          "value": "731235996"
+        },
+        {
+          "type": "ein",
+          "value": "850442957"
+        },
+        {
+          "type": "ein",
+          "value": "813550814"
+        },
+        {
+          "type": "ein",
+          "value": "364772793"
+        },
+        {
+          "type": "ein",
+          "value": "730568956"
+        },
+        {
+          "type": "ein",
+          "value": "486075762"
+        },
+        {
+          "type": "ein",
+          "value": "462956460"
+        },
+        {
+          "type": "ein",
+          "value": "731587050"
+        },
+        {
+          "type": "ein",
+          "value": "736045246"
+        },
+        {
+          "type": "ein",
+          "value": "043017363"
+        }
+      ],
+      "npi_count": 59
+    },
+    {
+      "provider_group_count": 3,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "730927647"
+        },
+        {
+          "type": "ein",
+          "value": "736119841"
+        },
+        {
+          "type": "ein",
+          "value": "731440267"
+        }
+      ],
+      "npi_count": 6
+    },
+    {
+      "provider_group_count": 2,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "731008550"
+        },
+        {
+          "type": "ein",
+          "value": "731500629"
+        }
+      ],
+      "npi_count": 2
+    },
+    {
+      "provider_group_count": 153,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "161447141"
+        },
+        {
+          "type": "ein",
+          "value": "760418077"
+        },
+        {
+          "type": "ein",
+          "value": "593364698"
+        },
+        {
+          "type": "ein",
+          "value": "470376487"
+        },
+        {
+          "type": "ein",
+          "value": "272466786"
+        },
+        {
+          "type": "ein",
+          "value": "720423660"
+        },
+        {
+          "type": "ein",
+          "value": "630810292"
+        },
+        {
+          "type": "ein",
+          "value": "710744870"
+        },
+        {
+          "type": "ein",
+          "value": "016001944"
+        },
+        {
+          "type": "ein",
+          "value": "300507027"
+        },
+        {
+          "type": "ein",
+          "value": "820581684"
+        },
+        {
+          "type": "ein",
+          "value": "236014856"
+        },
+        {
+          "type": "ein",
+          "value": "900129379"
+        },
+        {
+          "type": "ein",
+          "value": "810533920"
+        },
+        {
+          "type": "ein",
+          "value": "870212712"
+        },
+        {
+          "type": "ein",
+          "value": "731374986"
+        },
+        {
+          "type": "ein",
+          "value": "840467291"
+        },
+        {
+          "type": "ein",
+          "value": "850416296"
+        },
+        {
+          "type": "ein",
+          "value": "580586008"
+        },
+        {
+          "type": "ein",
+          "value": "132972977"
+        },
+        {
+          "type": "ein",
+          "value": "980410068"
+        },
+        {
+          "type": "ein",
+          "value": "330579034"
+        },
+        {
+          "type": "ein",
+          "value": "820581675"
+        },
+        {
+          "type": "ein",
+          "value": "820581670"
+        },
+        {
+          "type": "ein",
+          "value": "731184157"
+        },
+        {
+          "type": "ein",
+          "value": "820581674"
+        },
+        {
+          "type": "ein",
+          "value": "571001052"
+        },
+        {
+          "type": "ein",
+          "value": "113672127"
+        },
+        {
+          "type": "ein",
+          "value": "582091280"
+        },
+        {
+          "type": "ein",
+          "value": "730786966"
+        },
+        {
+          "type": "ein",
+          "value": "430687806"
+        },
+        {
+          "type": "ein",
+          "value": "331007777"
+        },
+        {
+          "type": "ein",
+          "value": "510404210"
+        },
+        {
+          "type": "ein",
+          "value": "730955756"
+        },
+        {
+          "type": "ein",
+          "value": "731553050"
+        },
+        {
+          "type": "ein",
+          "value": "820465077"
+        },
+        {
+          "type": "ein",
+          "value": "384058642"
+        },
+        {
+          "type": "ein",
+          "value": "911814157"
+        },
+        {
+          "type": "ein",
+          "value": "951645403"
+        },
+        {
+          "type": "ein",
+          "value": "741146946"
+        },
+        {
+          "type": "ein",
+          "value": "320034801"
+        },
+        {
+          "type": "ein",
+          "value": "610990338"
+        },
+        {
+          "type": "ein",
+          "value": "860719852"
+        },
+        {
+          "type": "ein",
+          "value": "730945447"
+        },
+        {
+          "type": "ein",
+          "value": "460227571"
+        },
+        {
+          "type": "ein",
+          "value": "742934770"
+        },
+        {
+          "type": "ein",
+          "value": "870372919"
+        },
+        {
+          "type": "ein",
+          "value": "752510465"
+        },
+        {
+          "type": "ein",
+          "value": "730930652"
+        },
+        {
+          "type": "ein",
+          "value": "472573132"
+        },
+        {
+          "type": "ein",
+          "value": "730579648"
+        },
+        {
+          "type": "ein",
+          "value": "521120584"
+        },
+        {
+          "type": "ein",
+          "value": "830168494"
+        },
+        {
+          "type": "ein",
+          "value": "541738443"
+        },
+        {
+          "type": "ein",
+          "value": "730757033"
+        },
+        {
+          "type": "ein",
+          "value": "850434150"
+        },
+        {
+          "type": "ein",
+          "value": "043446288"
+        },
+        {
+          "type": "ein",
+          "value": "251715951"
+        },
+        {
+          "type": "ein",
+          "value": "860101019"
+        },
+        {
+          "type": "ein",
+          "value": "223858277"
+        },
+        {
+          "type": "ein",
+          "value": "820581677"
+        },
+        {
+          "type": "ein",
+          "value": "582044408"
+        },
+        {
+          "type": "ein",
+          "value": "640836318"
+        },
+        {
+          "type": "ein",
+          "value": "593209933"
+        },
+        {
+          "type": "ein",
+          "value": "275346290"
+        },
+        {
+          "type": "ein",
+          "value": "883331074"
+        },
+        {
+          "type": "ein",
+          "value": "061439001"
+        },
+        {
+          "type": "ein",
+          "value": "363957782"
+        },
+        {
+          "type": "ein",
+          "value": "721599805"
+        },
+        {
+          "type": "ein",
+          "value": "310540155"
+        },
+        {
+          "type": "ein",
+          "value": "742452845"
+        },
+        {
+          "type": "ein",
+          "value": "931191708"
+        },
+        {
+          "type": "ein",
+          "value": "840832294"
+        },
+        {
+          "type": "ein",
+          "value": "521876016"
+        },
+        {
+          "type": "ein",
+          "value": "742791419"
+        },
+        {
+          "type": "ein",
+          "value": "850434679"
+        },
+        {
+          "type": "ein",
+          "value": "412100162"
+        },
+        {
+          "type": "ein",
+          "value": "720411414"
+        },
+        {
+          "type": "ein",
+          "value": "770404430"
+        },
+        {
+          "type": "ein",
+          "value": "941160824"
+        },
+        {
+          "type": "ein",
+          "value": "820581686"
+        },
+        {
+          "type": "ein",
+          "value": "731509406"
+        },
+        {
+          "type": "ein",
+          "value": "820581676"
+        },
+        {
+          "type": "ein",
+          "value": "751616212"
+        },
+        {
+          "type": "ein",
+          "value": "891123717"
+        },
+        {
+          "type": "ein",
+          "value": "731583221"
+        },
+        {
+          "type": "ein",
+          "value": "570473956"
+        },
+        {
+          "type": "ein",
+          "value": "383146294"
+        },
+        {
+          "type": "ein",
+          "value": "460429218"
+        },
+        {
+          "type": "ein",
+          "value": "750823429"
+        },
+        {
+          "type": "ein",
+          "value": "562304427"
+        },
+        {
+          "type": "ein",
+          "value": "640836707"
+        },
+        {
+          "type": "ein",
+          "value": "521929894"
+        },
+        {
+          "type": "ein",
+          "value": "020598857"
+        },
+        {
+          "type": "ein",
+          "value": "521989393"
+        },
+        {
+          "type": "ein",
+          "value": "920153820"
+        },
+        {
+          "type": "ein",
+          "value": "383149486"
+        },
+        {
+          "type": "ein",
+          "value": "593206683"
+        },
+        {
+          "type": "ein",
+          "value": "521855761"
+        },
+        {
+          "type": "ein",
+          "value": "953625072"
+        },
+        {
+          "type": "ein",
+          "value": "412223518"
+        },
+        {
+          "type": "ein",
+          "value": "593496473"
+        },
+        {
+          "type": "ein",
+          "value": "371354841"
+        },
+        {
+          "type": "ein",
+          "value": "911636568"
+        },
+        {
+          "type": "ein",
+          "value": "251799096"
+        },
+        {
+          "type": "ein",
+          "value": "820581681"
+        },
+        {
+          "type": "ein",
+          "value": "620478102"
+        },
+        {
+          "type": "ein",
+          "value": "411768149"
+        },
+        {
+          "type": "ein",
+          "value": "223410427"
+        },
+        {
+          "type": "ein",
+          "value": "860096758"
+        },
+        {
+          "type": "ein",
+          "value": "731097102"
+        },
+        {
+          "type": "ein",
+          "value": "860096757"
+        },
+        {
+          "type": "ein",
+          "value": "481164803"
+        },
+        {
+          "type": "ein",
+          "value": "620484828"
+        },
+        {
+          "type": "ein",
+          "value": "352286445"
+        },
+        {
+          "type": "ein",
+          "value": "820581689"
+        },
+        {
+          "type": "ein",
+          "value": "810233746"
+        },
+        {
+          "type": "ein",
+          "value": "731357965"
+        },
+        {
+          "type": "ein",
+          "value": "061781260"
+        },
+        {
+          "type": "ein",
+          "value": "710548518"
+        },
+        {
+          "type": "ein",
+          "value": "593267519"
+        },
+        {
+          "type": "ein",
+          "value": "680558374"
+        },
+        {
+          "type": "ein",
+          "value": "730766778"
+        },
+        {
+          "type": "ein",
+          "value": "931191721"
+        },
+        {
+          "type": "ein",
+          "value": "581991696"
+        },
+        {
+          "type": "ein",
+          "value": "436173947"
+        },
+        {
+          "type": "ein",
+          "value": "593214855"
+        },
+        {
+          "type": "ein",
+          "value": "390817515"
+        },
+        {
+          "type": "ein",
+          "value": "910565166"
+        },
+        {
+          "type": "ein",
+          "value": "521856279"
+        },
+        {
+          "type": "ein",
+          "value": "941179505"
+        },
+        {
+          "type": "ein",
+          "value": "311432715"
+        },
+        {
+          "type": "ein",
+          "value": "731588323"
+        },
+        {
+          "type": "ein",
+          "value": "731029082"
+        },
+        {
+          "type": "ein",
+          "value": "481251885"
+        },
+        {
+          "type": "ein",
+          "value": "850105497"
+        },
+        {
+          "type": "ein",
+          "value": "541746723"
+        },
+        {
+          "type": "ein",
+          "value": "365004579"
+        },
+        {
+          "type": "ein",
+          "value": "541765393"
+        },
+        {
+          "type": "ein",
+          "value": "630288981"
+        },
+        {
+          "type": "ein",
+          "value": "742112082"
+        },
+        {
+          "type": "ein",
+          "value": "931127631"
+        },
+        {
+          "type": "ein",
+          "value": "730717979"
+        },
+        {
+          "type": "ein",
+          "value": "883011074"
+        },
+        {
+          "type": "ein",
+          "value": "680316535"
+        },
+        {
+          "type": "ein",
+          "value": "830337099"
+        },
+        {
+          "type": "ein",
+          "value": "841247130"
+        },
+        {
+          "type": "ein",
+          "value": "756108647"
+        },
+        {
+          "type": "ein",
+          "value": "820581682"
+        },
+        {
+          "type": "ein",
+          "value": "880059762"
+        },
+        {
+          "type": "ein",
+          "value": "237262137"
+        },
+        {
+          "type": "ein",
+          "value": "570963451"
+        },
+        {
+          "type": "ein",
+          "value": "311278085"
+        }
+      ],
+      "npi_count": 140770
+    },
+    {
+      "provider_group_count": 1,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "730955756"
+        }
+      ],
+      "npi_count": 1
+    },
+    {
+      "provider_group_count": 1,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "200368759"
+        }
+      ],
+      "npi_count": 1
+    },
+    {
+      "provider_group_count": 9,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "262657184"
+        },
+        {
+          "type": "ein",
+          "value": "813283459"
+        },
+        {
+          "type": "ein",
+          "value": "730618672"
+        },
+        {
+          "type": "ein",
+          "value": "453673502"
+        },
+        {
+          "type": "ein",
+          "value": "431704371"
+        },
+        {
+          "type": "ein",
+          "value": "731108774"
+        },
+        {
+          "type": "ein",
+          "value": "813249663"
+        },
+        {
+          "type": "ein",
+          "value": "824935382"
+        },
+        {
+          "type": "ein",
+          "value": "843910477"
+        }
+      ],
+      "npi_count": 12
+    },
+    {
+      "provider_group_count": 1,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "736617937"
+        }
+      ],
+      "npi_count": 1
+    },
+    {
+      "provider_group_count": 1,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "854032532"
+        }
+      ],
+      "npi_count": 1
+    },
+    {
+      "provider_group_count": 75,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "202528490"
+        },
+        {
+          "type": "ein",
+          "value": "472453025"
+        },
+        {
+          "type": "ein",
+          "value": "822255229"
+        },
+        {
+          "type": "ein",
+          "value": "731452371"
+        },
+        {
+          "type": "ein",
+          "value": "831362479"
+        },
+        {
+          "type": "ein",
+          "value": "273053996"
+        },
+        {
+          "type": "ein",
+          "value": "200469705"
+        },
+        {
+          "type": "ein",
+          "value": "333159835"
+        },
+        {
+          "type": "ein",
+          "value": "813775233"
+        },
+        {
+          "type": "ein",
+          "value": "853643949"
+        },
+        {
+          "type": "ein",
+          "value": "843880872"
+        },
+        {
+          "type": "ein",
+          "value": "752730666"
+        },
+        {
+          "type": "ein",
+          "value": "731221077"
+        },
+        {
+          "type": "ein",
+          "value": "431527254"
+        },
+        {
+          "type": "ein",
+          "value": "473510624"
+        },
+        {
+          "type": "ein",
+          "value": "752917581"
+        },
+        {
+          "type": "ein",
+          "value": "822413483"
+        },
+        {
+          "type": "ein",
+          "value": "271659546"
+        },
+        {
+          "type": "ein",
+          "value": "811367583"
+        },
+        {
+          "type": "ein",
+          "value": "454035622"
+        },
+        {
+          "type": "ein",
+          "value": "731599085"
+        },
+        {
+          "type": "ein",
+          "value": "730983678"
+        },
+        {
+          "type": "ein",
+          "value": "262814211"
+        },
+        {
+          "type": "ein",
+          "value": "731572896"
+        },
+        {
+          "type": "ein",
+          "value": "201584968"
+        },
+        {
+          "type": "ein",
+          "value": "461871794"
+        },
+        {
+          "type": "ein",
+          "value": "845048943"
+        },
+        {
+          "type": "ein",
+          "value": "202036160"
+        },
+        {
+          "type": "ein",
+          "value": "731205988"
+        },
+        {
+          "type": "ein",
+          "value": "262652980"
+        },
+        {
+          "type": "ein",
+          "value": "203590535"
+        },
+        {
+          "type": "ein",
+          "value": "621600425"
+        },
+        {
+          "type": "ein",
+          "value": "731415709"
+        },
+        {
+          "type": "ein",
+          "value": "731622427"
+        },
+        {
+          "type": "ein",
+          "value": "923326615"
+        },
+        {
+          "type": "ein",
+          "value": "820817194"
+        },
+        {
+          "type": "ein",
+          "value": "861507485"
+        },
+        {
+          "type": "ein",
+          "value": "752807190"
+        },
+        {
+          "type": "ein",
+          "value": "920916052"
+        },
+        {
+          "type": "ein",
+          "value": "201498725"
+        },
+        {
+          "type": "ein",
+          "value": "203853559"
+        },
+        {
+          "type": "ein",
+          "value": "208716173"
+        },
+        {
+          "type": "ein",
+          "value": "752845382"
+        },
+        {
+          "type": "ein",
+          "value": "270265211"
+        },
+        {
+          "type": "ein",
+          "value": "810848308"
+        },
+        {
+          "type": "ein",
+          "value": "710802581"
+        },
+        {
+          "type": "ein",
+          "value": "731572055"
+        },
+        {
+          "type": "ein",
+          "value": "710807771"
+        },
+        {
+          "type": "ein",
+          "value": "473550370"
+        },
+        {
+          "type": "ein",
+          "value": "731295678"
+        },
+        {
+          "type": "ein",
+          "value": "201167151"
+        },
+        {
+          "type": "ein",
+          "value": "510432347"
+        },
+        {
+          "type": "ein",
+          "value": "854253589"
+        },
+        {
+          "type": "ein",
+          "value": "200282684"
+        },
+        {
+          "type": "ein",
+          "value": "743051552"
+        },
+        {
+          "type": "ein",
+          "value": "731334682"
+        },
+        {
+          "type": "ein",
+          "value": "932106207"
+        },
+        {
+          "type": "ein",
+          "value": "261366877"
+        },
+        {
+          "type": "ein",
+          "value": "752893120"
+        },
+        {
+          "type": "ein",
+          "value": "731456202"
+        },
+        {
+          "type": "ein",
+          "value": "991975900"
+        },
+        {
+          "type": "ein",
+          "value": "452035458"
+        },
+        {
+          "type": "ein",
+          "value": "731579076"
+        },
+        {
+          "type": "ein",
+          "value": "731097247"
+        },
+        {
+          "type": "ein",
+          "value": "474883816"
+        },
+        {
+          "type": "ein",
+          "value": "736048282"
+        },
+        {
+          "type": "ein",
+          "value": "872964092"
+        },
+        {
+          "type": "ein",
+          "value": "464263430"
+        },
+        {
+          "type": "ein",
+          "value": "332921658"
+        },
+        {
+          "type": "ein",
+          "value": "731287704"
+        },
+        {
+          "type": "ein",
+          "value": "752794967"
+        },
+        {
+          "type": "ein",
+          "value": "814252902"
+        },
+        {
+          "type": "ein",
+          "value": "731415771"
+        },
+        {
+          "type": "ein",
+          "value": "371751472"
+        },
+        {
+          "type": "ein",
+          "value": "731600783"
+        }
+      ],
+      "npi_count": 89
+    },
+    {
+      "provider_group_count": 4,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "821883948"
+        },
+        {
+          "type": "ein",
+          "value": "730579286"
+        },
+        {
+          "type": "ein",
+          "value": "415226928"
+        },
+        {
+          "type": "ein",
+          "value": "205896848"
+        }
+      ],
+      "npi_count": 4
+    },
+    {
+      "provider_group_count": 87,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "473056476"
+        },
+        {
+          "type": "ein",
+          "value": "731545137"
+        },
+        {
+          "type": "ein",
+          "value": "300704010"
+        },
+        {
+          "type": "ein",
+          "value": "203759799"
+        },
+        {
+          "type": "ein",
+          "value": "202797853"
+        },
+        {
+          "type": "ein",
+          "value": "822657898"
+        },
+        {
+          "type": "ein",
+          "value": "260034389"
+        },
+        {
+          "type": "ein",
+          "value": "261385472"
+        },
+        {
+          "type": "ein",
+          "value": "731555643"
+        },
+        {
+          "type": "ein",
+          "value": "474942681"
+        },
+        {
+          "type": "ein",
+          "value": "010707330"
+        },
+        {
+          "type": "ein",
+          "value": "474966275"
+        },
+        {
+          "type": "ein",
+          "value": "731414436"
+        },
+        {
+          "type": "ein",
+          "value": "462931328"
+        },
+        {
+          "type": "ein",
+          "value": "274097152"
+        },
+        {
+          "type": "ein",
+          "value": "756004221"
+        },
+        {
+          "type": "ein",
+          "value": "205508285"
+        },
+        {
+          "type": "ein",
+          "value": "841715232"
+        },
+        {
+          "type": "ein",
+          "value": "843405635"
+        },
+        {
+          "type": "ein",
+          "value": "731405943"
+        },
+        {
+          "type": "ein",
+          "value": "843378325"
+        },
+        {
+          "type": "ein",
+          "value": "710876517"
+        },
+        {
+          "type": "ein",
+          "value": "274398302"
+        },
+        {
+          "type": "ein",
+          "value": "731420837"
+        },
+        {
+          "type": "ein",
+          "value": "862998137"
+        },
+        {
+          "type": "ein",
+          "value": "843378179"
+        },
+        {
+          "type": "ein",
+          "value": "010707431"
+        },
+        {
+          "type": "ein",
+          "value": "731481725"
+        },
+        {
+          "type": "ein",
+          "value": "611500560"
+        },
+        {
+          "type": "ein",
+          "value": "756000522"
+        },
+        {
+          "type": "ein",
+          "value": "030398609"
+        },
+        {
+          "type": "ein",
+          "value": "473868117"
+        },
+        {
+          "type": "ein",
+          "value": "431597604"
+        },
+        {
+          "type": "ein",
+          "value": "273982663"
+        },
+        {
+          "type": "ein",
+          "value": "731405903"
+        },
+        {
+          "type": "ein",
+          "value": "274398380"
+        },
+        {
+          "type": "ein",
+          "value": "474961011"
+        },
+        {
+          "type": "ein",
+          "value": "731405901"
+        },
+        {
+          "type": "ein",
+          "value": "352425455"
+        },
+        {
+          "type": "ein",
+          "value": "274398509"
+        },
+        {
+          "type": "ein",
+          "value": "332201367"
+        },
+        {
+          "type": "ein",
+          "value": "473851714"
+        },
+        {
+          "type": "ein",
+          "value": "861499345"
+        },
+        {
+          "type": "ein",
+          "value": "472440066"
+        },
+        {
+          "type": "ein",
+          "value": "861471248"
+        },
+        {
+          "type": "ein",
+          "value": "756000602"
+        },
+        {
+          "type": "ein",
+          "value": "830407489"
+        },
+        {
+          "type": "ein",
+          "value": "736005370"
+        },
+        {
+          "type": "ein",
+          "value": "822730740"
+        },
+        {
+          "type": "ein",
+          "value": "814267704"
+        },
+        {
+          "type": "ein",
+          "value": "843378464"
+        },
+        {
+          "type": "ein",
+          "value": "203697298"
+        },
+        {
+          "type": "ein",
+          "value": "731435744"
+        },
+        {
+          "type": "ein",
+          "value": "300809380"
+        },
+        {
+          "type": "ein",
+          "value": "843961604"
+        },
+        {
+          "type": "ein",
+          "value": "843378079"
+        },
+        {
+          "type": "ein",
+          "value": "923790993"
+        },
+        {
+          "type": "ein",
+          "value": "731051530"
+        },
+        {
+          "type": "ein",
+          "value": "834260832"
+        },
+        {
+          "type": "ein",
+          "value": "203697215"
+        },
+        {
+          "type": "ein",
+          "value": "843392050"
+        },
+        {
+          "type": "ein",
+          "value": "843405228"
+        },
+        {
+          "type": "ein",
+          "value": "710862118"
+        },
+        {
+          "type": "ein",
+          "value": "710862133"
+        },
+        {
+          "type": "ein",
+          "value": "730790268"
+        },
+        {
+          "type": "ein",
+          "value": "472404676"
+        },
+        {
+          "type": "ein",
+          "value": "822066068"
+        },
+        {
+          "type": "ein",
+          "value": "274398447"
+        },
+        {
+          "type": "ein",
+          "value": "814270021"
+        },
+        {
+          "type": "ein",
+          "value": "741603120"
+        },
+        {
+          "type": "ein",
+          "value": "582373697"
+        },
+        {
+          "type": "ein",
+          "value": "861120646"
+        },
+        {
+          "type": "ein",
+          "value": "814292912"
+        },
+        {
+          "type": "ein",
+          "value": "731420835"
+        },
+        {
+          "type": "ein",
+          "value": "756001727"
+        },
+        {
+          "type": "ein",
+          "value": "825052133"
+        },
+        {
+          "type": "ein",
+          "value": "843690939"
+        },
+        {
+          "type": "ein",
+          "value": "461478980"
+        },
+        {
+          "type": "ein",
+          "value": "756001812"
+        },
+        {
+          "type": "ein",
+          "value": "810941650"
+        },
+        {
+          "type": "ein",
+          "value": "474044260"
+        },
+        {
+          "type": "ein",
+          "value": "730730162"
+        },
+        {
+          "type": "ein",
+          "value": "843392450"
+        },
+        {
+          "type": "ein",
+          "value": "843364304"
+        },
+        {
+          "type": "ein",
+          "value": "843961737"
+        },
+        {
+          "type": "ein",
+          "value": "475091253"
+        },
+        {
+          "type": "ein",
+          "value": "274595185"
+        }
+      ],
+      "npi_count": 97
+    },
+    {
+      "provider_group_count": 96,
+      "tins": [
+        {
+          "type": "ein",
+          "value": "730606129"
+        },
+        {
+          "type": "ein",
+          "value": "263173902"
+        },
+        {
+          "type": "ein",
+          "value": "731109383"
+        },
+        {
+          "type": "ein",
+          "value": "710689680"
+        },
+        {
+          "type": "ein",
+          "value": "480764456"
+        },
+        {
+          "type": "ein",
+          "value": "462288155"
+        },
+        {
+          "type": "ein",
+          "value": "431240629"
+        },
+        {
+          "type": "ein",
+          "value": "486008752"
+        },
+        {
+          "type": "ein",
+          "value": "731332360"
+        },
+        {
+          "type": "ein",
+          "value": "453808607"
+        },
+        {
+          "type": "ein",
+          "value": "716046530"
+        },
+        {
+          "type": "ein",
+          "value": "756002047"
+        },
+        {
+          "type": "ein",
+          "value": "486040227"
+        },
+        {
+          "type": "ein",
+          "value": "736082972"
+        },
+        {
+          "type": "ein",
+          "value": "481178846"
+        },
+        {
+          "type": "ein",
+          "value": "853389374"
+        },
+        {
+          "type": "ein",
+          "value": "736082829"
+        },
+        {
+          "type": "ein",
+          "value": "710644637"
+        },
+        {
+          "type": "ein",
+          "value": "710766341"
+        },
+        {
+          "type": "ein",
+          "value": "736264482"
+        },
+        {
+          "type": "ein",
+          "value": "932826081"
+        },
+        {
+          "type": "ein",
+          "value": "730725208"
+        },
+        {
+          "type": "ein",
+          "value": "731235996"
+        },
+        {
+          "type": "ein",
+          "value": "270842031"
+        },
+        {
+          "type": "ein",
+          "value": "730570773"
+        },
+        {
+          "type": "ein",
+          "value": "841276376"
+        },
+        {
+          "type": "ein",
+          "value": "274433830"
+        },
+        {
+          "type": "ein",
+          "value": "730584411"
+        },
+        {
+          "type": "ein",
+          "value": "736064928"
+        },
+        {
+          "type": "ein",
+          "value": "730568956"
+        },
+        {
+          "type": "ein",
+          "value": "486075762"
+        },
+        {
+          "type": "ein",
+          "value": "481058737"
+        },
+        {
+          "type": "ein",
+          "value": "850442957"
+        },
+        {
+          "type": "ein",
+          "value": "823817196"
+        },
+        {
+          "type": "ein",
+          "value": "710655753"
+        },
+        {
+          "type": "ein",
+          "value": "843689648"
+        },
+        {
+          "type": "ein",
+          "value": "731500629"
+        },
+        {
+          "type": "ein",
+          "value": "710708660"
+        },
+        {
+          "type": "ein",
+          "value": "480818854"
+        },
+        {
+          "type": "ein",
+          "value": "736617937"
+        },
+        {
+          "type": "ein",
+          "value": "480698542"
+        },
+        {
+          "type": "ein",
+          "value": "452998842"
+        },
+        {
+          "type": "ein",
+          "value": "481146144"
+        },
+        {
+          "type": "ein",
+          "value": "480993940"
+        },
+        {
+          "type": "ein",
+          "value": "730929722"
+        },
+        {
+          "type": "ein",
+          "value": "751244289"
+        },
+        {
+          "type": "ein",
+          "value": "480579742"
+        },
+        {
+          "type": "ein",
+          "value": "237169376"
+        },
+        {
+          "type": "ein",
+          "value": "480543721"
+        },
+        {
+          "type": "ein",
+          "value": "480684878"
+        },
+        {
+          "type": "ein",
+          "value": "730765084"
+        },
+        {
+          "type": "ein",
+          "value": "736060835"
+        },
+        {
+          "type": "ein",
+          "value": "463433074"
+        },
+        {
+          "type": "ein",
+          "value": "751368648"
+        },
+        {
+          "type": "ein",
+          "value": "751702162"
+        },
+        {
+          "type": "ein",
+          "value": "731506316"
+        },
+        {
+          "type": "ein",
+          "value": "481009034"
+        },
+        {
+          "type": "ein",
+          "value": "730776552"
+        },
+        {
+          "type": "ein",
+          "value": "480769700"
+        },
+        {
+          "type": "ein",
+          "value": "872963101"
+        },
+        {
+          "type": "ein",
+          "value": "472059580"
+        },
+        {
+          "type": "ein",
+          "value": "731430977"
+        },
+        {
+          "type": "ein",
+          "value": "383862800"
+        },
+        {
+          "type": "ein",
+          "value": "730579295"
+        },
+        {
+          "type": "ein",
+          "value": "751211903"
+        },
+        {
+          "type": "ein",
+          "value": "823953636"
+        },
+        {
+          "type": "ein",
+          "value": "431592082"
+        },
+        {
+          "type": "ein",
+          "value": "824037220"
+        },
+        {
+          "type": "ein",
+          "value": "621762418"
+        },
+        {
+          "type": "ein",
+          "value": "263778478"
+        },
+        {
+          "type": "ein",
+          "value": "480917047"
+        },
+        {
+          "type": "ein",
+          "value": "742570068"
+        },
+        {
+          "type": "ein",
+          "value": "831683025"
+        },
+        {
+          "type": "ein",
+          "value": "843945620"
+        },
+        {
+          "type": "ein",
+          "value": "872889222"
+        },
+        {
+          "type": "ein",
+          "value": "731285460"
+        },
+        {
+          "type": "ein",
+          "value": "730731338"
+        },
+        {
+          "type": "ein",
+          "value": "710557895"
+        },
+        {
+          "type": "ein",
+          "value": "822087512"
+        },
+        {
+          "type": "ein",
+          "value": "455199762"
+        },
+        {
+          "type": "ein",
+          "value": "736045246"
+        },
+        {
+          "type": "ein",
+          "value": "751228349"
+        },
+        {
+          "type": "ein",
+          "value": "331073948"
+        },
+        {
+          "type": "ein",
+          "value": "731538589"
+        },
+        {
+          "type": "ein",
+          "value": "736060907"
+        },
+        {
+          "type": "ein",
+          "value": "730992978"
+        },
+        {
+          "type": "ein",
+          "value": "480691934"
+        },
+        {
+          "type": "ein",
+          "value": "824005981"
+        },
+        {
+          "type": "ein",
+          "value": "730761054"
+        },
+        {
+          "type": "ein",
+          "value": "730662663"
+        },
+        {
+          "type": "ein",
+          "value": "731008550"
+        },
+        {
+          "type": "ein",
+          "value": "480966086"
+        },
+        {
+          "type": "ein",
+          "value": "710236856"
+        },
+        {
+          "type": "ein",
+          "value": "730927647"
+        },
+        {
+          "type": "ein",
+          "value": "932949739"
+        },
+        {
+          "type": "ein",
+          "value": "836744539"
+        }
+      ],
+      "npi_count": 196
+    }
+  ],
+  "provider_reference_read": "ok",
+  "release_asset": {
+    "release": "data-tic-8f",
+    "asset_name": "666d1a6b22793a82__8f2c4c8610d4663a.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-tic-8f/666d1a6b22793a82__8f2c4c8610d4663a.jsonl.gz",
+    "asset_sha256": "8f2c4c8610d4663ad4f861f853ad3a4c5109fddc5ff1a6773476f9f3b513de1d",
+    "published_at": "2026-12-19T16:05:54Z"
+  }
+}
