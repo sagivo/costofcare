@@ -1,186 +1,182 @@
 {
-  "generated_at": "2026-12-18T16:34:30.805230+00:00",
-  "records_scanned": 84513,
+  "generated_at": "2026-12-19T01:33:31.448850+00:00",
+  "records_scanned": 331683,
   "quarantined": 8,
   "flag_counts": {
-    "zero_published_amount_review": 1106
+    "large_published_amount_review": 35646
   },
   "review_examples": [
     {
-      "flag": "zero_published_amount_review",
-      "source_id": "oria-wood_county_hospital-2ed13",
-      "source_record_ordinal": 1454,
-      "source_sha256": "7042c0acf229b0f064c92a4fa0a72e82f6cf8712aa4fa119a830d01cf9982ddc",
-      "field": "standard_charge|Anthem|PPO|negotiated_dollar",
-      "raw_value": "0"
+      "flag": "large_published_amount_review",
+      "source_id": "oria-webster_county_memorial_hospital-2f50a",
+      "source_record_ordinal": 102,
+      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
+      "field": "standard_charge|gross",
+      "raw_value": "1000070.00"
     },
     {
-      "flag": "zero_published_amount_review",
-      "source_id": "oria-wood_county_hospital-2ed13",
-      "source_record_ordinal": 1454,
-      "source_sha256": "7042c0acf229b0f064c92a4fa0a72e82f6cf8712aa4fa119a830d01cf9982ddc",
-      "field": "standard_charge|Anthem|Marketplace|negotiated_dollar",
-      "raw_value": "0"
+      "flag": "large_published_amount_review",
+      "source_id": "oria-webster_county_memorial_hospital-2f50a",
+      "source_record_ordinal": 103,
+      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
+      "field": "standard_charge|gross",
+      "raw_value": "1000071.00"
     },
     {
-      "flag": "zero_published_amount_review",
-      "source_id": "oria-wood_county_hospital-2ed13",
-      "source_record_ordinal": 1455,
-      "source_sha256": "7042c0acf229b0f064c92a4fa0a72e82f6cf8712aa4fa119a830d01cf9982ddc",
-      "field": "standard_charge|Anthem|PPO|negotiated_dollar",
-      "raw_value": "0"
+      "flag": "large_published_amount_review",
+      "source_id": "oria-webster_county_memorial_hospital-2f50a",
+      "source_record_ordinal": 104,
+      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
+      "field": "standard_charge|gross",
+      "raw_value": "1000072.00"
     },
     {
-      "flag": "zero_published_amount_review",
-      "source_id": "oria-wood_county_hospital-2ed13",
-      "source_record_ordinal": 1455,
-      "source_sha256": "7042c0acf229b0f064c92a4fa0a72e82f6cf8712aa4fa119a830d01cf9982ddc",
-      "field": "standard_charge|Anthem|Marketplace|negotiated_dollar",
-      "raw_value": "0"
+      "flag": "large_published_amount_review",
+      "source_id": "oria-webster_county_memorial_hospital-2f50a",
+      "source_record_ordinal": 105,
+      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
+      "field": "standard_charge|gross",
+      "raw_value": "1000073.00"
     },
     {
-      "flag": "zero_published_amount_review",
-      "source_id": "oria-wood_county_hospital-2ed13",
-      "source_record_ordinal": 1634,
-      "source_sha256": "7042c0acf229b0f064c92a4fa0a72e82f6cf8712aa4fa119a830d01cf9982ddc",
-      "field": "standard_charge|Anthem|PPO|negotiated_dollar",
-      "raw_value": "0"
+      "flag": "large_published_amount_review",
+      "source_id": "oria-webster_county_memorial_hospital-2f50a",
+      "source_record_ordinal": 106,
+      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
+      "field": "standard_charge|gross",
+      "raw_value": "1000471.00"
     },
     {
-      "flag": "zero_published_amount_review",
-      "source_id": "oria-wood_county_hospital-2ed13",
-      "source_record_ordinal": 1634,
-      "source_sha256": "7042c0acf229b0f064c92a4fa0a72e82f6cf8712aa4fa119a830d01cf9982ddc",
-      "field": "standard_charge|Anthem|Marketplace|negotiated_dollar",
-      "raw_value": "0"
+      "flag": "large_published_amount_review",
+      "source_id": "oria-webster_county_memorial_hospital-2f50a",
+      "source_record_ordinal": 110,
+      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
+      "field": "standard_charge|gross",
+      "raw_value": "1000782.00"
     },
     {
-      "flag": "zero_published_amount_review",
-      "source_id": "oria-wood_county_hospital-2ed13",
-      "source_record_ordinal": 1957,
-      "source_sha256": "7042c0acf229b0f064c92a4fa0a72e82f6cf8712aa4fa119a830d01cf9982ddc",
-      "field": "standard_charge|Anthem|PPO|negotiated_dollar",
-      "raw_value": "0"
+      "flag": "large_published_amount_review",
+      "source_id": "oria-webster_county_memorial_hospital-2f50a",
+      "source_record_ordinal": 112,
+      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
+      "field": "standard_charge|gross",
+      "raw_value": "1000788.00"
     },
     {
-      "flag": "zero_published_amount_review",
-      "source_id": "oria-wood_county_hospital-2ed13",
-      "source_record_ordinal": 1957,
-      "source_sha256": "7042c0acf229b0f064c92a4fa0a72e82f6cf8712aa4fa119a830d01cf9982ddc",
-      "field": "standard_charge|Anthem|Marketplace|negotiated_dollar",
-      "raw_value": "0"
+      "flag": "large_published_amount_review",
+      "source_id": "oria-webster_county_memorial_hospital-2f50a",
+      "source_record_ordinal": 124,
+      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
+      "field": "standard_charge|gross",
+      "raw_value": "1002001.00"
     },
     {
-      "flag": "zero_published_amount_review",
-      "source_id": "oria-wood_county_hospital-2ed13",
-      "source_record_ordinal": 2298,
-      "source_sha256": "7042c0acf229b0f064c92a4fa0a72e82f6cf8712aa4fa119a830d01cf9982ddc",
-      "field": "standard_charge|Anthem|PPO|negotiated_dollar",
-      "raw_value": "0"
+      "flag": "large_published_amount_review",
+      "source_id": "oria-webster_county_memorial_hospital-2f50a",
+      "source_record_ordinal": 151,
+      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
+      "field": "standard_charge|gross",
+      "raw_value": "1004036.00"
     },
     {
-      "flag": "zero_published_amount_review",
-      "source_id": "oria-wood_county_hospital-2ed13",
-      "source_record_ordinal": 2298,
-      "source_sha256": "7042c0acf229b0f064c92a4fa0a72e82f6cf8712aa4fa119a830d01cf9982ddc",
-      "field": "standard_charge|Anthem|Marketplace|negotiated_dollar",
-      "raw_value": "0"
+      "flag": "large_published_amount_review",
+      "source_id": "oria-webster_county_memorial_hospital-2f50a",
+      "source_record_ordinal": 177,
+      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
+      "field": "standard_charge|gross",
+      "raw_value": "1009283.00"
     },
     {
-      "flag": "zero_published_amount_review",
-      "source_id": "oria-wood_county_hospital-2ed13",
-      "source_record_ordinal": 2418,
-      "source_sha256": "7042c0acf229b0f064c92a4fa0a72e82f6cf8712aa4fa119a830d01cf9982ddc",
-      "field": "standard_charge|Anthem|PPO|negotiated_dollar",
-      "raw_value": "0"
+      "flag": "large_published_amount_review",
+      "source_id": "oria-webster_county_memorial_hospital-2f50a",
+      "source_record_ordinal": 187,
+      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
+      "field": "standard_charge|gross",
+      "raw_value": "1210471.00"
     },
     {
-      "flag": "zero_published_amount_review",
-      "source_id": "oria-wood_county_hospital-2ed13",
-      "source_record_ordinal": 2418,
-      "source_sha256": "7042c0acf229b0f064c92a4fa0a72e82f6cf8712aa4fa119a830d01cf9982ddc",
-      "field": "standard_charge|Anthem|Marketplace|negotiated_dollar",
-      "raw_value": "0"
+      "flag": "large_published_amount_review",
+      "source_id": "oria-webster_county_memorial_hospital-2f50a",
+      "source_record_ordinal": 187,
+      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
+      "field": "standard_charge|min",
+      "raw_value": "1028900.35"
     },
     {
-      "flag": "zero_published_amount_review",
-      "source_id": "oria-wood_county_hospital-2ed13",
-      "source_record_ordinal": 2419,
-      "source_sha256": "7042c0acf229b0f064c92a4fa0a72e82f6cf8712aa4fa119a830d01cf9982ddc",
-      "field": "standard_charge|Anthem|PPO|negotiated_dollar",
-      "raw_value": "0"
+      "flag": "large_published_amount_review",
+      "source_id": "oria-webster_county_memorial_hospital-2f50a",
+      "source_record_ordinal": 187,
+      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
+      "field": "standard_charge|max",
+      "raw_value": "1125738.03"
     },
     {
-      "flag": "zero_published_amount_review",
-      "source_id": "oria-wood_county_hospital-2ed13",
-      "source_record_ordinal": 2419,
-      "source_sha256": "7042c0acf229b0f064c92a4fa0a72e82f6cf8712aa4fa119a830d01cf9982ddc",
-      "field": "standard_charge|Anthem|Marketplace|negotiated_dollar",
-      "raw_value": "0"
+      "flag": "large_published_amount_review",
+      "source_id": "oria-webster_county_memorial_hospital-2f50a",
+      "source_record_ordinal": 194,
+      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
+      "field": "standard_charge|gross",
+      "raw_value": "1216372.00"
     },
     {
-      "flag": "zero_published_amount_review",
-      "source_id": "oria-wood_county_hospital-2ed13",
-      "source_record_ordinal": 2420,
-      "source_sha256": "7042c0acf229b0f064c92a4fa0a72e82f6cf8712aa4fa119a830d01cf9982ddc",
-      "field": "standard_charge|Anthem|PPO|negotiated_dollar",
-      "raw_value": "0"
+      "flag": "large_published_amount_review",
+      "source_id": "oria-webster_county_memorial_hospital-2f50a",
+      "source_record_ordinal": 194,
+      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
+      "field": "standard_charge|min",
+      "raw_value": "1033916.20"
     },
     {
-      "flag": "zero_published_amount_review",
-      "source_id": "oria-wood_county_hospital-2ed13",
-      "source_record_ordinal": 2420,
-      "source_sha256": "7042c0acf229b0f064c92a4fa0a72e82f6cf8712aa4fa119a830d01cf9982ddc",
-      "field": "standard_charge|Anthem|Marketplace|negotiated_dollar",
-      "raw_value": "0"
+      "flag": "large_published_amount_review",
+      "source_id": "oria-webster_county_memorial_hospital-2f50a",
+      "source_record_ordinal": 194,
+      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
+      "field": "standard_charge|max",
+      "raw_value": "1131225.96"
     },
     {
-      "flag": "zero_published_amount_review",
-      "source_id": "oria-wood_county_hospital-2ed13",
-      "source_record_ordinal": 2422,
-      "source_sha256": "7042c0acf229b0f064c92a4fa0a72e82f6cf8712aa4fa119a830d01cf9982ddc",
-      "field": "standard_charge|Anthem|PPO|negotiated_dollar",
-      "raw_value": "0"
+      "flag": "large_published_amount_review",
+      "source_id": "oria-webster_county_memorial_hospital-2f50a",
+      "source_record_ordinal": 235,
+      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
+      "field": "standard_charge|gross",
+      "raw_value": "4000049.00"
     },
     {
-      "flag": "zero_published_amount_review",
-      "source_id": "oria-wood_county_hospital-2ed13",
-      "source_record_ordinal": 2422,
-      "source_sha256": "7042c0acf229b0f064c92a4fa0a72e82f6cf8712aa4fa119a830d01cf9982ddc",
-      "field": "standard_charge|Anthem|Marketplace|negotiated_dollar",
-      "raw_value": "0"
+      "flag": "large_published_amount_review",
+      "source_id": "oria-webster_county_memorial_hospital-2f50a",
+      "source_record_ordinal": 235,
+      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
+      "field": "standard_charge|discounted_cash",
+      "raw_value": "2800034.30"
     },
     {
-      "flag": "zero_published_amount_review",
-      "source_id": "oria-wood_county_hospital-2ed13",
-      "source_record_ordinal": 2469,
-      "source_sha256": "7042c0acf229b0f064c92a4fa0a72e82f6cf8712aa4fa119a830d01cf9982ddc",
-      "field": "standard_charge|Anthem|PPO|negotiated_dollar",
-      "raw_value": "0"
+      "flag": "large_published_amount_review",
+      "source_id": "oria-webster_county_memorial_hospital-2f50a",
+      "source_record_ordinal": 235,
+      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
+      "field": "standard_charge|min",
+      "raw_value": "3400041.65"
     },
     {
-      "flag": "zero_published_amount_review",
-      "source_id": "oria-wood_county_hospital-2ed13",
-      "source_record_ordinal": 2469,
-      "source_sha256": "7042c0acf229b0f064c92a4fa0a72e82f6cf8712aa4fa119a830d01cf9982ddc",
-      "field": "standard_charge|Anthem|Marketplace|negotiated_dollar",
-      "raw_value": "0"
+      "flag": "large_published_amount_review",
+      "source_id": "oria-webster_county_memorial_hospital-2f50a",
+      "source_record_ordinal": 235,
+      "source_sha256": "cda0a8b21cd665401a71168a301ed40164f77e11595aab4072575cef50fb6f2e",
+      "field": "standard_charge|max",
+      "raw_value": "3720045.57"
     }
   ],
   "populated_qualifier_counts": {
-    "setting": 84760,
-    "billing_class": 64580,
-    "json_source_records": 1822,
-    "json_payer_name": 42296,
-    "json_plan_name": 42296,
-    "json_methodology": 42296,
-    "payer_name": 74312,
-    "plan_name": 74312,
-    "modifiers": 12409
+    "setting": 331486,
+    "modifiers": 106875,
+    "payer_name": 328342,
+    "plan_name": 328342,
+    "billing_class": 188777
   },
   "coverage_note": {
-    "local_blob_files": 21,
-    "remote_only_files": 2767,
+    "local_blob_files": 31,
+    "remote_only_files": 2758,
     "note": "Only locally present .jsonl.gz blobs are scanned; remote_only_files are manifests whose blob is a published release asset and not present locally."
   },
   "interpretation": "Counts are field occurrences, not independent errors or comparable rates. Thresholds are review rules, not grounds to overwrite source facts. Original data is unchanged."

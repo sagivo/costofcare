@@ -5,7 +5,7 @@
   "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/12725/630477348_usa-health-university-hospital_standardcharges.csv",
   "source_sha256": "0b04ce6beb4f6e3191abe12b277785ca77f4030975d028bfb7cab6689e1b0b09",
   "download_bytes": 640861746,
-  "extracted_at": "2026-11-17T19:24:47Z",
+  "extracted_at": "2026-12-19T01:31:45Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 640861746,
+    "received": 640861746
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-usa_health_university_hospital-171da__71d1152f20f56787.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-71/oria-usa_health_university_hospital-171da__71d1152f20f56787.jsonl.gz",
     "asset_sha256": "71d1152f20f567878e0630b9b030848c46409f0915a97a36713816c62b8087ff",
-    "published_at": "2026-11-17T19:25:15Z"
+    "published_at": "2026-12-19T01:32:40Z"
   }
 }
