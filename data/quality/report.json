@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19T15:42:49.863151+00:00",
+  "generated_at": "2026-12-19T16:45:36.515319+00:00",
   "definition": "Measured pipeline coverage and structural QA, NOT independently verified price accuracy",
   "counts": {
     "attempted_registry_entries": 4049,
     "successful_entries": 2798,
     "distinct_successful_mrf_urls": 2798,
-    "extracted_within_24h": 2363,
-    "sources_over_365_days_old": 185,
+    "extracted_within_24h": 2612,
+    "sources_over_365_days_old": 184,
     "source_date_unparseable": 133,
-    "hospital_code_aggregates": 363748,
+    "hospital_code_aggregates": 363747,
     "row_preserving_records": 24378874
   },
   "quarantined": 6,
@@ -199,7 +199,7 @@
     "88175": 1843,
     "88305": 2506,
     "90471": 2463,
-    "90686": 1527,
+    "90686": 1526,
     "90791": 1654,
     "90834": 1694,
     "90837": 1689,
@@ -167871,11 +167871,6 @@
       "payer": "BCBS",
       "flag": "wide_payer_range_review",
       "ratio": 132.94
-    },
-    {
-      "id": "oria-shannon_river_crest_hospital-ce925",
-      "flag": "source_over_365_days_old",
-      "age_days": 376
     },
     {
       "id": "oria-saint_marys_hospital-a2602",
