@@ -1,0 +1,25 @@
+{
+  "npi": "1053481549",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-20T16:22:35Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1053481549",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "PENNY",
+      "last_name": "BOHAC-CARDELLO",
+      "primary_taxonomy": "Counselor, Professional",
+      "location": {
+        "address_1": "6 STATE ST STE 604",
+        "city": "BANGOR",
+        "state": "ME",
+        "postal_code": "044015140"
+      },
+      "last_updated": "2007-07-09"
+    }
+  ]
+}

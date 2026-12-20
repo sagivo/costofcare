@@ -1,0 +1,25 @@
+{
+  "npi": "1003996307",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-20T16:21:26Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1003996307",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "LANA",
+      "last_name": "LOGAN",
+      "primary_taxonomy": "Counselor, Professional",
+      "location": {
+        "address_1": "10730 W 143RD ST STE 32",
+        "city": "ORLAND PARK",
+        "state": "IL",
+        "postal_code": "604621976"
+      },
+      "last_updated": "2025-03-20"
+    }
+  ]
+}

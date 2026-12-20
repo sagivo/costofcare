@@ -1,0 +1,25 @@
+{
+  "npi": "1053425074",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-20T16:22:31Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1053425074",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "KATHRINE",
+      "last_name": "GUBNER",
+      "primary_taxonomy": "Social Worker, Clinical",
+      "location": {
+        "address_1": "1281 ROUTE 311 STE B104",
+        "city": "PATTERSON",
+        "state": "NY",
+        "postal_code": "125632829"
+      },
+      "last_updated": "2024-12-17"
+    }
+  ]
+}

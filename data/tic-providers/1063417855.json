@@ -1,0 +1,25 @@
+{
+  "npi": "1063417855",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-20T16:22:45Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1063417855",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "JANICE",
+      "last_name": "ARCHER",
+      "primary_taxonomy": "Nurse Practitioner, Psych/Mental Health",
+      "location": {
+        "address_1": "601 POCASSET CT",
+        "city": "WARWICK",
+        "state": "RI",
+        "postal_code": "028861713"
+      },
+      "last_updated": "2026-10-15"
+    }
+  ]
+}
