@@ -3,9 +3,9 @@
   "schema_version": "1.0.0",
   "records": 44641,
   "source_url": "https://s3.amazonaws.com/ycubaa-production-marlin-1-charge-management-public/facilities/a7b918c3-56d9-410c-bec6-e3d86fde3f92/160743921_BERTRAND-CHAFFEE-HOSPITAL_standardcharges.zip",
-  "source_sha256": "5df59afedb1064f57ba2f993ac1bae79c24d75b453004577beacca6a59ddb183",
-  "download_bytes": 22359364,
-  "extracted_at": "2026-11-18T04:01:31Z",
+  "source_sha256": "41bf1b4703aab7870e0cf00f7e7786c94ec16a5518dcba1c47aa24c811c9eeba",
+  "download_bytes": 22408647,
+  "extracted_at": "2026-12-20T01:19:48Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 22408647,
+    "received": 22408647
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -185,10 +190,10 @@
   "row_width_mismatch_records": 44641,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-33",
-    "asset_name": "oria-bertrand_chaffee_hospital-de47c__33879cee45b249bb.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-33/oria-bertrand_chaffee_hospital-de47c__33879cee45b249bb.jsonl.gz",
-    "asset_sha256": "33879cee45b249bba2e69f82e517154eaa7f4553086d0aa05d4320a0ccdef95c",
-    "published_at": "2026-11-18T04:05:35Z"
+    "release": "data-norm-8b",
+    "asset_name": "oria-bertrand_chaffee_hospital-de47c__8b0332cae0c484ef.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-8b/oria-bertrand_chaffee_hospital-de47c__8b0332cae0c484ef.jsonl.gz",
+    "asset_sha256": "8b0332cae0c484efa1de90a4628be060a524b2ae670691a4b2cecd31e2b24e8d",
+    "published_at": "2026-12-20T01:22:08Z"
   }
 }

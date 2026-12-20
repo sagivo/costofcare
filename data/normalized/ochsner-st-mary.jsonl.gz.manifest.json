@@ -5,7 +5,7 @@
   "source_url": "https://ochsner-craft.s3.amazonaws.com/core/842237042_ochsner-morgan-city-llc_standardcharges.csv.csv",
   "source_sha256": "577936a35b066745f83fbbbe4c42dcd98f59fa93fc76eb339bd0a239bbfe00e4",
   "download_bytes": 642162013,
-  "extracted_at": "2026-11-18T04:00:19Z",
+  "extracted_at": "2026-12-20T01:19:31Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 642162013,
+    "received": 642162013
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "cp1252",
@@ -189,6 +194,6 @@
     "asset_name": "ochsner-st-mary__02ce4ee882ea8acf.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-02/ochsner-st-mary__02ce4ee882ea8acf.jsonl.gz",
     "asset_sha256": "02ce4ee882ea8acfb639a01ef535e5ebc1d39219a6795798b05ee006c6f98846",
-    "published_at": "2026-11-18T04:05:01Z"
+    "published_at": "2026-12-20T01:21:56Z"
   }
 }
