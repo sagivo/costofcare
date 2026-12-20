@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:23:31.229296+00:00",
+  "generated_at": "2026-12-20T15:55:11.186235+00:00",
   "normalized_files": 2791,
   "quarantined": 6,
   "parser_versions": {
@@ -8,12 +8,12 @@
     "row-preserving-1.1": 1
   },
   "extraction_age_buckets": {
-    "over_7_days": 2253,
-    "within_24h": 97,
-    "1_to_7_days": 441
+    "over_7_days": 2303,
+    "within_24h": 56,
+    "1_to_7_days": 432
   },
   "failed_attempt_classes": {
-    "other": 90,
+    "other": 99,
     "strict_encoding": 6,
     "http_429": 1
   },
@@ -1040,13 +1040,6 @@
       "summary_sha256": "7b996158c426c10843688c1d1f76bf2995bde0879f7fa705a0730c1aaf177939",
       "normalized_extracted_at": "2026-11-29T18:52:23Z",
       "summary_extracted_at": "2026-12-19T15:43:56Z"
-    },
-    {
-      "source_url": "https://www.southcoast.org/222592333_charlton-memorial-hospital_standardcharges/",
-      "normalized_sha256": "7eebc436ee170c229056e22cb81b65beb7bd21680f9a943599e8975206facaef",
-      "summary_sha256": "1216a8a5bc093b151d2ac0f2807435fe5af75523df16264e32e1b2cbaa792916",
-      "normalized_extracted_at": "2026-11-18T04:02:57Z",
-      "summary_extracted_at": "2026-12-19T15:45:31Z"
     },
     {
       "source_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/ok-csv/731440267_jane-phillips-nowata-hospital-inc_standardcharges.csv",
