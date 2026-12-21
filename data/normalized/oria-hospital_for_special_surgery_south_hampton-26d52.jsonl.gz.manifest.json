@@ -5,7 +5,7 @@
   "source_url": "https://d2cg6hcwj0g0z0.cloudfront.net/131624135-1023705803_ny-society-for-the-relief-of-ruptured-and-crippled-maintaing-the-hospital-for-special-surgery_standardcharges.json",
   "source_sha256": "277b94ec9a1790f50b8cba5923c54de62322a3162f960f9b0df5622fb5bf7783",
   "download_bytes": 109466560,
-  "extracted_at": "2026-11-18T19:02:27Z",
+  "extracted_at": "2026-12-21T19:56:27Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 109466560,
+    "received": 109466560
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-hospital_for_special_surgery_south_hampton-26d52__ae26870b380f96a7.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-ae/oria-hospital_for_special_surgery_south_hampton-26d52__ae26870b380f96a7.jsonl.gz",
     "asset_sha256": "ae26870b380f96a7597f3488bb7d17061d494a1dc459f8b9dae3bdbdc073b037",
-    "published_at": "2026-11-18T19:21:59Z"
+    "published_at": "2026-12-21T20:01:28Z"
   }
 }
