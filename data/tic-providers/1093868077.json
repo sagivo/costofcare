@@ -1,0 +1,25 @@
+{
+  "npi": "1093868077",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-21T20:28:44Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1093868077",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "DONALD",
+      "last_name": "ANGELL",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "111 WILLARD ST",
+        "city": "QUINCY",
+        "state": "MA",
+        "postal_code": "021691200"
+      },
+      "last_updated": "2015-04-02"
+    }
+  ]
+}

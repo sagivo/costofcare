@@ -1,0 +1,25 @@
+{
+  "npi": "1063595528",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-21T20:28:16Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1063595528",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "WARREN",
+      "last_name": "GOODMAN",
+      "primary_taxonomy": "Psychiatry & Neurology, Psychiatry",
+      "location": {
+        "address_1": "1 BARSTOW ROAD",
+        "city": "GREAT NECK",
+        "state": "NY",
+        "postal_code": "110213501"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

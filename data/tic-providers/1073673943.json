@@ -1,0 +1,25 @@
+{
+  "npi": "1073673943",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-21T20:28:27Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1073673943",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "WILLIAM",
+      "last_name": "BRYANT",
+      "primary_taxonomy": "Counselor, Addiction (Substance Use Disorder)",
+      "location": {
+        "address_1": "367 PINE ST",
+        "city": "SPRINGFIELD",
+        "state": "MA",
+        "postal_code": "011051930"
+      },
+      "last_updated": "2008-02-01"
+    }
+  ]
+}

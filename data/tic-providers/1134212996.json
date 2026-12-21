@@ -1,0 +1,25 @@
+{
+  "npi": "1134212996",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-21T20:29:33Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1134212996",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "ANN MARIE",
+      "last_name": "MACKINNON",
+      "primary_taxonomy": "Social Worker, Clinical",
+      "location": {
+        "address_1": "475 SCHOOL STREET SUITE 14-17",
+        "city": "MARSHFIELD",
+        "state": "MA",
+        "postal_code": "02050"
+      },
+      "last_updated": "2022-07-21"
+    }
+  ]
+}

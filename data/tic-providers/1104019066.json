@@ -1,0 +1,25 @@
+{
+  "npi": "1104019066",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-21T20:28:51Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1104019066",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "LEONARD",
+      "last_name": "FERRARA",
+      "primary_taxonomy": "Psychologist",
+      "location": {
+        "address_1": "1150 BALLENA BLVD",
+        "city": "ALAMEDA",
+        "state": "CA",
+        "postal_code": "945013685"
+      },
+      "last_updated": "2007-08-23"
+    }
+  ]
+}
