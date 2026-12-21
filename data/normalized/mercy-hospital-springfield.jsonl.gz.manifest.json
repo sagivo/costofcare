@@ -5,7 +5,7 @@
   "source_url": "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/440552485_mercy-hospital-springfield_standardcharges.zip",
   "source_sha256": "96744c8f2b575e08c23c385945d6872f6454eb5d32c849ff98569ede904cfb0f",
   "download_bytes": 237864395,
-  "extracted_at": "2026-11-18T19:16:09Z",
+  "extracted_at": "2026-12-21T01:28:57Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 237864395,
+    "received": 237864395
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "mercy-hospital-springfield__4385f6d11c01fe55.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-43/mercy-hospital-springfield__4385f6d11c01fe55.jsonl.gz",
     "asset_sha256": "4385f6d11c01fe5540a587ae541134bfd70b3a5ac058f9625c111ec9e9729822",
-    "published_at": "2026-11-18T19:20:27Z"
+    "published_at": "2026-12-21T01:29:37Z"
   }
 }
