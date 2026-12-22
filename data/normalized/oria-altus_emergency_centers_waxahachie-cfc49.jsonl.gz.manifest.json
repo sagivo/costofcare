@@ -5,7 +5,7 @@
   "source_url": "https://altusemergency.com/wp-content/uploads/2026/03/812098192_altus-emergency-centers-waxahachie_standardcharges.csv",
   "source_sha256": "76af4cc220121b4f32d57aa41bee2c31d5951b2fa76d6e956aa033bf29a11ade",
   "download_bytes": 216680,
-  "extracted_at": "2026-11-19T03:51:06Z",
+  "extracted_at": "2026-12-22T17:41:39Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 216680,
+    "received": 216680
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "cp1252",
@@ -189,6 +194,6 @@
     "asset_name": "oria-altus_emergency_centers_waxahachie-cfc49__aee7392998a69cd2.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-ae/oria-altus_emergency_centers_waxahachie-cfc49__aee7392998a69cd2.jsonl.gz",
     "asset_sha256": "aee7392998a69cd21a0cee8e88e50ca6cd4a9b11e4fe43c6dce2eb81e4a4b48e",
-    "published_at": "2026-11-19T03:54:44Z"
+    "published_at": "2026-12-22T17:46:08Z"
   }
 }
