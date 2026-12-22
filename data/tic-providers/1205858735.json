@@ -1,0 +1,25 @@
+{
+  "npi": "1205858735",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-22T18:18:07Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1205858735",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "ELIZABETH",
+      "last_name": "MAU",
+      "primary_taxonomy": "Psychologist",
+      "location": {
+        "address_1": "6381 OSGOOD AVE N",
+        "city": "STILLWATER",
+        "state": "MN",
+        "postal_code": "550826118"
+      },
+      "last_updated": "2019-05-01"
+    }
+  ]
+}

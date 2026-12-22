@@ -1,0 +1,25 @@
+{
+  "npi": "1215061254",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-22T18:18:21Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1215061254",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "AUDRA",
+      "last_name": "LACEY",
+      "primary_taxonomy": "Marriage & Family Therapist",
+      "location": {
+        "address_1": "5480 BALTIMORE DR STE 103",
+        "city": "LA MESA",
+        "state": "CA",
+        "postal_code": "919422068"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

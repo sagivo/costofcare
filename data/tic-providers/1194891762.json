@@ -1,0 +1,25 @@
+{
+  "npi": "1194891762",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-22T18:17:54Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1194891762",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "NONDA",
+      "last_name": "VOLPE",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "3407 41ST STREET",
+        "city": "ASTORIA",
+        "state": "NY",
+        "postal_code": "111018600"
+      },
+      "last_updated": "2024-05-08"
+    }
+  ]
+}

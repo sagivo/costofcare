@@ -1,0 +1,25 @@
+{
+  "npi": "1144456831",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-22T18:16:35Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1144456831",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "JANE",
+      "last_name": "NORRIS",
+      "primary_taxonomy": "Marriage & Family Therapist",
+      "location": {
+        "address_1": "6809 INDIANA AVE STE 137",
+        "city": "RIVERSIDE",
+        "state": "CA",
+        "postal_code": "925064221"
+      },
+      "last_updated": "2019-10-02"
+    }
+  ]
+}

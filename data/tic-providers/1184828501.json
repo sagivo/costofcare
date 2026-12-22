@@ -1,0 +1,25 @@
+{
+  "npi": "1184828501",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-22T18:17:39Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1184828501",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "DANA",
+      "last_name": "MICHIE",
+      "primary_taxonomy": "Marriage & Family Therapist",
+      "location": {
+        "address_1": "436 DANBURY RD",
+        "city": "WILTON",
+        "state": "CT",
+        "postal_code": "068972023"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

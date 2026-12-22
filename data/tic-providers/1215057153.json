@@ -1,0 +1,25 @@
+{
+  "npi": "1215057153",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-22T18:18:20Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1215057153",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "KEITH",
+      "last_name": "CONANT",
+      "primary_taxonomy": "Counselor, Mental Health",
+      "location": {
+        "address_1": "81 HIGHLAND AVE",
+        "city": "SALEM",
+        "state": "MA",
+        "postal_code": "019702714"
+      },
+      "last_updated": "2010-08-31"
+    }
+  ]
+}

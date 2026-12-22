@@ -1,0 +1,25 @@
+{
+  "npi": "1174751853",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-22T18:17:17Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1174751853",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "STEPHANIE",
+      "last_name": "LEE",
+      "primary_taxonomy": "Specialist",
+      "location": {
+        "address_1": "1555 ELM ST",
+        "city": "MANCHESTER",
+        "state": "NH",
+        "postal_code": "031011203"
+      },
+      "last_updated": "2009-07-01"
+    }
+  ]
+}
