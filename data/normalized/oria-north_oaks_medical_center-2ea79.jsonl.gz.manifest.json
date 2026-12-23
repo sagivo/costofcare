@@ -5,7 +5,7 @@
   "source_url": "https://www.northoaks.org/documents/2026/451834769_north-oaks-medical-center_standardcharges.csv",
   "source_sha256": "3fdbfbf8593cd9e86eecd58ead0cd4b01492bae0001c7fc3c5135c78c2d59e36",
   "download_bytes": 117500609,
-  "extracted_at": "2026-11-19T19:19:40Z",
+  "extracted_at": "2026-12-23T02:43:37Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 117500609,
+    "received": 117500609
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "cp1252",
@@ -189,6 +194,6 @@
     "asset_name": "oria-north_oaks_medical_center-2ea79__d0b42fd1e4be014e.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-d0/oria-north_oaks_medical_center-2ea79__d0b42fd1e4be014e.jsonl.gz",
     "asset_sha256": "d0b42fd1e4be014e71e6db37f83412214320d09cdc7ebce3506d2bccd4e39375",
-    "published_at": "2026-11-19T19:29:32Z"
+    "published_at": "2026-12-23T02:49:12Z"
   }
 }
