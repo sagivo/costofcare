@@ -1,0 +1,25 @@
+{
+  "npi": "1275696445",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-23T18:15:12Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1275696445",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "ROBIN",
+      "last_name": "HODGES",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "10065 OLD GROVE RD",
+        "city": "SAN DIEGO",
+        "state": "CA",
+        "postal_code": "921311664"
+      },
+      "last_updated": "2010-04-30"
+    }
+  ]
+}

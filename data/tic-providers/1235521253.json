@@ -1,0 +1,25 @@
+{
+  "npi": "1235521253",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-23T18:14:25Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1235521253",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "MERRIDITH",
+      "last_name": "MANNING",
+      "primary_taxonomy": "Marriage & Family Therapist",
+      "location": {
+        "address_1": "6003 W OVERLAND RD STE 101",
+        "city": "BOISE",
+        "state": "ID",
+        "postal_code": "837093075"
+      },
+      "last_updated": "2024-08-21"
+    }
+  ]
+}

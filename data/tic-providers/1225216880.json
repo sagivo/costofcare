@@ -1,0 +1,25 @@
+{
+  "npi": "1225216880",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-23T18:14:04Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1225216880",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "NICOLA",
+      "last_name": "GIORDANO",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "3074 WHITNEY AVENUE, BUILDING 1",
+        "city": "HAMDEN",
+        "state": "CT",
+        "postal_code": "065182324"
+      },
+      "last_updated": "2024-12-09"
+    }
+  ]
+}

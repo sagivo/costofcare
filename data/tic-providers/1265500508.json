@@ -1,0 +1,25 @@
+{
+  "npi": "1265500508",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-23T18:14:50Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1265500508",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "JANE",
+      "last_name": "DREEBEN",
+      "primary_taxonomy": "Psychologist, Addiction (Substance Use Disorder)",
+      "location": {
+        "address_1": "15 CHURCH ST.",
+        "city": "VINEYARD HAVEN",
+        "state": "MA",
+        "postal_code": "02568"
+      },
+      "last_updated": "2025-09-11"
+    }
+  ]
+}

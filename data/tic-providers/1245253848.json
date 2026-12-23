@@ -1,0 +1,25 @@
+{
+  "npi": "1245253848",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-23T18:14:27Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1245253848",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "ROBERT",
+      "last_name": "HUEY",
+      "primary_taxonomy": "Marriage & Family Therapist",
+      "location": {
+        "address_1": "501 ATKINS ST",
+        "city": "RIDGECREST",
+        "state": "CA",
+        "postal_code": "935552501"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}
