@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T02:49:45Z",
+  "generated_at": "2026-12-23T17:40:09Z",
   "data_dir": "data/normalized",
   "release_prefix": "data-norm",
   "counts": {
     "files_total": 30,
     "already_published": 0,
-    "uploaded_this_run": 0,
-    "idempotent_skips": 30,
-    "quarantined_skips": 6,
+    "uploaded_this_run": 3,
+    "idempotent_skips": 27,
+    "quarantined_skips": 5,
     "verified_this_run": 30,
     "errors": 0,
     "manifests_with_verified_assets": 30,
@@ -18,7 +18,6 @@
     "oria-allegheny_general_hospital-88bcb.jsonl.gz",
     "oria-children_s_hospital_of_orange_county-54474.jsonl.gz",
     "oria-saint_vincent_hospital-44cdc.jsonl.gz",
-    "oria-st_clair_hospital-8f1e2.jsonl.gz",
     "oria-west_penn_hospital-fb1d2.jsonl.gz",
     "oria-westfield_memorial_hospital_inc-69955.jsonl.gz"
   ],
