@@ -1,0 +1,25 @@
+{
+  "npi": "1326271925",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-24T17:57:17Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1326271925",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "JUDITH",
+      "last_name": "YOUNG",
+      "primary_taxonomy": "Marriage & Family Therapist",
+      "location": {
+        "address_1": "43051 COUNTRY CLUB DR W",
+        "city": "OAKHURST",
+        "state": "CA",
+        "postal_code": "936449607"
+      },
+      "last_updated": "2009-08-29"
+    }
+  ]
+}

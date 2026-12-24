@@ -1,0 +1,25 @@
+{
+  "npi": "1336339340",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-24T17:57:36Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1336339340",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "BACHIR",
+      "last_name": "DEBBA",
+      "primary_taxonomy": "Psychiatry & Neurology, Psychiatry",
+      "location": {
+        "address_1": "7601 FANNIN ST",
+        "city": "HOUSTON",
+        "state": "TX",
+        "postal_code": "77054"
+      },
+      "last_updated": "2018-08-09"
+    }
+  ]
+}

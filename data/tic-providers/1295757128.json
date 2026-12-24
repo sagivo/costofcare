@@ -1,0 +1,25 @@
+{
+  "npi": "1295757128",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-24T17:56:19Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1295757128",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "EDGAR",
+      "last_name": "KRANAU",
+      "primary_taxonomy": "Psychologist",
+      "location": {
+        "address_1": "6216 S LEWIS AVE",
+        "city": "TULSA",
+        "state": "OK",
+        "postal_code": "741361044"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

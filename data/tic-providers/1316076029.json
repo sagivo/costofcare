@@ -1,0 +1,25 @@
+{
+  "npi": "1316076029",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-24T17:56:52Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1316076029",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "JOSE",
+      "last_name": "SANCHEZ-LACAY",
+      "primary_taxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
+      "location": {
+        "address_1": "1276 FULTON AVE FL 5",
+        "city": "BRONX",
+        "state": "NY",
+        "postal_code": "104563402"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

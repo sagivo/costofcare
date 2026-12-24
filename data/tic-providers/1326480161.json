@@ -1,0 +1,25 @@
+{
+  "npi": "1326480161",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-24T17:57:25Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1326480161",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "LYN",
+      "last_name": "PRUITT-LANPHERE",
+      "primary_taxonomy": "Counselor, Professional",
+      "location": {
+        "address_1": "361 TOWNE CENTER PL STE 1300",
+        "city": "RIDGELAND",
+        "state": "MS",
+        "postal_code": "391574866"
+      },
+      "last_updated": "2013-07-22"
+    }
+  ]
+}
