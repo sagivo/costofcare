@@ -5,7 +5,7 @@
   "source_url": "https://winnparishmedical.ahmgt.com/81-3465517_WINN-PARISH-MEDICAL-CENTER_standardcharges.csv",
   "source_sha256": "d2465ee6ac8b7ad9666859c441b600e7eb236b42a142f479f2cb5de42a408c43",
   "download_bytes": 348180449,
-  "extracted_at": "2026-11-20T03:56:52Z",
+  "extracted_at": "2026-12-24T17:28:33Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 348180449,
+    "received": 348180449
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-winn_parish_medical_center-be3dc__98bbbd47c7d425fb.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-98/oria-winn_parish_medical_center-be3dc__98bbbd47c7d425fb.jsonl.gz",
     "asset_sha256": "98bbbd47c7d425fb4a51eb1577f0ee54733f5c82e9d0f86111ba8bd6aef16070",
-    "published_at": "2026-11-20T04:02:38Z"
+    "published_at": "2026-12-24T17:36:56Z"
   }
 }

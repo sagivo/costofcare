@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:09:18.156676+00:00",
+  "generated_at": "2026-12-24T17:38:07.931209+00:00",
   "normalized_files": 2794,
   "quarantined": 5,
   "parser_versions": {
@@ -8,14 +8,15 @@
     "row-preserving-1.1": 1
   },
   "extraction_age_buckets": {
-    "over_7_days": 2393,
-    "within_24h": 58,
-    "1_to_7_days": 343
+    "over_7_days": 2400,
+    "within_24h": 54,
+    "1_to_7_days": 340
   },
   "failed_attempt_classes": {
-    "other": 94,
+    "timeout": 1,
+    "other": 97,
     "strict_encoding": 6,
-    "http_429": 2
+    "http_429": 1
   },
   "summary_hash_missing_count": 1,
   "summary_normalized_hash_differences": [
@@ -1180,13 +1181,6 @@
       "summary_sha256": "d7dab884b37f3d065ecbd81161af12b0e0a93128f0338b5aa15a1d57efaf282f",
       "normalized_extracted_at": "2026-11-25T05:06:09Z",
       "summary_extracted_at": "2026-12-23T17:31:27Z"
-    },
-    {
-      "source_url": "https://edge.sitecorecloud.io/sutterhealt962c-sutterhealt8fce-production57cc-4860/media/Project/SutterHealth/SutterHealth/Files/billing-insurance/costs-and-charges/940562680-1952634008_sutter-lakeside-hospital_standardcharges.csv",
-      "normalized_sha256": "3341a8d6407b5ceb0b47b99309db362e9033c0f523b4a7fd55636b2e26b9fd21",
-      "summary_sha256": "84ab9e826ed3b18ed5e63381887d982772350e567c8132062850b8cd2a312b90",
-      "normalized_extracted_at": "2026-11-20T03:58:16Z",
-      "summary_extracted_at": "2026-12-23T18:46:14Z"
     },
     {
       "source_url": "https://bighorn.goredde.com/Estimator/Files/81-0384618_Big_Horn_Hospital_Standardcharges.csv",
