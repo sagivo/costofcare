@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:47:08.498597+00:00",
+  "generated_at": "2026-12-25T17:28:19.931013+00:00",
   "normalized_files": 2796,
   "quarantined": 4,
   "parser_versions": {
@@ -8,9 +8,9 @@
     "row-preserving-1.1": 1
   },
   "extraction_age_buckets": {
-    "over_7_days": 2405,
-    "within_24h": 78,
-    "1_to_7_days": 313
+    "over_7_days": 2400,
+    "1_to_7_days": 319,
+    "within_24h": 77
   },
   "failed_attempt_classes": {
     "other": 96,
@@ -1061,13 +1061,6 @@
       "summary_sha256": "9dabec7243c4b5dd53d39d3717f932d3941c38130b22123aee972eaa5e9fb3e9",
       "normalized_extracted_at": "2026-12-13T09:45:15Z",
       "summary_extracted_at": "2026-12-24T17:44:20Z"
-    },
-    {
-      "source_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/il-csv/364251848_alexian-brothers-behavioral-health-hospital_standardcharges.csv",
-      "normalized_sha256": "7fc7e3eed13f4645f19d80de828febeacab09bb37b3d64927b2df9e69f1dadb6",
-      "summary_sha256": "f8e044b0b7dc60379c853209fac160d78ca9fb9fb290a7857e82f6f56ba68169",
-      "normalized_extracted_at": "2026-11-20T18:48:59Z",
-      "summary_extracted_at": "2026-12-24T16:48:11Z"
     },
     {
       "source_url": "https://www.vmfh.org/content/dam/vmfhorg/documents/price-transparency/910565546-1518912609_commonspirit-washington-community-care_standardcharges.json",

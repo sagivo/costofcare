@@ -1,11 +1,11 @@
 {
   "parser_version": "row-preserving-1.3",
   "schema_version": "1.0.0",
-  "records": 1104,
+  "records": 3048,
   "source_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/il-csv/364251848_alexian-brothers-behavioral-health-hospital_standardcharges.csv",
-  "source_sha256": "7fc7e3eed13f4645f19d80de828febeacab09bb37b3d64927b2df9e69f1dadb6",
-  "download_bytes": 10144820,
-  "extracted_at": "2026-11-20T18:48:59Z",
+  "source_sha256": "f8e044b0b7dc60379c853209fac160d78ca9fb9fb290a7857e82f6f56ba68169",
+  "download_bytes": 1133978,
+  "extracted_at": "2026-12-25T17:25:45Z",
   "code_filter": [
     "11042",
     "12001",
@@ -179,8 +179,8 @@
   "complete_source_download": true,
   "download_completeness": {
     "method": "content-length",
-    "expected": 10144820,
-    "received": 10144820
+    "expected": 1133978,
+    "received": 1133978
   },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
@@ -190,10 +190,10 @@
   "row_width_mismatch_records": 0,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-77",
-    "asset_name": "oria-ascension_alexian_brothers_behavioral_health_hospital-e38e7__7708e75bb96c48d5.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-77/oria-ascension_alexian_brothers_behavioral_health_hospital-e38e7__7708e75bb96c48d5.jsonl.gz",
-    "asset_sha256": "7708e75bb96c48d55e127bfc0b7d452f34df7b7b751899d90207d592f1bf7750",
-    "published_at": "2026-11-20T18:53:37Z"
+    "release": "data-norm-6d",
+    "asset_name": "oria-ascension_alexian_brothers_behavioral_health_hospital-e38e7__6dd39df152f7a97f.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-6d/oria-ascension_alexian_brothers_behavioral_health_hospital-e38e7__6dd39df152f7a97f.jsonl.gz",
+    "asset_sha256": "6dd39df152f7a97f924f66d92f0ffeb2d1f036f053e348330751336735594cc6",
+    "published_at": "2026-12-25T17:27:03Z"
   }
 }
