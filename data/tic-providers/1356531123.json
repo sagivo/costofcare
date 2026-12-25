@@ -1,0 +1,25 @@
+{
+  "npi": "1356531123",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-25T17:57:08Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1356531123",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "KRISTEN",
+      "last_name": "FLUGSTAD",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "15 E CHERRY AVE",
+        "city": "FLAGSTAFF",
+        "state": "AZ",
+        "postal_code": "860014699"
+      },
+      "last_updated": "2007-07-27"
+    }
+  ]
+}

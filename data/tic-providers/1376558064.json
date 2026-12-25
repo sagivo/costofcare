@@ -1,0 +1,25 @@
+{
+  "npi": "1376558064",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-25T17:57:36Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1376558064",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "TODD",
+      "last_name": "SOUTOR",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "934 S MAIN ST",
+        "city": "LAYTON",
+        "state": "UT",
+        "postal_code": "840417135"
+      },
+      "last_updated": "2016-06-01"
+    }
+  ]
+}
