@@ -5,7 +5,7 @@
   "source_url": "https://osf-p-001.sitecorecontenthub.cloud/api/public/content/261579585_osf-healthcare-divine-mercy-continuing-care-hospital_standardcharges.json",
   "source_sha256": "42cc66c2d9ace5044bdf14cc96d5a6f55968ee3ce38454509c7d54d58205154c",
   "download_bytes": 7083254,
-  "extracted_at": "2026-11-20T03:59:32Z",
+  "extracted_at": "2026-12-25T02:44:57Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 7083254,
+    "received": 7083254
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "osf-healthcare-divine-mercy-continuing-care-hospital__6f8c465e7f53d75e.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-6f/osf-healthcare-divine-mercy-continuing-care-hospital__6f8c465e7f53d75e.jsonl.gz",
     "asset_sha256": "6f8c465e7f53d75ea2560e52e5fed3e9cd10f2dfb6baa103fe4c96d5f16706a0",
-    "published_at": "2026-11-20T04:02:40Z"
+    "published_at": "2026-12-25T02:45:55Z"
   }
 }

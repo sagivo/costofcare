@@ -5,7 +5,7 @@
   "source_url": "https://memorialhermann.org/-/media/memorial-hermann/org/files/patients-and-visitors/cms-standard-hospital-charges/263896170_memorial-hermann-katy-rehab_standardcharges.ashx",
   "source_sha256": "e26c6c3a91e7314563fedff540514507c8f907bd768b22d3a323bfb22333cdb4",
   "download_bytes": 6275675,
-  "extracted_at": "2026-11-20T03:59:24Z",
+  "extracted_at": "2026-12-25T02:44:41Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 6275675,
+    "received": 6275675
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "memorial-hermann-rehabilitation-hospital-katy__269aa0bfaeb4dd7b.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-26/memorial-hermann-rehabilitation-hospital-katy__269aa0bfaeb4dd7b.jsonl.gz",
     "asset_sha256": "269aa0bfaeb4dd7bdf35b982e0a09723586382c28060310f31eb860954d0ecbd",
-    "published_at": "2026-11-20T04:01:13Z"
+    "published_at": "2026-12-25T02:45:41Z"
   }
 }

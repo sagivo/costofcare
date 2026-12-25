@@ -1,19 +1,22 @@
 {
-  "generated_at": "2026-12-24T17:38:07.909392+00:00",
-  "records_scanned": 684809,
-  "quarantined": 5,
+  "generated_at": "2026-12-25T02:47:08.397896+00:00",
+  "records_scanned": 158086,
+  "quarantined": 4,
   "flag_counts": {},
   "review_examples": [],
   "populated_qualifier_counts": {
-    "row_width_mismatch_records_skipped": 176413,
-    "setting": 508396,
-    "billing_class": 462187,
-    "payer_name": 489172,
-    "plan_name": 489172,
-    "modifiers": 122845
+    "setting": 158150,
+    "billing_class": 64904,
+    "payer_name": 148321,
+    "plan_name": 148321,
+    "modifiers": 72312,
+    "json_payer_name": 375,
+    "json_plan_name": 375,
+    "json_methodology": 375,
+    "json_source_records": 441
   },
   "coverage_note": {
-    "local_blob_files": 24,
+    "local_blob_files": 26,
     "remote_only_files": 2770,
     "note": "Only locally present .jsonl.gz blobs are scanned; remote_only_files are manifests whose blob is a published release asset and not present locally."
   },
