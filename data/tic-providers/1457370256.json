@@ -1,0 +1,25 @@
+{
+  "npi": "1457370256",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-26T16:59:46Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1457370256",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "BRUCE",
+      "last_name": "EISENMENGER",
+      "primary_taxonomy": "Psychologist",
+      "location": {
+        "address_1": "1751 COUNTY ROAD B W STE 100",
+        "city": "ROSEVILLE",
+        "state": "MN",
+        "postal_code": "551134037"
+      },
+      "last_updated": "2017-10-19"
+    }
+  ]
+}

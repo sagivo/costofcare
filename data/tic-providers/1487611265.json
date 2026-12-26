@@ -1,0 +1,25 @@
+{
+  "npi": "1487611265",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-26T17:00:34Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1487611265",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "JULEANNE",
+      "last_name": "STEWART",
+      "primary_taxonomy": "Counselor",
+      "location": {
+        "address_1": "52 COVE ST",
+        "city": "PORTLAND",
+        "state": "ME",
+        "postal_code": "041012514"
+      },
+      "last_updated": "2017-04-06"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "npi": "1467550996",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-26T17:00:07Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1467550996",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "JENNIFER",
+      "last_name": "WATSON",
+      "primary_taxonomy": "Clinical Neuropsychologist",
+      "location": {
+        "address_1": "21731 VENTURA BLVD STE 160",
+        "city": "WOODLAND HILLS",
+        "state": "CA",
+        "postal_code": "913645109"
+      },
+      "last_updated": "2021-12-01"
+    }
+  ]
+}
