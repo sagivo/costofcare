@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:36:54.371858+00:00",
+  "generated_at": "2026-12-26T16:41:46.961873+00:00",
   "normalized_files": 2796,
   "quarantined": 4,
   "parser_versions": {
@@ -8,8 +8,8 @@
     "row-preserving-1.1": 1
   },
   "extraction_age_buckets": {
-    "over_7_days": 2405,
-    "1_to_7_days": 312,
+    "over_7_days": 2412,
+    "1_to_7_days": 305,
     "within_24h": 79
   },
   "failed_attempt_classes": {
@@ -902,13 +902,6 @@
       "summary_extracted_at": "2026-12-25T18:05:33Z"
     },
     {
-      "source_url": "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/231396794_jefferson-einstein-philadelphia-hospital_standardcharges.csv",
-      "normalized_sha256": "5b7454567d9531ab11adeb885baaa0605af7dfd5ca5b813bbf940acd7d2ea18f",
-      "summary_sha256": "7d11c5dd4dd80e998d0abc2c38aaca34015f0e647c74561afdd6d1a7d557db0c",
-      "normalized_extracted_at": "2026-11-21T03:20:33Z",
-      "summary_extracted_at": "2026-12-25T18:05:29Z"
-    },
-    {
       "source_url": "https://baycare.org/-/media/project/baycare/consumer-portal/billing-and-insurance/pricing-files-compressed/590624462_MortonPlantHospital_standardcharges.zip",
       "normalized_sha256": "408035251889ddd8a81e4e63438b57412c4a46e0e903dc587aadc4bb97e08820",
       "summary_sha256": "9454dbb5f77c42b674ffaacedc6a83ab0a74e83ceae9bcc0a2a955ee1906487f",
@@ -1012,13 +1005,6 @@
       "summary_sha256": "57baa913a6de19eb938860442734ee3c711ad59686acf660c7d587223687603a",
       "normalized_extracted_at": "2026-11-28T18:25:36Z",
       "summary_extracted_at": "2026-12-24T17:40:06Z"
-    },
-    {
-      "source_url": "https://use2webtechstgpricelist.blob.core.windows.net/pricelist/Complete%20File/204193243_jefferson-einstein-montgomery-hospital_standardcharges.csv",
-      "normalized_sha256": "ed1dbbc8b289016d1a9f30590a3ee42ebfc3fde176fd8390c19a9541df8b14e5",
-      "summary_sha256": "c2e73f43f70990baf6f7921bf765f0c7c79a88cb611a2700b5936b6055c53cce",
-      "normalized_extracted_at": "2026-11-21T03:20:24Z",
-      "summary_extracted_at": "2026-12-25T18:05:21Z"
     },
     {
       "source_url": "https://eastalabamahealth.org/sites/default/files/financial-service/636000526_EastAlabama_standardcharges.csv.zip",
