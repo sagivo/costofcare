@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T01:49:50.843671+00:00",
+  "generated_at": "2026-12-27T17:10:14.610304+00:00",
   "status": "pass",
   "validated_files": 26,
   "quarantined_files": 4,
-  "validated_records": 280145,
+  "validated_records": 209838,
   "local_blob_files": 26,
   "manifest_files": 2800,
   "manifest_records": 24563024,
@@ -11,234 +11,232 @@
   "row_width_mismatch_records": 0,
   "inferred_encoding_files": 0,
   "source_formats": {
-    "cms-csv": 279359,
-    "cms-json": 786
+    "cms-csv": 205440,
+    "cms-json": 4398
   },
   "populated_field_counts": {
-    "description": 280145,
-    "code|1": 279359,
-    "code|1|type": 279359,
-    "code|2": 267781,
-    "code|2|type": 267781,
-    "code|3": 267672,
-    "code|3|type": 267672,
-    "billing_class": 263931,
-    "setting": 279359,
-    "modifiers": 4004,
-    "standard_charge|gross": 265176,
-    "standard_charge|discounted_cash": 265176,
-    "additional_generic_notes": 193466,
-    "payer_name": 275236,
-    "plan_name": 275236,
-    "standard_charge|negotiated_dollar": 256596,
-    "standard_charge|methodology": 275236,
-    "standard_charge|min": 256903,
-    "standard_charge|max": 256903,
-    "standard_charge|negotiated_algorithm": 32080,
-    "count": 137727,
-    "footnote": 58102,
-    "count_of_compared_rates": 134455,
-    "standard_charge|negotiated_percentage": 101124,
-    "median_amount": 11245,
-    "10th_percentile": 11245,
-    "90th_percentile": 11245,
-    "code|4": 2,
-    "code|4|type": 2,
-    "drug_unit_of_measurement": 12,
-    "drug_type_of_measurement": 12,
-    "location_internal": 104349,
-    "contract_internal": 104349,
-    "additional_generic_notes_with_LPP": 6472,
-    "LPP_ID_internal": 34402,
-    "pricing_detail_internal": 104349,
-    "xr_detail_internal": 104349,
-    "algorithm_factors_internal": 8175,
-    "count_internal\"": 82735,
-    "code_information": 786,
-    "standard_charges": 786
+    "description": 209838,
+    "code|1": 205440,
+    "code|1|type": 205440,
+    "code|2": 151014,
+    "code|2|type": 151014,
+    "code|3": 172590,
+    "code|3|type": 172590,
+    "billing_class": 155334,
+    "setting": 205440,
+    "standard_charge|gross": 198798,
+    "standard_charge|discounted_cash": 198798,
+    "payer_name": 204269,
+    "plan_name": 204269,
+    "standard_charge|negotiated_dollar": 189405,
+    "standard_charge|negotiated_algorithm": 64822,
+    "standard_charge|negotiated_percentage": 31343,
+    "count": 89280,
+    "standard_charge|methodology": 204269,
+    "standard_charge|min": 191007,
+    "standard_charge|max": 191007,
+    "count_of_compared_rates": 114021,
+    "additional_generic_notes": 159180,
+    "footnote": 51233,
+    "median_amount": 7863,
+    "10th_percentile": 7863,
+    "90th_percentile": 7863,
+    "modifiers": 28958,
+    "location_internal": 24329,
+    "contract_internal": 24329,
+    "pricing_detail_internal": 24329,
+    "xr_detail_internal": 24329,
+    "count_internal": 24329,
+    "drug_unit_of_measurement": 1198,
+    "drug_type_of_measurement": 1198,
+    "code_information": 4398,
+    "standard_charges": 4398,
+    "drug_information": 12,
+    "code|4": 1185,
+    "code|4|type": 1185
   },
   "sources": [
     {
-      "source_id": "alta-bates-summit-medical-center-alta-bates-campus",
+      "source_id": "akron-general",
+      "records": 33201,
+      "source_sha256": "40608c26af4cba48da8bcb3a7ae7098badafda63561e5fb8312bb354c1798310",
+      "source_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/akron-general",
+      "extracted_at": "2026-12-27T17:07:56Z"
+    },
+    {
+      "source_id": "alta-bates-summit-medical-center-herrick-campus",
       "records": 1028,
-      "source_sha256": "5f023d11732a8896f3cf7eb83012d33f0f8e0cea0e096059c269cc7b60b11883",
-      "source_url": "https://edge.sitecorecloud.io/sutterhealt962c-sutterhealt8fce-production57cc-4860/media/Project/SutterHealth/SutterHealth/Files/billing-insurance/costs-and-charges/940562680-1639523004_alta-bates-summit-medical-center-alta-bates-campus_standardcharges.csv",
-      "extracted_at": "2026-12-27T01:48:03Z"
+      "source_sha256": "b73329fa3ffee8976cc895bd1a0db7cf57d6299b58cfc917741d350ae6e4b404",
+      "source_url": "https://edge.sitecorecloud.io/sutterhealt962c-sutterhealt8fce-production57cc-4860/media/Project/SutterHealth/SutterHealth/Files/billing-insurance/costs-and-charges/940562680-1447604814_alta-bates-summit-medical-center-herrick-campus_standardcharges.csv",
+      "extracted_at": "2026-12-27T17:06:22Z"
     },
     {
-      "source_id": "alta-bates-summit-medical-center-summit-campus-hawthorne",
-      "records": 965,
-      "source_sha256": "03a40c1d5d69f9e8c96d31b6d1b81d8bb9bea6adffad100d92856e09c385a4cb",
-      "source_url": "https://edge.sitecorecloud.io/sutterhealt962c-sutterhealt8fce-production57cc-4860/media/Project/SutterHealth/SutterHealth/Files/billing-insurance/costs-and-charges/940562680-1194171371_alta-bates-summit-medical-center-hawthorne-campus_standardcharges.csv",
-      "extracted_at": "2026-12-27T01:46:35Z"
+      "source_id": "emory-hospital-perry",
+      "records": 1757,
+      "source_sha256": "92877871af3ea34d59a347bd14696512d5323c9c889500f9aa940d0d60333f8b",
+      "source_url": "https://www.emoryhealthcare.org/-/media/Project/EH/Emory/ui/pricing-transparency/csv/2026/711045290_1891808499_houston-hospitals-inc_standardcharges.csv",
+      "extracted_at": "2026-12-27T17:07:47Z"
     },
     {
-      "source_id": "avon-hospital",
-      "records": 18039,
-      "source_sha256": "c5cb28ee829c023b1a83e9331bcc70d621ee42e262e977946b3966b1adf41fc9",
-      "source_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/avon",
-      "extracted_at": "2026-12-27T01:46:59Z"
+      "source_id": "marymount-hospital",
+      "records": 21885,
+      "source_sha256": "f1bd75fc3fd0077ec4d51eaefd0912c92d9f5968fd29acf4b147d451b66ff620",
+      "source_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/marymount",
+      "extracted_at": "2026-12-27T17:07:40Z"
     },
     {
-      "source_id": "boston-medical-center-brighton",
-      "records": 7906,
-      "source_sha256": "82e4e827864c09cc80a2b3fc3bcd6cef87815181ab74ba5ca579217bd951c0ed",
-      "source_url": "https://www.bmchealthsystem.org/wp-content/uploads/272473667_BostonMedicalCenterBrighton_standardcharges.csv.zip",
-      "extracted_at": "2026-12-27T01:47:12Z"
+      "source_id": "memorial-hermann-northeast-hospital",
+      "records": 989,
+      "source_sha256": "32a2b5c731a06ccb87d3f1dc9f1a6d8216133a876f480f878c58732b955dba68",
+      "source_url": "https://memorialhermann.org/-/media/memorial-hermann/org/files/patients-and-visitors/cms-standard-hospital-charges/741152597_memorial-hermann-northeast-hospital_standardcharges.ashx",
+      "extracted_at": "2026-12-27T17:08:08Z"
     },
     {
-      "source_id": "boston-medical-center-south",
-      "records": 7522,
-      "source_sha256": "1fe3320439664efb9fbece181db7fdaba8e29df00b3cb9d7e4aa7f99d703ce9b",
-      "source_url": "https://www.bmchealthsystem.org/wp-content/uploads/272473728_BostonMedicalCenterSouth_standardcharges.csv.zip",
-      "extracted_at": "2026-12-27T01:46:49Z"
+      "source_id": "mercy-hospital",
+      "records": 32286,
+      "source_sha256": "5623ffe599e24a7f95067c0eb3fe90418723c281ad658c4cb7005e8a9cc8ac34",
+      "source_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/mercy",
+      "extracted_at": "2026-12-27T17:07:33Z"
     },
     {
-      "source_id": "california-pacific-medical-center-davies-campus",
-      "records": 1060,
-      "source_sha256": "9bd05245c6f66cb578e611e0ffa0a898c612fbe69d7ea422595448f685f33001",
-      "source_url": "https://edge.sitecorecloud.io/sutterhealt962c-sutterhealt8fce-production57cc-4860/media/Project/SutterHealth/SutterHealth/Files/billing-insurance/costs-and-charges/940562680-1659439834_california-pacific-medical-center-davies-campus_standardcharges.csv",
-      "extracted_at": "2026-12-27T01:47:19Z"
+      "source_id": "mercy-pediatrics-doctors-park",
+      "records": 24329,
+      "source_sha256": "c7b8822ed300d8e91803fe743bb1b765e70ce0bca0772f68f395ee544409ffe4",
+      "source_url": "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/431912860_mercy-hospital-southeast-Pediatrics_RHC_standardcharges.zip",
+      "extracted_at": "2026-12-27T17:08:06Z"
     },
     {
-      "source_id": "eden-medical-center",
-      "records": 1029,
-      "source_sha256": "72264d7836a9bb54b78d77da5ea2b7294562c163569dbdec82c3392dda6ee38e",
-      "source_url": "https://edge.sitecorecloud.io/sutterhealt962c-sutterhealt8fce-production57cc-4860/media/Project/SutterHealth/SutterHealth/Files/billing-insurance/costs-and-charges/940562680-1063812907_eden-medical-center_standardcharges.csv",
-      "extracted_at": "2026-12-27T01:46:40Z"
+      "source_id": "musc-health-orangeburg-medical-center",
+      "records": 770,
+      "source_sha256": "6400de9cf3cdabe2e9c302d711f558b53e50c2f57a4b97354c9390277d4b00dc",
+      "source_url": "https://d3crna64wemw02.cloudfront.net/asset/339713052848/document_5rhmbrrc2p0obbok30244ses7t/571098556_MUSC-Health-Orangeburg-Medical-Center_standardcharges.csv",
+      "extracted_at": "2026-12-27T17:07:04Z"
     },
     {
-      "source_id": "euclid-hospital",
-      "records": 20999,
-      "source_sha256": "1ad529af629c7f1bd977ac33258f95812dd62938f1a2b48628e03c3ae4ef562a",
-      "source_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/euclid",
-      "extracted_at": "2026-12-27T01:48:00Z"
+      "source_id": "oria-acadia_saint_landry_hospital-28c76",
+      "records": 3959,
+      "source_sha256": "a8a2eab9f52ef9e0bbbbc8758fe21cbd3bec7be36814dddbe2c2b7bbf15a2513",
+      "source_url": "https://www.aslh.org/wp-content/uploads/2026/03/720643190_acadia-st-landry-hospital-service-district_standardcharges.csv",
+      "extracted_at": "2026-12-27T17:06:44Z"
     },
     {
-      "source_id": "fairview-hospital",
-      "records": 21598,
-      "source_sha256": "ef41439ffa4978865a20a0919b0eb7589e70309f37ba8c1f1c8478513da08a56",
-      "source_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/fairview",
-      "extracted_at": "2026-12-27T01:48:12Z"
+      "source_id": "oria-addison_gilbert_hospital-b1dab",
+      "records": 173,
+      "source_sha256": "ac1db0e8eda2eba2e9fb3b1763a39bb056876eedb023d1e04569286e1258eafe",
+      "source_url": "https://beverlyhospital.org/042121317_beverly-hospital-corporation_standardcharges.json",
+      "extracted_at": "2026-12-27T17:07:41Z"
     },
     {
-      "source_id": "hillcrest-hospital",
-      "records": 19828,
-      "source_sha256": "5f587e2d76b0011e8b75d72549a75667262645fd57105a6943f87d125e9f0c8a",
-      "source_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/hillcrest-mentor",
-      "extracted_at": "2026-12-27T01:47:34Z"
+      "source_id": "oria-alliance_community_hospital-ed9d3",
+      "records": 371,
+      "source_sha256": "8f7ca13a385a97ad2f2c8ab2b0b58761e7fc1b8daa4d8dd3338311da7332bf04",
+      "source_url": "https://aultman.org/pricing-transparency/2026/1942385794_alliance-community-hospital_standardcharges.json",
+      "extracted_at": "2026-12-27T17:08:08Z"
     },
     {
-      "source_id": "lutheran-hospital",
-      "records": 21880,
-      "source_sha256": "96cf71d475e2a5a1b46fcf0bd95db2a46976d0a419131faa6e783b81a263d0e0",
-      "source_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/lutheran",
-      "extracted_at": "2026-12-27T01:48:01Z"
+      "source_id": "oria-arkansas_valley_regional_medical_center-459ff",
+      "records": 193,
+      "source_sha256": "8c758f586bdf7f41dcd785f8a3f106764cdb33cbe7a1bab5e72637834b9b063c",
+      "source_url": "https://secure.claraprice.net/price-transparency/5f7492531a/machine-readable/841465990_arkansas-valley-regional-medical-center_standardcharges.json",
+      "extracted_at": "2026-12-27T17:06:29Z"
     },
     {
-      "source_id": "medina-hospital",
-      "records": 20725,
-      "source_sha256": "417df07f914d651e3e54b84215cfa7b674509af346ce4da599d19790e849a909",
-      "source_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/medina",
-      "extracted_at": "2026-12-27T01:47:43Z"
+      "source_id": "osf-sacred-heart-medical-center",
+      "records": 400,
+      "source_sha256": "cf98c798818a1292975d4d1c826cb9f4840c559c69c895e6f256a0448268440f",
+      "source_url": "https://osf-p-001.sitecorecontenthub.cloud/api/public/content/370813229_1699288449_osf-healthcare-system_standardcharges.json",
+      "extracted_at": "2026-12-27T17:06:30Z"
     },
     {
-      "source_id": "memorial-hermann-imaging-center-bellaire",
-      "records": 1171,
-      "source_sha256": "ab05be75690001ab9972f4095764c29e0711b08308c8ad973012a7346b6cf5f7",
-      "source_url": "https://memorialhermann.org/-/media/memorial-hermann/org/files/patients-and-visitors/cms-standard-hospital-charges/741152597_mhhs-opid-bellaire_standardcharges.ashx",
-      "extracted_at": "2026-12-27T01:47:05Z"
+      "source_id": "osf-saint-anthony-s-health-center",
+      "records": 402,
+      "source_sha256": "d75d762ab69421da9dc80d29c2d9d90d70ac772e204f48fb398d57be2114b38f",
+      "source_url": "https://osf-p-001.sitecorecontenthub.cloud/api/public/content/370813229_1710396932_osf-healthcare-system_standardcharges.json",
+      "extracted_at": "2026-12-27T17:07:41Z"
     },
     {
-      "source_id": "memorial-medical-center",
-      "records": 990,
-      "source_sha256": "c74e447875457d711085a12ea8b4af1cf5ed036fc5bcce33920a7cea18850f9f",
-      "source_url": "https://edge.sitecorecloud.io/sutterhealt962c-sutterhealt8fce-production57cc-4860/media/Project/SutterHealth/SutterHealth/Files/billing-insurance/costs-and-charges/941156621-1699129601_memorial-medical-center_standardcharges.csv",
-      "extracted_at": "2026-12-27T01:47:25Z"
+      "source_id": "osf-st-joseph-medical-center",
+      "records": 385,
+      "source_sha256": "1ff890f812fcf199701a7e121eff67a4c766bda2c67f1bf4c8942f6e067eae67",
+      "source_url": "https://osf-p-001.sitecorecontenthub.cloud/api/public/content/370662576_osf-st-joseph-medical-center_standardcharges.json",
+      "extracted_at": "2026-12-27T17:07:48Z"
     },
     {
-      "source_id": "mercy-hospital-cassville",
-      "records": 29568,
-      "source_sha256": "c6650b78bc3cae0e025490ac4a6ab5f5a9a1b8e2de5715b049d4e2c4cd950079",
-      "source_url": "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/431936699_mercy-hospital-cassville_standardcharges.zip",
-      "extracted_at": "2026-12-27T01:47:17Z"
+      "source_id": "osf-st-mary-medical-center",
+      "records": 366,
+      "source_sha256": "ce3975a0c61f434bfff78407d983b559b6479921000fdd7821eca660902e2ec6",
+      "source_url": "https://osf-p-001.sitecorecontenthub.cloud/api/public/content/370662581_osf-st-mary-medical-center_standardcharges.json",
+      "extracted_at": "2026-12-27T17:06:22Z"
     },
     {
-      "source_id": "mercy-hospital-ozark",
-      "records": 22896,
-      "source_sha256": "fd00aa347c2b89ed38fb864fe5c02052e64dc4cd220336a19c3b183522a5e73c",
-      "source_url": "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/710689680_mercy-hospital-ozark_standardcharges.zip",
-      "extracted_at": "2026-12-27T01:48:15Z"
+      "source_id": "prisma-health-baptist-easley-hospital",
+      "records": 22971,
+      "source_sha256": "bf9c31032d0912e4e2d76ad86ef68331723334824142be8d1c502cf6be952ceb",
+      "source_url": "https://www.prismahealth.org/getmedia/fa6d72df-67d5-4a79-ab0e-25edb304c15b/811723202_prisma-health-baptist-easley-hospital_standardcharges.zip",
+      "extracted_at": "2026-12-27T17:06:59Z"
     },
     {
-      "source_id": "mercy-hospital-southeast",
-      "records": 25189,
-      "source_sha256": "0aa2b921327800165924daa41c720a2d7b363b8fa6e945d4da8f063eaf154183",
-      "source_url": "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/430654874_mercy-hospital-southeast_standardcharges.zip",
-      "extracted_at": "2026-12-27T01:48:16Z"
+      "source_id": "prisma-health-greenville-memorial-hospital",
+      "records": 23176,
+      "source_sha256": "0bd18676e6a4f9eefd70c944fbff75efc4bad66f851396100cb37e588d91fdd7",
+      "source_url": "https://www.prismahealth.org/getmedia/c4111b11-015a-467c-92ed-8839b4f32e29/811723202_prisma-health-greenville-memorial-hospital_standardcharges.zip",
+      "extracted_at": "2026-12-27T17:06:41Z"
     },
     {
-      "source_id": "mercy-st-francis-hospital",
-      "records": 26696,
-      "source_sha256": "6df261eb8ac2005bb6db8fbec8f1d2d012015c725a1489c392ef403804e042c4",
-      "source_url": "https://www.mercy.net/content/dam/mercy/en/web-assets/charge-files/440607149_mercy-st.-francis-hospital_standardcharges.csv.zip",
-      "extracted_at": "2026-12-27T01:47:04Z"
+      "source_id": "providence-st-luke-s-rehabilitation-medical-center",
+      "records": 296,
+      "source_sha256": "40f493f8732d7f622f5339779be07ac983ab53700853e9e1b8cd0bbdc85b69d7",
+      "source_url": "https://pricetransparency.providence.org/wamt/live/352347032_providence-st-lukes-rehabilitation-medical-center_standardcharges.json",
+      "extracted_at": "2026-12-27T17:07:41Z"
     },
     {
-      "source_id": "mills-health-center",
-      "records": 1113,
-      "source_sha256": "6e86c3f2e46caa10a745a8dd6b0f580cfa5109616cfd97f705b8be3954cf26c4",
-      "source_url": "https://edge.sitecorecloud.io/sutterhealt962c-sutterhealt8fce-production57cc-4860/media/Project/SutterHealth/SutterHealth/Files/billing-insurance/costs-and-charges/940562680-1043670342_mills-health-center_standardcharges.csv",
-      "extracted_at": "2026-12-27T01:47:14Z"
+      "source_id": "ssm-health-st-clare-hospital-baraboo",
+      "records": 357,
+      "source_sha256": "c4c1f6277fa604f2deeeb4ddf1f58b2740b03f9b9abad33aba25cadc32614201",
+      "source_url": "https://hospitalpricedisclosure.com/download.aspx?pi=99Sd1Zpo0h2mFLZqX8n*_*mA*-*&f=p22CpYLrWLxCnt4HoK7iZA*-*",
+      "extracted_at": "2026-12-27T17:08:08Z"
     },
     {
-      "source_id": "mills-peninsula-medical-center",
-      "records": 1113,
-      "source_sha256": "f39a84beac54aaedf8ad4f8d41fd4f19bae3c1b23bb7b8146553cee4f687e9bc",
-      "source_url": "https://edge.sitecorecloud.io/sutterhealt962c-sutterhealt8fce-production57cc-4860/media/Project/SutterHealth/SutterHealth/Files/billing-insurance/costs-and-charges/940562680-1043670334_mills-peninsula-medical-center_standardcharges.csv",
-      "extracted_at": "2026-12-27T01:47:16Z"
+      "source_id": "ssm-health-st-mary-s-hospital-janesville",
+      "records": 343,
+      "source_sha256": "db2f0c765143dbbc2865cbd35536001a262254a8be9b7bcdaf0c207282b473e6",
+      "source_url": "https://hospitalpricedisclosure.com/download.aspx?pi=p*_*6Ox07Zg5NzRgUvb8KrmA*-*&f=p22CpYLrWLxCnt4HoK7iZA*-*",
+      "extracted_at": "2026-12-27T17:06:45Z"
     },
     {
-      "source_id": "oria-adc_endoscopy_specialists-2b701",
-      "records": 2048,
-      "source_sha256": "ebd00472c9e867931c16d6235c5b7f53690785efc18fb622466f96bbfc61b3c2",
-      "source_url": "https://cdn.ardenthealthservices.com/price-transparency/32-0395316_Amarillo-Surgical-and-Endoscopy_standardcharges.csv",
-      "extracted_at": "2026-12-27T01:46:36Z"
+      "source_id": "tampa-general-hospital-crystal-river",
+      "records": 1189,
+      "source_sha256": "ab5219e27e4ab9dc5cd2af680042cfd08e66f3d089c63585e99ecd38e6e2eae9",
+      "source_url": "https://www.tghnorth.org/-/media/files/tgh-north-files/93-3085834_tampa-general-hospital-crystal-river_standardcharges.csv?rev=27286936bd9f4061ba1fc0020af4fd39&hash=3E6AF7507886CB6B06DF627095C4D56B",
+      "extracted_at": "2026-12-27T17:08:00Z"
     },
     {
-      "source_id": "oria-strhs_sewanee-d786d",
-      "records": 6028,
-      "source_sha256": "b59222fd426357c5872ff172c71dc2901b65a9c1d23d2f9fc76f7994a5c308d7",
-      "source_url": "https://www.highpointhealthsystem.com/docs/ahhighpointhealthlibraries/hcl/mrf3q2026/621762535_strhs-winchester_standardcharges.csv",
-      "extracted_at": "2026-12-27T01:47:11Z"
+      "source_id": "texas-health-hospital-mansfield",
+      "records": 449,
+      "source_sha256": "ed56660ebf21a85e100d1c61400293339dcfdf554972bf4c0909a80dbfa87c0d",
+      "source_url": "https://HospitalPriceDisclosure.com/download.aspx?pi=8TD412ABjMMB7Z3bph2isQ*-*",
+      "extracted_at": "2026-12-27T17:06:34Z"
     },
     {
-      "source_id": "osf-saint-elizabeth-medical-center",
-      "records": 413,
-      "source_sha256": "d70301fff25c53d20536217297a47baeffeb428341bf77ad84ccf683d4449cb8",
-      "source_url": "https://osf-p-001.sitecorecontenthub.cloud/api/public/content/362604009_osf-saint-elizabeth-medical-center_standardcharges.json",
-      "extracted_at": "2026-12-27T01:46:38Z"
+      "source_id": "texas-health-huguley-hospital-fort-worth-south",
+      "records": 410,
+      "source_sha256": "48739c4d12f49a1a8b7f4a6fd13a945eb267c582de6308e81c3253d9dff48e63",
+      "source_url": "https://HospitalPriceDisclosure.com/download.aspx?pi=2VSkC7fOUM8I3j2TiNK4ZA*-*",
+      "extracted_at": "2026-12-27T17:06:32Z"
     },
     {
-      "source_id": "osf-saint-james-john-w-albrecht-medical-center",
-      "records": 373,
-      "source_sha256": "b1effc0a49a7dd8b516dd55889097251203914b1eb9e5105dcd8d6a770a2e1bd",
-      "source_url": "https://osf-p-001.sitecorecontenthub.cloud/api/public/content/370662570_osf-saint-james-john-w-albrecht-medical-center_standardcharges.json",
-      "extracted_at": "2026-12-27T01:47:05Z"
+      "source_id": "uchicago-crown-point",
+      "records": 253,
+      "source_sha256": "b84eadb1dd89d2438b665ae470ba37865c5428b7e379480cc75420fdc7108fbd",
+      "source_url": "https://edge.sitecorecloud.io/unichicagomc-81nbqnb3/media/files/pricing-transparency/2026/922355855_uchicago-medicine-northwest-indiana_standardcharges.json",
+      "extracted_at": "2026-12-27T17:07:42Z"
     },
     {
-      "source_id": "south-pointe-hospital",
-      "records": 18918,
-      "source_sha256": "660f33f88efd16d2baf402cec1919d592cb79b5bd5cd63b1bf054c88d1b7e901",
-      "source_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/southpointe",
-      "extracted_at": "2026-12-27T01:47:06Z"
-    },
-    {
-      "source_id": "sutter-roseville-medical-center",
-      "records": 1050,
-      "source_sha256": "c3a6a33c1dcfa29972211a4cdde660330330ab37f7747ecc9d3bfdf4e8996bbe",
-      "source_url": "https://edge.sitecorecloud.io/sutterhealt962c-sutterhealt8fce-production57cc-4860/media/Project/SutterHealth/SutterHealth/Files/billing-insurance/costs-and-charges/941156621-1356390264_sutter-roseville-medical-center_standardcharges.csv",
-      "extracted_at": "2026-12-27T01:47:22Z"
+      "source_id": "union-hospital",
+      "records": 37900,
+      "source_sha256": "091756929ea3ebb2cd9a78eb6c5808feb0f0e9cc6dec1f801c573a3a1abb7d36",
+      "source_url": "https://clevelandclinic.pt.panaceainc.com/MRFDownload/clevelandclinic/union",
+      "extracted_at": "2026-12-27T17:08:32Z"
     },
     {
       "source_id": "oria-allegheny_general_hospital-88bcb",
