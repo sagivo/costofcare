@@ -1,0 +1,25 @@
+{
+  "npi": "1518091685",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-27T17:31:20Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1518091685",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "SUE",
+      "last_name": "SITTLER NELSON",
+      "primary_taxonomy": "Social Worker",
+      "location": {
+        "address_1": "316 N MILWAUKEE ST STE 302",
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "postal_code": "532025888"
+      },
+      "last_updated": "2018-12-18"
+    }
+  ]
+}
