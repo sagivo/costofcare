@@ -1,0 +1,25 @@
+{
+  "npi": "1558476432",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-28T21:41:51Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1558476432",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "VALERIE",
+      "last_name": "ROSENFELD",
+      "primary_taxonomy": "Social Worker, Clinical",
+      "location": {
+        "address_1": "257 MAIN ST",
+        "city": "BINGHAMTON",
+        "state": "NY",
+        "postal_code": "139052522"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

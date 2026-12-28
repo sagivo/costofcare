@@ -1,0 +1,25 @@
+{
+  "npi": "1629183041",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-28T21:43:24Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1629183041",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "MONICA",
+      "last_name": "SLONE",
+      "primary_taxonomy": "Marriage & Family Therapist",
+      "location": {
+        "address_1": "2915 ACORDE AVE",
+        "city": "PALMDALE",
+        "state": "CA",
+        "postal_code": "935506325"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

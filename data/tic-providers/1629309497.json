@@ -1,0 +1,25 @@
+{
+  "npi": "1629309497",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-28T21:43:26Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1629309497",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "SORRENTA",
+      "last_name": "STUART",
+      "primary_taxonomy": "Marriage & Family Therapist",
+      "location": {
+        "address_1": "260 SUMMIT RD",
+        "city": "WALNUT CREEK",
+        "state": "CA",
+        "postal_code": "945984730"
+      },
+      "last_updated": "2026-12-09"
+    }
+  ]
+}
