@@ -3,9 +3,9 @@
   "schema_version": "1.0.0",
   "records": 414,
   "source_url": "https://trinityhealth.com/341842025-1285715144_trinity-hospital-holding-company_standardcharges.json",
-  "source_sha256": "442aa187e99fd591c35b7e6306438435504e567e58d6fcdd94e1384385ca26ad",
-  "download_bytes": 34465359,
-  "extracted_at": "2026-11-21T17:47:03Z",
+  "source_sha256": "9ca363f4d99a9903c797321a5e86ee05f9f66623bd74456fb324fc0c8a7f8853",
+  "download_bytes": 34465358,
+  "extracted_at": "2026-12-28T02:18:53Z",
   "code_filter": [
     "11042",
     "12001",
@@ -179,8 +179,8 @@
   "complete_source_download": true,
   "download_completeness": {
     "method": "content-length",
-    "expected": 34465359,
-    "received": 34465359
+    "expected": 34465358,
+    "received": 34465358
   },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
@@ -190,10 +190,10 @@
   "row_width_mismatch_records": 0,
   "preserves": "raw source fields, original payer and plan strings, modifiers, setting, billing class, methodology and source ordinal",
   "release_asset": {
-    "release": "data-norm-bc",
-    "asset_name": "upmc-trinity__bc530b99e25dac59.jsonl.gz",
-    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-bc/upmc-trinity__bc530b99e25dac59.jsonl.gz",
-    "asset_sha256": "bc530b99e25dac590ccb544e5606a917eb86ada47ca905cae450892958c4ea8d",
-    "published_at": "2026-11-21T17:50:17Z"
+    "release": "data-norm-92",
+    "asset_name": "upmc-trinity__929bb9bf97f5033f.jsonl.gz",
+    "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-92/upmc-trinity__929bb9bf97f5033f.jsonl.gz",
+    "asset_sha256": "929bb9bf97f5033f1c9d24add0ff3a1af363879c5de28e8e117def429aa22350",
+    "published_at": "2026-12-28T02:20:29Z"
   }
 }

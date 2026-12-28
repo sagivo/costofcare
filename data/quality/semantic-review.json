@@ -1,182 +1,19 @@
 {
-  "generated_at": "2026-12-27T17:10:18.887315+00:00",
-  "records_scanned": 209838,
+  "generated_at": "2026-12-28T02:21:13.770732+00:00",
+  "records_scanned": 132318,
   "quarantined": 4,
-  "flag_counts": {
-    "large_published_amount_review": 848
-  },
-  "review_examples": [
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "mercy-hospital",
-      "source_record_ordinal": 693534,
-      "source_sha256": "5623ffe599e24a7f95067c0eb3fe90418723c281ad658c4cb7005e8a9cc8ac34",
-      "field": "standard_charge|max",
-      "raw_value": "4036081.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "mercy-hospital",
-      "source_record_ordinal": 693535,
-      "source_sha256": "5623ffe599e24a7f95067c0eb3fe90418723c281ad658c4cb7005e8a9cc8ac34",
-      "field": "standard_charge|max",
-      "raw_value": "4036081.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "mercy-hospital",
-      "source_record_ordinal": 693536,
-      "source_sha256": "5623ffe599e24a7f95067c0eb3fe90418723c281ad658c4cb7005e8a9cc8ac34",
-      "field": "standard_charge|max",
-      "raw_value": "4036081.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "mercy-hospital",
-      "source_record_ordinal": 693537,
-      "source_sha256": "5623ffe599e24a7f95067c0eb3fe90418723c281ad658c4cb7005e8a9cc8ac34",
-      "field": "standard_charge|max",
-      "raw_value": "4036081.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "mercy-hospital",
-      "source_record_ordinal": 693538,
-      "source_sha256": "5623ffe599e24a7f95067c0eb3fe90418723c281ad658c4cb7005e8a9cc8ac34",
-      "field": "standard_charge|max",
-      "raw_value": "4036081.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "mercy-hospital",
-      "source_record_ordinal": 693539,
-      "source_sha256": "5623ffe599e24a7f95067c0eb3fe90418723c281ad658c4cb7005e8a9cc8ac34",
-      "field": "standard_charge|max",
-      "raw_value": "4036081.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "mercy-hospital",
-      "source_record_ordinal": 693540,
-      "source_sha256": "5623ffe599e24a7f95067c0eb3fe90418723c281ad658c4cb7005e8a9cc8ac34",
-      "field": "standard_charge|max",
-      "raw_value": "4036081.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "mercy-hospital",
-      "source_record_ordinal": 693541,
-      "source_sha256": "5623ffe599e24a7f95067c0eb3fe90418723c281ad658c4cb7005e8a9cc8ac34",
-      "field": "standard_charge|max",
-      "raw_value": "4036081.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "mercy-hospital",
-      "source_record_ordinal": 693542,
-      "source_sha256": "5623ffe599e24a7f95067c0eb3fe90418723c281ad658c4cb7005e8a9cc8ac34",
-      "field": "standard_charge|max",
-      "raw_value": "4036081.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "mercy-hospital",
-      "source_record_ordinal": 693543,
-      "source_sha256": "5623ffe599e24a7f95067c0eb3fe90418723c281ad658c4cb7005e8a9cc8ac34",
-      "field": "standard_charge|max",
-      "raw_value": "4036081.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "mercy-hospital",
-      "source_record_ordinal": 693544,
-      "source_sha256": "5623ffe599e24a7f95067c0eb3fe90418723c281ad658c4cb7005e8a9cc8ac34",
-      "field": "standard_charge|max",
-      "raw_value": "4036081.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "mercy-hospital",
-      "source_record_ordinal": 693545,
-      "source_sha256": "5623ffe599e24a7f95067c0eb3fe90418723c281ad658c4cb7005e8a9cc8ac34",
-      "field": "standard_charge|max",
-      "raw_value": "4036081.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "mercy-hospital",
-      "source_record_ordinal": 693546,
-      "source_sha256": "5623ffe599e24a7f95067c0eb3fe90418723c281ad658c4cb7005e8a9cc8ac34",
-      "field": "standard_charge|max",
-      "raw_value": "4036081.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "mercy-hospital",
-      "source_record_ordinal": 693547,
-      "source_sha256": "5623ffe599e24a7f95067c0eb3fe90418723c281ad658c4cb7005e8a9cc8ac34",
-      "field": "standard_charge|max",
-      "raw_value": "4036081.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "mercy-hospital",
-      "source_record_ordinal": 693548,
-      "source_sha256": "5623ffe599e24a7f95067c0eb3fe90418723c281ad658c4cb7005e8a9cc8ac34",
-      "field": "standard_charge|max",
-      "raw_value": "4036081.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "mercy-hospital",
-      "source_record_ordinal": 693549,
-      "source_sha256": "5623ffe599e24a7f95067c0eb3fe90418723c281ad658c4cb7005e8a9cc8ac34",
-      "field": "standard_charge|max",
-      "raw_value": "4036081.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "mercy-hospital",
-      "source_record_ordinal": 693551,
-      "source_sha256": "5623ffe599e24a7f95067c0eb3fe90418723c281ad658c4cb7005e8a9cc8ac34",
-      "field": "standard_charge|negotiated_dollar",
-      "raw_value": "4036081.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "mercy-hospital",
-      "source_record_ordinal": 693551,
-      "source_sha256": "5623ffe599e24a7f95067c0eb3fe90418723c281ad658c4cb7005e8a9cc8ac34",
-      "field": "standard_charge|max",
-      "raw_value": "4036081.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "mercy-hospital",
-      "source_record_ordinal": 693552,
-      "source_sha256": "5623ffe599e24a7f95067c0eb3fe90418723c281ad658c4cb7005e8a9cc8ac34",
-      "field": "standard_charge|max",
-      "raw_value": "4036081.00"
-    },
-    {
-      "flag": "large_published_amount_review",
-      "source_id": "mercy-hospital",
-      "source_record_ordinal": 693553,
-      "source_sha256": "5623ffe599e24a7f95067c0eb3fe90418723c281ad658c4cb7005e8a9cc8ac34",
-      "field": "standard_charge|negotiated_dollar",
-      "raw_value": "1276448.04"
-    }
-  ],
+  "flag_counts": {},
+  "review_examples": [],
   "populated_qualifier_counts": {
-    "setting": 210419,
-    "payer_name": 204269,
-    "plan_name": 204269,
-    "modifiers": 28958,
-    "billing_class": 160313,
-    "json_source_records": 4398,
-    "json_payer_name": 11313,
-    "json_plan_name": 11313,
-    "json_methodology": 11313
+    "setting": 132593,
+    "billing_class": 121859,
+    "modifiers": 13046,
+    "payer_name": 124205,
+    "plan_name": 124205,
+    "json_source_records": 3318,
+    "json_payer_name": 18086,
+    "json_plan_name": 18086,
+    "json_methodology": 18086
   },
   "coverage_note": {
     "local_blob_files": 26,
