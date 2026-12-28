@@ -5,7 +5,7 @@
   "source_url": "https://www.upstate.edu/hospital/files/161469571_upstate-university-hospital_standardcharges.csv",
   "source_sha256": "353e35de2a22025114acc79cd1d43d7add02bdf7481a35c20cb76128bf848615",
   "download_bytes": 301202218,
-  "extracted_at": "2026-11-18T19:06:25Z",
+  "extracted_at": "2026-12-28T21:05:54Z",
   "code_filter": [
     "11042",
     "12001",
@@ -177,6 +177,11 @@
     "G0439"
   ],
   "complete_source_download": true,
+  "download_completeness": {
+    "method": "content-length",
+    "expected": 301202218,
+    "received": 301202218
+  },
   "complete_target_code_scan": true,
   "source_truth_independently_verified": false,
   "source_encoding": "utf-8-sig",
@@ -189,6 +194,6 @@
     "asset_name": "oria-upstate_community_hospital-86ed0__b8be407833e2fd68.jsonl.gz",
     "download_url": "https://github.com/sagivo/costofcare/releases/download/data-norm-b8/oria-upstate_community_hospital-86ed0__b8be407833e2fd68.jsonl.gz",
     "asset_sha256": "b8be407833e2fd686f3e4c0955ad2f359b264d388448937ac20738aa98edad67",
-    "published_at": "2026-11-18T19:22:04Z"
+    "published_at": "2026-12-28T21:08:08Z"
   }
 }
