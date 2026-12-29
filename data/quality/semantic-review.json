@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-29T04:22:27.076158+00:00",
-  "records_scanned": 54692,
+  "generated_at": "2026-12-29T18:20:31.704573+00:00",
+  "records_scanned": 53742,
   "quarantined": 4,
   "flag_counts": {},
   "review_examples": [],
   "populated_qualifier_counts": {
-    "setting": 54765,
-    "json_payer_name": 1483,
-    "json_plan_name": 1483,
-    "json_methodology": 1483,
-    "json_source_records": 562,
-    "payer_name": 53281,
-    "plan_name": 53281,
-    "billing_class": 54407,
-    "modifiers": 70
+    "setting": 25087,
+    "json_payer_name": 3904,
+    "json_plan_name": 3904,
+    "json_methodology": 3904,
+    "json_source_records": 1402,
+    "payer_name": 22469,
+    "plan_name": 22486,
+    "billing_class": 7300,
+    "modifiers": 1683
   },
   "coverage_note": {
-    "local_blob_files": 25,
-    "remote_only_files": 2771,
+    "local_blob_files": 27,
+    "remote_only_files": 2769,
     "note": "Only locally present .jsonl.gz blobs are scanned; remote_only_files are manifests whose blob is a published release asset and not present locally."
   },
   "interpretation": "Counts are field occurrences, not independent errors or comparable rates. Thresholds are review rules, not grounds to overwrite source facts. Original data is unchanged."
