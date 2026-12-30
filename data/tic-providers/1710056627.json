@@ -1,0 +1,25 @@
+{
+  "npi": "1710056627",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-30T18:43:33Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1710056627",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "KAREN",
+      "last_name": "KENNEY",
+      "primary_taxonomy": "Marriage & Family Therapist",
+      "location": {
+        "address_1": "6345 BALBOA BLVD STE 212",
+        "city": "ENCINO",
+        "state": "CA",
+        "postal_code": "913161517"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "npi": "1730611765",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-30T18:44:11Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1730611765",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "JESSICA",
+      "last_name": "MCGUIRE",
+      "primary_taxonomy": "Counselor, Professional",
+      "location": {
+        "address_1": "111 LIONS DR STE 207",
+        "city": "BARRINGTON",
+        "state": "IL",
+        "postal_code": "600103175"
+      },
+      "last_updated": "2022-06-07"
+    }
+  ]
+}

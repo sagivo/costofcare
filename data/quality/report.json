@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-30T18:43:47.651990+00:00",
+  "generated_at": "2026-12-30T18:01:23.744888+00:00",
   "definition": "Measured pipeline coverage and structural QA, NOT independently verified price accuracy",
   "counts": {
     "attempted_registry_entries": 4049,
     "successful_entries": 2802,
     "distinct_successful_mrf_urls": 2802,
-    "extracted_within_24h": 2611,
+    "extracted_within_24h": 1903,
     "sources_over_365_days_old": 177,
     "source_date_unparseable": 133,
-    "hospital_code_aggregates": 364329,
+    "hospital_code_aggregates": 364388,
     "row_preserving_records": 24550046
   },
   "quarantined": 4,
@@ -79,43 +79,43 @@
     "12001": 2392,
     "19083": 2086,
     "20610": 2527,
-    "27130": 1703,
-    "27447": 1733,
-    "29827": 1730,
-    "29848": 1442,
-    "29881": 1805,
-    "30520": 1584,
+    "27130": 1705,
+    "27447": 1735,
+    "29827": 1732,
+    "29848": 1444,
+    "29881": 1806,
+    "30520": 1585,
     "36415": 2558,
-    "42820": 1494,
-    "43235": 2154,
-    "43239": 2160,
-    "43249": 1957,
-    "45378": 2131,
-    "45380": 2126,
-    "45384": 1833,
-    "45385": 2115,
-    "47562": 1889,
-    "49505": 1900,
-    "52353": 1536,
-    "55700": 1641,
-    "58150": 1313,
-    "59025": 2061,
-    "59400": 1071,
-    "59410": 1033,
-    "59510": 1019,
-    "59515": 1030,
+    "42820": 1496,
+    "43235": 2155,
+    "43239": 2161,
+    "43249": 1958,
+    "45378": 2132,
+    "45380": 2127,
+    "45384": 1834,
+    "45385": 2116,
+    "47562": 1890,
+    "49505": 1902,
+    "52353": 1537,
+    "55700": 1642,
+    "58150": 1312,
+    "59025": 2062,
+    "59400": 1072,
+    "59410": 1034,
+    "59510": 1020,
+    "59515": 1031,
     "62323": 2109,
-    "64483": 2072,
-    "64721": 1861,
+    "64483": 2073,
+    "64721": 1863,
     "66984": 1522,
-    "69436": 1561,
+    "69436": 1563,
     "70450": 2580,
-    "70460": 2512,
+    "70460": 2513,
     "70486": 2556,
     "70491": 2557,
     "70544": 2437,
     "70551": 2493,
-    "70552": 2363,
+    "70552": 2362,
     "70553": 2492,
     "71045": 2610,
     "71046": 2611,
@@ -131,13 +131,13 @@
     "72156": 2466,
     "72158": 2478,
     "73218": 2369,
-    "73221": 2421,
+    "73221": 2422,
     "73222": 2244,
     "73700": 2503,
-    "73718": 2393,
+    "73718": 2394,
     "73721": 2420,
-    "73722": 2204,
-    "73723": 2370,
+    "73722": 2203,
+    "73723": 2371,
     "74150": 2551,
     "74160": 2530,
     "74176": 2567,
@@ -145,27 +145,27 @@
     "76536": 2560,
     "76642": 2352,
     "76700": 2594,
-    "76775": 2452,
-    "76805": 2406,
+    "76775": 2453,
+    "76805": 2407,
     "76830": 2526,
     "76856": 2563,
-    "77014": 1228,
+    "77014": 1230,
     "77063": 2131,
-    "77065": 2155,
-    "77066": 2214,
+    "77065": 2156,
+    "77066": 2215,
     "77067": 2287,
     "77080": 2347,
-    "77385": 1189,
+    "77385": 1191,
     "78452": 2287,
-    "78815": 1795,
+    "78815": 1796,
     "80048": 2611,
     "80053": 2619,
     "80061": 2608,
     "80069": 2549,
-    "80074": 2515,
+    "80074": 2516,
     "80076": 2603,
     "81001": 2564,
-    "81002": 2181,
+    "81002": 2182,
     "82306": 2596,
     "82310": 2562,
     "82565": 2584,
@@ -182,66 +182,66 @@
     "84439": 2600,
     "84443": 2621,
     "84478": 2570,
-    "84520": 2576,
+    "84520": 2575,
     "84550": 2583,
     "85025": 2606,
     "85027": 2547,
     "85610": 2629,
-    "85652": 2250,
+    "85652": 2251,
     "86140": 2586,
     "86580": 2086,
     "87086": 2518,
     "87491": 2518,
     "87591": 2501,
     "87635": 2499,
-    "87804": 2193,
-    "88112": 2336,
-    "88175": 1849,
+    "87804": 2195,
+    "88112": 2337,
+    "88175": 1846,
     "88305": 2508,
     "90471": 2467,
-    "90686": 1535,
-    "90791": 1655,
-    "90834": 1695,
-    "90837": 1690,
-    "92004": 1089,
-    "92014": 1064,
-    "92134": 1151,
+    "90686": 1536,
+    "90791": 1656,
+    "90834": 1696,
+    "90837": 1691,
+    "92004": 1090,
+    "92014": 1065,
+    "92134": 1152,
     "92557": 1306,
     "93000": 1164,
-    "93015": 942,
-    "93303": 1720,
+    "93015": 943,
+    "93303": 1722,
     "93306": 2513,
-    "93880": 2537,
-    "93970": 2559,
+    "93880": 2536,
+    "93970": 2558,
     "93971": 2532,
-    "93978": 2151,
+    "93978": 2150,
     "94010": 2439,
     "94640": 2516,
-    "95810": 1969,
+    "95810": 1970,
     "96372": 2554,
     "96413": 2151,
     "97110": 2562,
     "97161": 2529,
     "97530": 2550,
     "99202": 1929,
-    "99203": 1937,
+    "99203": 1938,
     "99204": 1975,
     "99205": 1946,
     "99212": 2034,
     "99213": 2067,
-    "99214": 2064,
+    "99214": 2065,
     "99215": 2010,
     "99223": 1270,
     "99232": 1280,
-    "99281": 2432,
+    "99281": 2433,
     "99282": 2444,
     "99283": 2453,
     "99284": 2455,
     "99285": 2458,
-    "99385": 1169,
-    "99395": 1165,
-    "G0121": 1714,
-    "G0439": 1140,
+    "99385": 1170,
+    "99395": 1166,
+    "G0121": 1715,
+    "G0439": 1139,
     "E0601": 456
   },
   "qa_flags": [
@@ -27285,11 +27285,6 @@
       "age_days": 406
     },
     {
-      "id": "oria-eskenazi_health-e3450",
-      "flag": "future_source_update_date",
-      "value": "2027-03-01"
-    },
-    {
       "id": "oria-hospital_authority_of_ben_hill_dba_dorminy_medical_center-1fed5",
       "code": "88305",
       "payer": "Aetna",
@@ -30170,11 +30165,6 @@
       "id": "oria-crane_memorial_hospital-96a35",
       "flag": "source_update_date_unparseable",
       "value": null
-    },
-    {
-      "id": "oria-allied_services_institute_of_rehabilitation-bec53",
-      "flag": "future_source_update_date",
-      "value": "2027-01-01"
     },
     {
       "id": "oria-specialty_hospital_of_las_vegas-799e5",
@@ -36152,11 +36142,6 @@
       "value": "2027-01-01"
     },
     {
-      "id": "oria-bend-eab71",
-      "flag": "future_source_update_date",
-      "value": "2027-01-01"
-    },
-    {
       "id": "oria-starr_county_memorial_hospital-d1ac5",
       "code": "90686",
       "payer": "Aetna",
@@ -37893,18 +37878,6 @@
     {
       "id": "mercy-hospital-ada",
       "flag": "unresolved_geography"
-    },
-    {
-      "id": "oria-madras-80c20",
-      "flag": "future_source_update_date",
-      "value": "2027-01-01"
-    },
-    {
-      "id": "oria-madras-80c20",
-      "code": "99281",
-      "payer": "TRICARE",
-      "flag": "wide_payer_range_review",
-      "ratio": 131.58
     },
     {
       "id": "oria-philip_health-ed5ba",
@@ -52110,13 +52083,6 @@
       "id": "oria-doctors_center_hospital_dorado-d3a27",
       "flag": "source_update_date_unparseable",
       "value": null
-    },
-    {
-      "id": "oria-doctors_center_hospital_dorado-d3a27",
-      "code": "82565",
-      "payer": "Medicare",
-      "flag": "wide_payer_range_review",
-      "ratio": 336.8
     },
     {
       "id": "oria-good_samaritan_hospital_gsh-a4147",
@@ -69874,11 +69840,6 @@
       "ratio": 9652.0
     },
     {
-      "id": "oria-redmond-1b358",
-      "flag": "future_source_update_date",
-      "value": "2027-01-01"
-    },
-    {
       "id": "oregon-health-and-science-university",
       "flag": "unresolved_geography"
     },
@@ -84165,7 +84126,49 @@
       "code": "11042",
       "payer": "TRICARE",
       "flag": "wide_payer_range_review",
-      "ratio": 938.61
+      "ratio": 885.27
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "11042",
+      "payer": "america's ppo",
+      "flag": "wide_payer_range_review",
+      "ratio": 208.42
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "11042",
+      "payer": "first health",
+      "flag": "wide_payer_range_review",
+      "ratio": 215.3
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "11042",
+      "payer": "medica",
+      "flag": "wide_payer_range_review",
+      "ratio": 756.32
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "11042",
+      "payer": "medica other commercial",
+      "flag": "wide_payer_range_review",
+      "ratio": 126.39
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "11042",
+      "payer": "multi plan",
+      "flag": "wide_payer_range_review",
+      "ratio": 101.01
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "11042",
+      "payer": "ucare",
+      "flag": "wide_payer_range_review",
+      "ratio": 607.11
     },
     {
       "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
@@ -84179,7 +84182,49 @@
       "code": "12001",
       "payer": "TRICARE",
       "flag": "wide_payer_range_review",
-      "ratio": 1244.71
+      "ratio": 1250.31
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "12001",
+      "payer": "america's ppo",
+      "flag": "wide_payer_range_review",
+      "ratio": 264.39
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "12001",
+      "payer": "first health",
+      "flag": "wide_payer_range_review",
+      "ratio": 273.12
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "12001",
+      "payer": "medica",
+      "flag": "wide_payer_range_review",
+      "ratio": 1070.01
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "12001",
+      "payer": "medica other commercial",
+      "flag": "wide_payer_range_review",
+      "ratio": 171.82
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "12001",
+      "payer": "multi plan",
+      "flag": "wide_payer_range_review",
+      "ratio": 171.82
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "12001",
+      "payer": "ucare",
+      "flag": "wide_payer_range_review",
+      "ratio": 853.78
     },
     {
       "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
@@ -84193,56 +84238,84 @@
       "code": "20610",
       "payer": "TRICARE",
       "flag": "wide_payer_range_review",
-      "ratio": 1352.45
+      "ratio": 1207.73
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "20610",
+      "payer": "america's ppo",
+      "flag": "wide_payer_range_review",
+      "ratio": 283.86
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "20610",
+      "payer": "first health",
+      "flag": "wide_payer_range_review",
+      "ratio": 293.22
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "20610",
+      "payer": "medica",
+      "flag": "wide_payer_range_review",
+      "ratio": 1036.04
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "20610",
+      "payer": "medica other commercial",
+      "flag": "wide_payer_range_review",
+      "ratio": 195.07
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "20610",
+      "payer": "multi plan",
+      "flag": "wide_payer_range_review",
+      "ratio": 108.23
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "20610",
+      "payer": "ucare",
+      "flag": "wide_payer_range_review",
+      "ratio": 820.42
     },
     {
       "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
       "code": "29848",
       "payer": "TRICARE",
       "flag": "wide_payer_range_review",
-      "ratio": 107.74
-    },
-    {
-      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
-      "code": "29881",
-      "payer": "TRICARE",
-      "flag": "wide_payer_range_review",
-      "ratio": 102.09
+      "ratio": 101.63
     },
     {
       "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
       "code": "42820",
       "payer": "TRICARE",
       "flag": "wide_payer_range_review",
-      "ratio": 200.0
+      "ratio": 180.49
     },
     {
       "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
-      "code": "43239",
-      "payer": "Medicare",
+      "code": "42820",
+      "payer": "medica",
       "flag": "wide_payer_range_review",
-      "ratio": 126.1
+      "ratio": 154.06
     },
     {
       "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
-      "code": "43239",
-      "payer": "TRICARE",
+      "code": "42820",
+      "payer": "ucare",
       "flag": "wide_payer_range_review",
-      "ratio": 422.65
+      "ratio": 123.23
     },
     {
       "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
-      "code": "45378",
-      "payer": "TRICARE",
+      "code": "59025",
+      "payer": "ucare",
       "flag": "wide_payer_range_review",
-      "ratio": 319.84
-    },
-    {
-      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
-      "code": "45380",
-      "payer": "TRICARE",
-      "flag": "wide_payer_range_review",
-      "ratio": 295.51
+      "ratio": 135.43
     },
     {
       "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
@@ -84256,28 +84329,56 @@
       "code": "62323",
       "payer": "TRICARE",
       "flag": "wide_payer_range_review",
-      "ratio": 582.07
+      "ratio": 537.46
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "62323",
+      "payer": "america's ppo",
+      "flag": "wide_payer_range_review",
+      "ratio": 142.8
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "62323",
+      "payer": "first health",
+      "flag": "wide_payer_range_review",
+      "ratio": 147.52
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "62323",
+      "payer": "medica",
+      "flag": "wide_payer_range_review",
+      "ratio": 460.05
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "62323",
+      "payer": "ucare",
+      "flag": "wide_payer_range_review",
+      "ratio": 368.4
     },
     {
       "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
       "code": "64483",
-      "payer": "Medicare",
+      "payer": "medica",
       "flag": "wide_payer_range_review",
-      "ratio": 155.12
-    },
-    {
-      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
-      "code": "64483",
-      "payer": "TRICARE",
-      "flag": "wide_payer_range_review",
-      "ratio": 518.35
+      "ratio": 107.89
     },
     {
       "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
       "code": "64721",
       "payer": "TRICARE",
       "flag": "wide_payer_range_review",
-      "ratio": 122.99
+      "ratio": 119.04
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "64721",
+      "payer": "medica",
+      "flag": "wide_payer_range_review",
+      "ratio": 101.52
     },
     {
       "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
@@ -84291,14 +84392,189 @@
       "code": "69436",
       "payer": "TRICARE",
       "flag": "wide_payer_range_review",
-      "ratio": 356.96
+      "ratio": 328.13
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "69436",
+      "payer": "medica",
+      "flag": "wide_payer_range_review",
+      "ratio": 279.95
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "69436",
+      "payer": "ucare",
+      "flag": "wide_payer_range_review",
+      "ratio": 223.4
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "84478",
+      "payer": "medica",
+      "flag": "wide_payer_range_review",
+      "ratio": 111.13
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "86140",
+      "payer": "ucare",
+      "flag": "wide_payer_range_review",
+      "ratio": 107.57
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "88305",
+      "payer": "medica",
+      "flag": "wide_payer_range_review",
+      "ratio": 120.99
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "90686",
+      "payer": "Aetna",
+      "flag": "wide_payer_range_review",
+      "ratio": 2235.0
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "90686",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 3245.0
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "90686",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 2151.0
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "90686",
+      "payer": "Medicare",
+      "flag": "wide_payer_range_review",
+      "ratio": 2190.0
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "90686",
+      "payer": "TRICARE",
+      "flag": "wide_payer_range_review",
+      "ratio": 5015.0
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "90686",
+      "payer": "UnitedHealthcare",
+      "flag": "wide_payer_range_review",
+      "ratio": 2588.0
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "90686",
+      "payer": "america's ppo",
+      "flag": "wide_payer_range_review",
+      "ratio": 3953.0
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "90686",
+      "payer": "first health",
+      "flag": "wide_payer_range_review",
+      "ratio": 5086.0
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "90686",
+      "payer": "healthpartners",
+      "flag": "wide_payer_range_review",
+      "ratio": 4130.0
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "90686",
+      "payer": "hennepin health",
+      "flag": "wide_payer_range_review",
+      "ratio": 2299.0
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "90686",
+      "payer": "medica",
+      "flag": "wide_payer_range_review",
+      "ratio": 5222.0
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "90686",
+      "payer": "multiplan inc",
+      "flag": "wide_payer_range_review",
+      "ratio": 3688.0
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "90686",
+      "payer": "primewest professional",
+      "flag": "wide_payer_range_review",
+      "ratio": 2151.0
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "90686",
+      "payer": "south country",
+      "flag": "wide_payer_range_review",
+      "ratio": 2216.0
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "90686",
+      "payer": "ucare",
+      "flag": "wide_payer_range_review",
+      "ratio": 2950.0
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "90686",
+      "payer": "ucare minnesota",
+      "flag": "wide_payer_range_review",
+      "ratio": 2235.0
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "90686",
+      "payer": "wi ma professional",
+      "flag": "wide_payer_range_review",
+      "ratio": 3735.0
     },
     {
       "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
       "code": "94640",
-      "payer": "healthpartners",
+      "payer": "Aetna",
       "flag": "wide_payer_range_review",
-      "ratio": 104.35
+      "ratio": 102.18
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "94640",
+      "payer": "TRICARE",
+      "flag": "wide_payer_range_review",
+      "ratio": 148.32
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "94640",
+      "payer": "medica",
+      "flag": "wide_payer_range_review",
+      "ratio": 131.24
+    },
+    {
+      "id": "oria-childrens_hospitals_and_clinics_of_minnesota_minneapolis_hospital-b35b2",
+      "code": "94640",
+      "payer": "ucare",
+      "flag": "wide_payer_range_review",
+      "ratio": 104.52
     },
     {
       "id": "oria-capital_health_east_trenton-481df",
@@ -141442,11 +141718,6 @@
       "value": null
     },
     {
-      "id": "oria-alliance_community_hospital-ed9d3",
-      "flag": "future_source_update_date",
-      "value": "2027-01-01"
-    },
-    {
       "id": "oria-franklin_county_memorial_hospital-b6227",
       "code": "85025",
       "payer": "Aetna",
@@ -143309,18 +143580,6 @@
       "id": "oria-jefferson_community_health_life-de7f1",
       "flag": "source_over_365_days_old",
       "age_days": 455
-    },
-    {
-      "id": "oria-prineville-4fa55",
-      "flag": "future_source_update_date",
-      "value": "2027-01-01"
-    },
-    {
-      "id": "oria-prineville-4fa55",
-      "code": "99281",
-      "payer": "TRICARE",
-      "flag": "wide_payer_range_review",
-      "ratio": 110.34
     },
     {
       "id": "intermountain-health-riverton-hospital",
@@ -157077,35 +157336,28 @@
       "code": "71046",
       "payer": "Medicaid",
       "flag": "wide_payer_range_review",
-      "ratio": 128.94
+      "ratio": 124.62
     },
     {
       "id": "oria-east_mountain_medical-d8bbc",
       "code": "71046",
       "payer": "capital district physicians' health plan",
       "flag": "wide_payer_range_review",
-      "ratio": 263.74
+      "ratio": 253.46
     },
     {
       "id": "oria-east_mountain_medical-d8bbc",
       "code": "94640",
       "payer": "Medicaid",
       "flag": "wide_payer_range_review",
-      "ratio": 123.58
+      "ratio": 118.78
     },
     {
       "id": "oria-east_mountain_medical-d8bbc",
       "code": "94640",
       "payer": "capital district physicians' health plan",
       "flag": "wide_payer_range_review",
-      "ratio": 252.77
-    },
-    {
-      "id": "oria-east_mountain_medical-d8bbc",
-      "code": "94640",
-      "payer": "point32health",
-      "flag": "wide_payer_range_review",
-      "ratio": 102.6
+      "ratio": 242.95
     },
     {
       "id": "oria-chi_saint_joseph_health_saint_joseph_hospital-8597d",
@@ -167423,11 +167675,6 @@
       "payer": "United",
       "flag": "wide_payer_range_review",
       "ratio": 148.04
-    },
-    {
-      "id": "oria-john_heinz_institute_of_rehabilitation-8f9b8",
-      "flag": "future_source_update_date",
-      "value": "2027-01-01"
     },
     {
       "id": "marymount-hospital",
@@ -177928,11 +178175,6 @@
       "id": "barnes-jewish-st-peters-hospital",
       "flag": "future_source_update_date",
       "value": "2026-12-31"
-    },
-    {
-      "id": "oria-hollywood_presbyterian_medical_center-f31f7",
-      "flag": "future_source_update_date",
-      "value": "2027-01-01"
     },
     {
       "id": "oria-walnut_creek_medical_center-e12ec",

@@ -1,0 +1,25 @@
+{
+  "npi": "1700310513",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-30T18:43:14Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1700310513",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "SHARDAE",
+      "last_name": "TRIPP",
+      "primary_taxonomy": "Counselor, Mental Health",
+      "location": {
+        "address_1": "5590 NW PINE TRAIL CIR",
+        "city": "PORT SAINT LUCIE",
+        "state": "FL",
+        "postal_code": "349835349"
+      },
+      "last_updated": "2019-12-18"
+    }
+  ]
+}
