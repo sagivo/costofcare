@@ -1,0 +1,25 @@
+{
+  "npi": "1770608556",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-31T19:02:27Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1770608556",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "KATHLEEN",
+      "last_name": "MESSINA",
+      "primary_taxonomy": "Social Worker, Clinical",
+      "location": {
+        "address_1": "11344 COLOMA RD STE 709",
+        "city": "GOLD RIVER",
+        "state": "CA",
+        "postal_code": "956704464"
+      },
+      "last_updated": "2023-10-31"
+    }
+  ]
+}

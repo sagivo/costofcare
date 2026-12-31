@@ -1,0 +1,25 @@
+{
+  "npi": "1760459143",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-31T19:01:15Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1760459143",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "PETER",
+      "last_name": "TALBOT",
+      "primary_taxonomy": "Pediatrics",
+      "location": {
+        "address_1": "611 12TH AVE S",
+        "city": "SEATTLE",
+        "state": "WA",
+        "postal_code": "981441910"
+      },
+      "last_updated": "2021-03-09"
+    }
+  ]
+}

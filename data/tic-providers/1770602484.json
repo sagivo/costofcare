@@ -1,0 +1,25 @@
+{
+  "npi": "1770602484",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-31T19:02:25Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1770602484",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "DUVAL",
+      "last_name": "CRAVENS",
+      "primary_taxonomy": "Social Worker, Clinical",
+      "location": {
+        "address_1": "30 LENOX POINTE NE STE B",
+        "city": "ATLANTA",
+        "state": "GA",
+        "postal_code": "303243177"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

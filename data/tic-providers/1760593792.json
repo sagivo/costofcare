@@ -1,0 +1,25 @@
+{
+  "npi": "1760593792",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2026-12-31T19:01:39Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1760593792",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "SALLY",
+      "last_name": "CHAPDELAINE",
+      "primary_taxonomy": "Registered Nurse, Psych/Mental Health, Adult",
+      "location": {
+        "address_1": "5 PASTURE RD",
+        "city": "ROCKPORT",
+        "state": "MA",
+        "postal_code": "019661321"
+      },
+      "last_updated": "2008-04-21"
+    }
+  ]
+}
