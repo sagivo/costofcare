@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:06:05.723766+00:00",
+  "generated_at": "2027-01-01T18:33:41.672643+00:00",
   "normalized_files": 2798,
   "quarantined": 4,
   "parser_versions": {
@@ -8,14 +8,15 @@
     "row-preserving-1.1": 1
   },
   "extraction_age_buckets": {
-    "over_7_days": 2438,
-    "1_to_7_days": 313,
-    "within_24h": 47
+    "over_7_days": 2442,
+    "1_to_7_days": 310,
+    "within_24h": 46
   },
   "failed_attempt_classes": {
     "other": 99,
     "http_429": 1,
-    "strict_encoding": 6
+    "strict_encoding": 6,
+    "timeout": 1
   },
   "summary_hash_missing_count": 1,
   "summary_normalized_hash_differences": [
@@ -81,13 +82,6 @@
       "summary_sha256": "9dadaeea565ce4ee0b90ebd1690b1f1597e8f7db7c7f4718ef27ea14b675ce6b",
       "normalized_extracted_at": "2026-11-26T04:29:52Z",
       "summary_extracted_at": "2026-12-31T17:54:01Z"
-    },
-    {
-      "source_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/fl-csv/300577249_sacred-heart-health-system-inc_standardcharges.csv",
-      "normalized_sha256": "0b2cc70a87f9180175633f7f2225b6057420972843bdcbdb10d04b39b6db5018",
-      "summary_sha256": "c68bfc4f16ed696b48bc68cc05a9734ad5af7853b5234af1c5e9c88fa5f0cdfa",
-      "normalized_extracted_at": "2026-11-23T22:18:24Z",
-      "summary_extracted_at": "2026-12-31T17:33:58Z"
     },
     {
       "source_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/in-csv/352103153_st-vincent-randolph-hospital-inc_standardcharges.csv",
@@ -221,13 +215,6 @@
       "summary_sha256": "538efbec72af76c96df3637d6862f4bb3106de468a294606232114fb90f94161",
       "normalized_extracted_at": "2026-11-26T19:50:35Z",
       "summary_extracted_at": "2026-12-31T17:39:53Z"
-    },
-    {
-      "source_url": "https://www.bjc.org/hpt/36/431459495_MissouriBaptistSullivanHospital_standardcharges.json",
-      "normalized_sha256": "878e46c57f3bb774aca23c782f3e439b6ecd12e379b133432bd98408c1bfebd9",
-      "summary_sha256": "03a1f68526ee719b4368ca1d841e393f55b09ed8d9736528a4d7cc1363441e38",
-      "normalized_extracted_at": "2026-11-23T22:16:25Z",
-      "summary_extracted_at": "2026-12-31T18:54:05Z"
     },
     {
       "source_url": "https://intermountainhealthcare.org/-/media/files/intermountain-health/locations/hospital-prices/942854057_delta-community-hospital_standardcharges.ashx",
@@ -438,13 +425,6 @@
       "summary_sha256": "6e720253a89f69aea1a88f7070fb17c7af1a80a649040ebffa77a351d14c1d53",
       "normalized_extracted_at": "2026-11-25T05:07:45Z",
       "summary_extracted_at": "2026-12-31T18:44:18Z"
-    },
-    {
-      "source_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/il-csv/362235165_presence-chicago-hospitals-network_standardcharges.csv",
-      "normalized_sha256": "ef269e435594c68c91ba2b4cb0895cca60c4f60de343b8b6b92e9d052b17f888",
-      "summary_sha256": "15a64a2002caf0d4a979226854f4da5391367727ab8aaf7f8077dcfd16782817",
-      "normalized_extracted_at": "2026-11-23T22:17:57Z",
-      "summary_extracted_at": "2026-12-31T17:34:05Z"
     },
     {
       "source_url": "https://fallonmed.goredde.com/Estimator/Files/363808993_Fallon-Medical-Complex_standardcharges.csv",
@@ -858,13 +838,6 @@
       "summary_sha256": "9dabec7243c4b5dd53d39d3717f932d3941c38130b22123aee972eaa5e9fb3e9",
       "normalized_extracted_at": "2026-12-13T09:45:15Z",
       "summary_extracted_at": "2026-12-31T18:35:46Z"
-    },
-    {
-      "source_url": "https://sthpiprd.blob.core.windows.net/machine-readable-files/7976/010238552-1982645305_mainehealth_standardcharges.csv",
-      "normalized_sha256": "54696b67b4b60b05ec5d5013252cb165698c9c8ac111243c319c5fb1b1ba52b3",
-      "summary_sha256": "5579f070226dca483407f19cacd18c99e71f8e3e1a5e5676ce594156be5b0fae",
-      "normalized_extracted_at": "2026-11-23T22:17:44Z",
-      "summary_extracted_at": "2026-12-31T19:15:38Z"
     },
     {
       "source_url": "https://www.lorettohospital.org/documents/362200248_loretto-hospital_standardcharges.csv",
@@ -1357,13 +1330,6 @@
       "summary_extracted_at": "2026-12-31T19:32:26Z"
     },
     {
-      "source_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/tn-csv/474063289_saint-thomas-dekalb-hospital-llc-_standardcharges.csv",
-      "normalized_sha256": "6d8d876cca485783c3eab180832b093ba4338fa66c4c7e92260e984c562177df",
-      "summary_sha256": "509a64f385114ea7e0543cd58249c811e18f56c8e1cfee8650aa640ccbda0cfb",
-      "normalized_extracted_at": "2026-11-23T22:17:37Z",
-      "summary_extracted_at": "2026-12-31T17:34:11Z"
-    },
-    {
       "source_url": "https://baycare.org/-/media/project/baycare/consumer-portal/billing-and-insurance/pricing-files-compressed/590624462_MortonPlantNorthBayHospital_standardcharges.zip",
       "normalized_sha256": "27dee4adb2c5525f3ff9dd5d76d3cbb729f3ab54ae8fb4759ac2c398f701dd62",
       "summary_sha256": "659b02c432e56772b589e4b0c97e24f0d1fa167c55ab1342db1d4502fd4bdc07",
@@ -1460,13 +1426,6 @@
       "summary_sha256": "dfde12f0fba1f449dd401e5559dc483ea278fb63a0202e2dedacadd9a8f6dba3",
       "normalized_extracted_at": "2026-11-27T04:24:52Z",
       "summary_extracted_at": "2026-12-31T17:36:10Z"
-    },
-    {
-      "source_url": "https://healthcare.ascension.org/-/media/project/ascension/healthcare/price-transparency-files/il-csv/364251846_st-alexius-medical-center_standardcharges.csv",
-      "normalized_sha256": "602e77926d4ae74f7728bbf027b6c1a2da09cce56132da4134e84108e098f5a2",
-      "summary_sha256": "272194a55e5b9a6d78e4824ee6ea7022ea6612050e14bb03deefca888c808db9",
-      "normalized_extracted_at": "2026-11-23T22:17:28Z",
-      "summary_extracted_at": "2026-12-31T17:34:04Z"
     },
     {
       "source_url": "https://www.medstarhealth.org/-/media/project/mho/medstar/billing-and-insurance/2026/520608007_medstar_franklin_square_medical_center_standardcharges.csv",
