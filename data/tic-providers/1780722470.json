@@ -1,0 +1,25 @@
+{
+  "npi": "1780722470",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2027-01-01T19:03:09Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1780722470",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "MINDY",
+      "last_name": "BREYER",
+      "primary_taxonomy": "Psychologist",
+      "location": {
+        "address_1": "717 N BEERS ST",
+        "city": "HOLMDEL",
+        "state": "NJ",
+        "postal_code": "077331524"
+      },
+      "last_updated": "2007-07-08"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "npi": "1790196384",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2027-01-01T19:03:42Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1790196384",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "JULIE",
+      "last_name": "HENSEL",
+      "primary_taxonomy": "Counselor, Mental Health",
+      "location": {
+        "address_1": "895 STATE ST",
+        "city": "PORTSMOUTH",
+        "state": "NH",
+        "postal_code": "038014332"
+      },
+      "last_updated": "2014-05-16"
+    }
+  ]
+}

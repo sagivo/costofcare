@@ -1,0 +1,25 @@
+{
+  "npi": "1780779710",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2027-01-01T19:03:22Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1780779710",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "BETH",
+      "last_name": "SCHURMAN",
+      "primary_taxonomy": "Clinical Nurse Specialist, Psych/Mental Health",
+      "location": {
+        "address_1": "105 BEVERLY STREET",
+        "city": "PORTLAND",
+        "state": "ME",
+        "postal_code": "04103"
+      },
+      "last_updated": "2009-09-04"
+    }
+  ]
+}

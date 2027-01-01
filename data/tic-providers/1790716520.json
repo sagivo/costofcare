@@ -1,0 +1,25 @@
+{
+  "npi": "1790716520",
+  "source": "NPPES public registry API v2.1",
+  "source_url": "https://npiregistry.cms.hhs.gov/api/",
+  "looked_up_at": "2027-01-01T19:03:47Z",
+  "join_semantics": "registry facts for this NPI only; not a verified hospital-identity join",
+  "result_count": 1,
+  "results": [
+    {
+      "number": "1790716520",
+      "enumeration_type": "NPI-1",
+      "organization_name": null,
+      "first_name": "LAUREN",
+      "last_name": "DICKIE",
+      "primary_taxonomy": "Psychologist, Clinical",
+      "location": {
+        "address_1": "108 S MINNESOTA AVE",
+        "city": "SAINT PETER",
+        "state": "MN",
+        "postal_code": "56082"
+      },
+      "last_updated": "2018-07-02"
+    }
+  ]
+}
