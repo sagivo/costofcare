@@ -1,21 +1,21 @@
 {
-  "generated_at": "2027-01-01T18:33:19.041795+00:00",
+  "generated_at": "2027-01-01T19:50:48.167731+00:00",
   "definition": "Measured pipeline coverage and structural QA, NOT independently verified price accuracy",
   "counts": {
     "attempted_registry_entries": 4049,
     "successful_entries": 2804,
     "distinct_successful_mrf_urls": 2804,
-    "extracted_within_24h": 1221,
+    "extracted_within_24h": 2582,
     "sources_over_365_days_old": 198,
     "source_date_unparseable": 133,
-    "hospital_code_aggregates": 364663,
+    "hospital_code_aggregates": 364668,
     "row_preserving_records": 24524051
   },
   "quarantined": 4,
   "status_counts": {
-    "failed": 779,
+    "failed": 778,
     "ok": 2810,
-    "no_target_codes": 460
+    "no_target_codes": 461
   },
   "successful_entries_by_state": {
     "unresolved": 140,
@@ -83,7 +83,7 @@
     "27447": 1736,
     "29827": 1730,
     "29848": 1443,
-    "29881": 1805,
+    "29881": 1806,
     "30520": 1584,
     "36415": 2560,
     "42820": 1494,
@@ -145,13 +145,13 @@
     "76805": 2408,
     "76830": 2528,
     "76856": 2565,
-    "77014": 1229,
+    "77014": 1228,
     "77063": 2133,
     "77065": 2157,
     "77066": 2216,
     "77067": 2289,
     "77080": 2349,
-    "77385": 1185,
+    "77385": 1184,
     "78452": 2289,
     "78815": 1797,
     "80048": 2613,
@@ -190,27 +190,27 @@
     "87491": 2520,
     "87591": 2503,
     "87635": 2501,
-    "87804": 2196,
+    "87804": 2197,
     "88112": 2338,
     "88175": 1851,
     "88305": 2510,
     "90471": 2469,
     "90686": 1539,
-    "90791": 1658,
-    "90834": 1705,
-    "90837": 1693,
-    "92004": 1088,
-    "92014": 1063,
-    "92134": 1154,
-    "92557": 1309,
-    "93015": 945,
+    "90791": 1659,
+    "90834": 1706,
+    "90837": 1694,
+    "92004": 1090,
+    "92014": 1065,
+    "92134": 1155,
+    "92557": 1311,
+    "93015": 946,
     "93303": 1722,
     "93306": 2515,
     "93880": 2541,
     "93970": 2563,
     "93971": 2536,
     "93978": 2156,
-    "94010": 2441,
+    "94010": 2442,
     "94640": 2518,
     "95810": 1972,
     "96372": 2556,
@@ -231,17 +231,17 @@
     "99283": 2455,
     "99284": 2457,
     "99285": 2460,
-    "99385": 1169,
+    "99385": 1170,
     "99395": 1165,
-    "G0121": 1716,
+    "G0121": 1717,
     "G0439": 1141,
-    "59400": 1071,
-    "59410": 1033,
-    "59510": 1019,
-    "59515": 1030,
-    "93000": 1167,
-    "99223": 1274,
-    "99232": 1283,
+    "59400": 1069,
+    "59410": 1031,
+    "59510": 1017,
+    "59515": 1028,
+    "93000": 1168,
+    "99223": 1273,
+    "99232": 1282,
     "E0601": 455
   },
   "qa_flags": [
@@ -40110,7 +40110,7 @@
       "code": "96372",
       "payer": "UnitedHealthcare",
       "flag": "wide_payer_range_review",
-      "ratio": 104800.0
+      "ratio": 110564.0
     },
     {
       "id": "oria-chi_health_schuyler-2f71a",
@@ -63697,10 +63697,10 @@
     },
     {
       "id": "intermountain-health-st-george-regional-hospital",
-      "code": "36415",
-      "payer": "donor connect",
+      "code": "78815",
+      "payer": "BCBS",
       "flag": "wide_payer_range_review",
-      "ratio": 103.0
+      "ratio": 133.54
     },
     {
       "id": "oria-brattleboro_memorial_hospital-cd2b6",
@@ -66038,6 +66038,13 @@
       "payer": "selecthealth",
       "flag": "wide_payer_range_review",
       "ratio": 101.74
+    },
+    {
+      "id": "intermountain-health-spanish-fork-hospital",
+      "code": "78815",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 136.46
     },
     {
       "id": "oria-mercy_hospital-ce6de",
@@ -93595,6 +93602,13 @@
       "ratio": 101.74
     },
     {
+      "id": "intermountain-health-riverton-hospital",
+      "code": "78815",
+      "payer": "BCBS",
+      "flag": "wide_payer_range_review",
+      "ratio": 136.46
+    },
+    {
       "id": "oria-lake_surgical_hospital_slidell-ed4bb",
       "code": "20610",
       "payer": "Aetna",
@@ -95716,104 +95730,6 @@
       "id": "oria-highland_park_hospital-2d1fd",
       "flag": "source_update_date_unparseable",
       "value": null
-    },
-    {
-      "id": "oria-east_alabama_medical_center-1e942",
-      "code": "27130",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 133.69
-    },
-    {
-      "id": "oria-east_alabama_medical_center-1e942",
-      "code": "27130",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 125.85
-    },
-    {
-      "id": "oria-east_alabama_medical_center-1e942",
-      "code": "27130",
-      "payer": "viva",
-      "flag": "wide_payer_range_review",
-      "ratio": 158.94
-    },
-    {
-      "id": "oria-east_alabama_medical_center-1e942",
-      "code": "27447",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 133.84
-    },
-    {
-      "id": "oria-east_alabama_medical_center-1e942",
-      "code": "27447",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 126.0
-    },
-    {
-      "id": "oria-east_alabama_medical_center-1e942",
-      "code": "27447",
-      "payer": "viva",
-      "flag": "wide_payer_range_review",
-      "ratio": 159.12
-    },
-    {
-      "id": "oria-east_alabama_medical_center-1e942",
-      "code": "29827",
-      "payer": "viva",
-      "flag": "wide_payer_range_review",
-      "ratio": 105.84
-    },
-    {
-      "id": "oria-east_alabama_medical_center-1e942",
-      "code": "47562",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 118.41
-    },
-    {
-      "id": "oria-east_alabama_medical_center-1e942",
-      "code": "47562",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 111.47
-    },
-    {
-      "id": "oria-east_alabama_medical_center-1e942",
-      "code": "47562",
-      "payer": "viva",
-      "flag": "wide_payer_range_review",
-      "ratio": 140.77
-    },
-    {
-      "id": "oria-east_alabama_medical_center-1e942",
-      "code": "49505",
-      "payer": "viva",
-      "flag": "wide_payer_range_review",
-      "ratio": 107.3
-    },
-    {
-      "id": "oria-east_alabama_medical_center-1e942",
-      "code": "58150",
-      "payer": "Aetna",
-      "flag": "wide_payer_range_review",
-      "ratio": 176.03
-    },
-    {
-      "id": "oria-east_alabama_medical_center-1e942",
-      "code": "58150",
-      "payer": "Cigna",
-      "flag": "wide_payer_range_review",
-      "ratio": 165.72
-    },
-    {
-      "id": "oria-east_alabama_medical_center-1e942",
-      "code": "58150",
-      "payer": "viva",
-      "flag": "wide_payer_range_review",
-      "ratio": 209.28
     },
     {
       "id": "oria-mercyone_north_iowa_medical_center-36774",
@@ -130858,6 +130774,13 @@
       "ratio": 104.86
     },
     {
+      "id": "intermountain-health-sevier-valley-hospital",
+      "code": "78815",
+      "payer": "Medicaid",
+      "flag": "wide_payer_range_review",
+      "ratio": 135.83
+    },
+    {
       "id": "baylor-scott-white-medical-center-round-rock",
       "code": "29827",
       "payer": "BCBS",
@@ -135709,59 +135632,17 @@
     },
     {
       "id": "oria-brownsburg_hospital-e4832",
-      "code": "11042",
-      "payer": "Anthem BCBS",
-      "flag": "wide_payer_range_review",
-      "ratio": 739.85
-    },
-    {
-      "id": "oria-brownsburg_hospital-e4832",
-      "code": "12001",
-      "payer": "Anthem BCBS",
-      "flag": "wide_payer_range_review",
-      "ratio": 150.86
-    },
-    {
-      "id": "oria-brownsburg_hospital-e4832",
-      "code": "19083",
-      "payer": "Anthem BCBS",
-      "flag": "wide_payer_range_review",
-      "ratio": 619.42
-    },
-    {
-      "id": "oria-brownsburg_hospital-e4832",
-      "code": "20610",
-      "payer": "Anthem BCBS",
-      "flag": "wide_payer_range_review",
-      "ratio": 326.57
-    },
-    {
-      "id": "oria-brownsburg_hospital-e4832",
       "code": "94010",
       "payer": "Anthem BCBS",
       "flag": "wide_payer_range_review",
-      "ratio": 126.38
+      "ratio": 121.73
     },
     {
       "id": "oria-brownsburg_hospital-e4832",
       "code": "94640",
       "payer": "Anthem BCBS",
       "flag": "wide_payer_range_review",
-      "ratio": 136.02
-    },
-    {
-      "id": "oria-brownsburg_hospital-e4832",
-      "code": "99281",
-      "payer": "Anthem BCBS",
-      "flag": "wide_payer_range_review",
-      "ratio": 298.34
-    },
-    {
-      "id": "oria-brownsburg_hospital-e4832",
-      "code": "99283",
-      "payer": "Anthem BCBS",
-      "flag": "wide_payer_range_review",
-      "ratio": 220.52
+      "ratio": 126.44
     },
     {
       "id": "oria-mercy_medical_center-5d0d3",
@@ -159731,13 +159612,6 @@
     },
     {
       "id": "intermountain-health-utah-valley-hospital",
-      "code": "36415",
-      "payer": "donor connect",
-      "flag": "wide_payer_range_review",
-      "ratio": 104.13
-    },
-    {
-      "id": "intermountain-health-utah-valley-hospital",
       "code": "58150",
       "payer": "selecthealth",
       "flag": "wide_payer_range_review",
@@ -159745,10 +159619,10 @@
     },
     {
       "id": "intermountain-health-utah-valley-hospital",
-      "code": "82565",
-      "payer": "donor connect",
+      "code": "78815",
+      "payer": "BCBS",
       "flag": "wide_payer_range_review",
-      "ratio": 110.99
+      "ratio": 136.46
     },
     {
       "id": "st-mary-s-medical-center",
@@ -182649,6 +182523,13 @@
       "payer": "Medicaid",
       "flag": "wide_payer_range_review",
       "ratio": 136.47
+    },
+    {
+      "id": "wellspan-york-hospital",
+      "code": "86580",
+      "payer": "Geisinger Health Plan",
+      "flag": "wide_payer_range_review",
+      "ratio": 147.49
     },
     {
       "id": "oria-middle_park_health_granby-673cd",
